@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "BUP-PHY1-E03-001",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "2 m লম্বা ও 1 mm² প্রস্থচ্ছেদের একটি তারে 100 N বল প্রয়োগে 1 mm দৈর্ঘ্য বৃদ্ধি পায়। ইয়ং গুণাঙ্ক কত?",
+    "question_en": "A wire 2 m long with 1 mm² cross-section stretches 1 mm under 100 N. What is Young's modulus?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2 × 10¹¹ N m⁻²",
+        "en": "2 × 10¹¹ N m⁻²"
+      },
+      {
+        "id": "b",
+        "bn": "1 × 10¹¹ N m⁻²",
+        "en": "1 × 10¹¹ N m⁻²"
+      },
+      {
+        "id": "c",
+        "bn": "2 × 10⁸ N m⁻²",
+        "en": "2 × 10⁸ N m⁻²"
+      },
+      {
+        "id": "d",
+        "bn": "5 × 10¹⁰ N m⁻²",
+        "en": "5 × 10¹⁰ N m⁻²"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "Y = FL/(Al) = (100 × 2)/(10⁻⁶ × 10⁻³) = 2 × 10¹¹ N m⁻²।",
+    "explanation_en": "Y = FL/(Al) = (100 × 2)/(10⁻⁶ × 10⁻³) = 2 × 10¹¹ N m⁻²."
+  },
+  {
+    "id": "BUP-PHY1-E03-002",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একই উপাদানের দুটি তারের ব্যাসার্ধের অনুপাত 1 : 2 ও দৈর্ঘ্য সমান। একই বলে তাদের দৈর্ঘ্য বৃদ্ধির অনুপাত কত?",
+    "question_en": "Two wires of the same material and length have radii in ratio 1 : 2. Under equal force, what is the ratio of their extensions?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4 : 1",
+        "en": "4 : 1"
+      },
+      {
+        "id": "b",
+        "bn": "2 : 1",
+        "en": "2 : 1"
+      },
+      {
+        "id": "c",
+        "bn": "1 : 2",
+        "en": "1 : 2"
+      },
+      {
+        "id": "d",
+        "bn": "1 : 4",
+        "en": "1 : 4"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "l = FL/(AY) ⇒ l ∝ 1/r²; অনুপাত = (2/1)² = 4 : 1।",
+    "explanation_en": "l = FL/(AY) ⇒ l ∝ 1/r²; ratio = (2/1)² = 4 : 1."
+  },
+  {
+    "id": "BUP-PHY1-E03-003",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পয়সনের অনুপাতের তাত্ত্বিক সীমা কোনটি?",
+    "question_en": "What are the theoretical limits of Poisson's ratio?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0 থেকে 1",
+        "en": "0 to 1"
+      },
+      {
+        "id": "b",
+        "bn": "−1 থেকে 0.5",
+        "en": "−1 to 0.5"
+      },
+      {
+        "id": "c",
+        "bn": "0.5 থেকে 1",
+        "en": "0.5 to 1"
+      },
+      {
+        "id": "d",
+        "bn": "−0.5 থেকে 1",
+        "en": "−0.5 to 1"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "তাত্ত্বিকভাবে σ এর মান −1 থেকে 0.5; বাস্তবে অধিকাংশ পদার্থে 0.2–0.4।",
+    "explanation_en": "Theoretically σ lies between −1 and 0.5; in practice most materials are 0.2–0.4."
+  },
+  {
+    "id": "BUP-PHY1-E03-004",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি প্রসারিত তারে প্রতি একক আয়তনে সঞ্চিত বিভব শক্তি কোনটি?",
+    "question_en": "What is the energy stored per unit volume in a stretched wire?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "পীড়ন × বিকৃতি",
+        "en": "Stress × strain"
+      },
+      {
+        "id": "b",
+        "bn": "পীড়ন/বিকৃতি",
+        "en": "Stress/strain"
+      },
+      {
+        "id": "c",
+        "bn": "2 × পীড়ন × বিকৃতি",
+        "en": "2 × stress × strain"
+      },
+      {
+        "id": "d",
+        "bn": "½ × পীড়ন × বিকৃতি",
+        "en": "½ × stress × strain"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "W = ½Fl, আয়তন AL দিয়ে ভাগ করলে প্রতি একক আয়তনে ½ × (F/A) × (l/L)।",
+    "explanation_en": "W = ½Fl; dividing by volume AL gives ½ × (F/A) × (l/L) per unit volume."
+  },
+  {
+    "id": "BUP-PHY1-E03-005",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "2 mm ব্যাসার্ধের একটি পানির ফোঁটার ভেতরে অতিরিক্ত চাপ কত? [পানির পৃষ্ঠটান = 0.072 N m⁻¹]",
+    "question_en": "What is the excess pressure inside a water drop of radius 2 mm? [surface tension of water = 0.072 N m⁻¹]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "36 Pa",
+        "en": "36 Pa"
+      },
+      {
+        "id": "b",
+        "bn": "72 Pa",
+        "en": "72 Pa"
+      },
+      {
+        "id": "c",
+        "bn": "144 Pa",
+        "en": "144 Pa"
+      },
+      {
+        "id": "d",
+        "bn": "18 Pa",
+        "en": "18 Pa"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "ফোঁটার একটি পৃষ্ঠ: ΔP = 2T/r = 2 × 0.072/0.002 = 72 Pa।",
+    "explanation_en": "A drop has one surface: ΔP = 2T/r = 2 × 0.072/0.002 = 72 Pa."
+  },
+  {
+    "id": "BUP-PHY1-E03-006",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কৈশিক নলে পানির আরোহণ উচ্চতা নলের ব্যাসার্ধের সাথে কীভাবে সম্পর্কিত?",
+    "question_en": "How does the capillary rise of water depend on the tube's radius?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "h ∝ r",
+        "en": "h ∝ r"
+      },
+      {
+        "id": "b",
+        "bn": "h ∝ r²",
+        "en": "h ∝ r²"
+      },
+      {
+        "id": "c",
+        "bn": "h ∝ 1/r",
+        "en": "h ∝ 1/r"
+      },
+      {
+        "id": "d",
+        "bn": "h ∝ 1/r²",
+        "en": "h ∝ 1/r²"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "h = 2T cosθ/(rρg) ⇒ h ∝ 1/r; সরু নলে পানি বেশি উঠে।",
+    "explanation_en": "h = 2T cosθ/(rρg) ⇒ h ∝ 1/r; water rises higher in a narrower tube."
+  },
+  {
+    "id": "BUP-PHY1-E03-007",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পারদ ও কাচের মধ্যে স্পর্শকোণ কেমন?",
+    "question_en": "What is the angle of contact between mercury and glass?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সূক্ষ্মকোণ",
+        "en": "Acute"
+      },
+      {
+        "id": "b",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "c",
+        "bn": "সমকোণ",
+        "en": "90°"
+      },
+      {
+        "id": "d",
+        "bn": "স্থূলকোণ (≈ 140°)",
+        "en": "Obtuse (≈ 140°)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "পারদের সংসক্তি বল আসঞ্জন বলের চেয়ে বেশি, তাই স্পর্শকোণ স্থূল এবং কৈশিক নলে পারদ নেমে যায়।",
+    "explanation_en": "Mercury's cohesion beats adhesion, so the contact angle is obtuse and mercury falls in a capillary."
+  },
+  {
+    "id": "BUP-PHY1-E03-008",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তাপমাত্রা বাড়লে তরলের পৃষ্ঠটান কেমন হয়?",
+    "question_en": "How does a liquid's surface tension change as temperature rises?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "কমে",
+        "en": "It decreases"
+      },
+      {
+        "id": "b",
+        "bn": "বাড়ে",
+        "en": "It increases"
+      },
+      {
+        "id": "c",
+        "bn": "অপরিবর্তিত থাকে",
+        "en": "It stays the same"
+      },
+      {
+        "id": "d",
+        "bn": "প্রথমে বাড়ে পরে কমে",
+        "en": "It rises then falls"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "তাপে অণুর গতিশক্তি বেড়ে আন্তঃআণবিক আকর্ষণ দুর্বল হয়, পৃষ্ঠটান কমে এবং সংকট তাপমাত্রায় শূন্য হয়।",
+    "explanation_en": "Heat weakens intermolecular attraction, so surface tension falls and becomes zero at the critical temperature."
+  },
+  {
+    "id": "BUP-PHY1-E03-009",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "স্টোকসের সূত্র অনুযায়ী r ব্যাসার্ধের গোলকের উপর সান্দ্র বল কত? (η = সান্দ্রতা সহগ, v = বেগ)",
+    "question_en": "By Stokes' law, what is the viscous force on a sphere of radius r? (η = viscosity, v = speed)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "3πηrv",
+        "en": "3πηrv"
+      },
+      {
+        "id": "b",
+        "bn": "6πηrv",
+        "en": "6πηrv"
+      },
+      {
+        "id": "c",
+        "bn": "6πηr²v",
+        "en": "6πηr²v"
+      },
+      {
+        "id": "d",
+        "bn": "4πηrv",
+        "en": "4πηrv"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "স্টোকসের সূত্র F = 6πηrv, যা ধীর গতির ছোট গোলকের ক্ষেত্রে প্রযোজ্য।",
+    "explanation_en": "Stokes' law F = 6πηrv, valid for small spheres moving slowly."
+  },
+  {
+    "id": "BUP-PHY1-E03-010",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি গোলকের প্রান্তিক বেগ তার ব্যাসার্ধের সাথে কীভাবে সম্পর্কিত?",
+    "question_en": "How does a sphere's terminal velocity depend on its radius?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "v ∝ r",
+        "en": "v ∝ r"
+      },
+      {
+        "id": "b",
+        "bn": "v ∝ 1/r",
+        "en": "v ∝ 1/r"
+      },
+      {
+        "id": "c",
+        "bn": "v ∝ r³",
+        "en": "v ∝ r³"
+      },
+      {
+        "id": "d",
+        "bn": "v ∝ r²",
+        "en": "v ∝ r²"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "vₜ = 2r²(ρ − σ)g/(9η) ⇒ v ∝ r²; তাই বড় বৃষ্টির ফোঁটা দ্রুত পড়ে।",
+    "explanation_en": "vₜ = 2r²(ρ − σ)g/(9η) ⇒ v ∝ r²; so big raindrops fall faster."
+  },
+  {
+    "id": "BUP-PHY1-E03-011",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "রেনল্ডস সংখ্যা কত হলে প্রবাহ সাধারণত ধারারেখ (streamline) হয়?",
+    "question_en": "Flow is usually streamline when the Reynolds number is about what?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2000 এর কম",
+        "en": "Below 2000"
+      },
+      {
+        "id": "b",
+        "bn": "3000 এর বেশি",
+        "en": "Above 3000"
+      },
+      {
+        "id": "c",
+        "bn": "ঠিক 2500",
+        "en": "Exactly 2500"
+      },
+      {
+        "id": "d",
+        "bn": "10000 এর বেশি",
+        "en": "Above 10000"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "N_R < 2000 হলে ধারারেখ, 2000–3000 অস্থির এবং 3000 এর বেশি হলে বিক্ষিপ্ত (turbulent) প্রবাহ।",
+    "explanation_en": "N_R < 2000 is streamline, 2000–3000 unstable, and above 3000 turbulent."
+  },
+  {
+    "id": "BUP-PHY1-E03-012",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সান্দ্রতা সহগের SI একক কোনটি?",
+    "question_en": "What is the SI unit of coefficient of viscosity?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "N m⁻¹",
+        "en": "N m⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "N s m⁻²",
+        "en": "N s m⁻²"
+      },
+      {
+        "id": "c",
+        "bn": "N m⁻²",
+        "en": "N m⁻²"
+      },
+      {
+        "id": "d",
+        "bn": "kg m⁻³",
+        "en": "kg m⁻³"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "η = F/(A dv/dx) ⇒ একক N s m⁻² = Pa s (= 10 poise)।",
+    "explanation_en": "η = F/(A dv/dx) ⇒ unit N s m⁻² = Pa s (= 10 poise)."
+  },
+  {
+    "id": "BUP-PHY1-E03-013",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "r ব্যাসার্ধের 1000টি ক্ষুদ্র পানির ফোঁটা মিলে একটি বড় ফোঁটা হলে কী ঘটে?",
+    "question_en": "What happens when 1000 small water drops of radius r merge into one big drop?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শক্তি শোষিত হয় ও তাপমাত্রা কমে",
+        "en": "Energy is absorbed and temperature falls"
+      },
+      {
+        "id": "b",
+        "bn": "কোনো শক্তির পরিবর্তন হয় না",
+        "en": "No energy change occurs"
+      },
+      {
+        "id": "c",
+        "bn": "পৃষ্ঠের ক্ষেত্রফল বাড়ে",
+        "en": "Surface area increases"
+      },
+      {
+        "id": "d",
+        "bn": "পৃষ্ঠশক্তি মুক্ত হয় ও তাপমাত্রা বাড়ে",
+        "en": "Surface energy is released and temperature rises"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "বড় ফোঁটার ব্যাসার্ধ 10r; মোট ক্ষেত্রফল 1000 × 4πr² থেকে 400πr² হয় (10 গুণ কম), তাই পৃষ্ঠশক্তি তাপ হিসেবে মুক্ত হয়।",
+    "explanation_en": "The big drop has radius 10r; total area goes from 1000 × 4πr² to 400πr² (10 times less), so surface energy is released as heat."
+  },
+  {
+    "id": "BUP-PHY1-E03-014",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কোন পদার্থ সবচেয়ে বেশি স্থিতিস্থাপক?",
+    "question_en": "Which material is the most elastic?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "রাবার",
+        "en": "Rubber"
+      },
+      {
+        "id": "b",
+        "bn": "কাদামাটি",
+        "en": "Clay"
+      },
+      {
+        "id": "c",
+        "bn": "ইস্পাত",
+        "en": "Steel"
+      },
+      {
+        "id": "d",
+        "bn": "সীসা",
+        "en": "Lead"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "স্থিতিস্থাপকতা মাপা হয় ইয়ং গুণাঙ্ক দিয়ে; ইস্পাতের Y ≈ 2 × 10¹¹ N m⁻², রাবারের অনেক কম, তাই ইস্পাত বেশি স্থিতিস্থাপক।",
+    "explanation_en": "Elasticity is measured by Young's modulus; steel's Y ≈ 2 × 10¹¹ N m⁻² is far above rubber's, so steel is more elastic."
+  },
+  {
+    "id": "BUP-PHY1-E03-015",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Physical Properties of Matter",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "বার্নুলির নীতি কোন সংরক্ষণশীলতার উপর প্রতিষ্ঠিত?",
+    "question_en": "Bernoulli's principle is based on the conservation of what?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ভর",
+        "en": "Mass"
+      },
+      {
+        "id": "b",
+        "bn": "শক্তি",
+        "en": "Energy"
+      },
+      {
+        "id": "c",
+        "bn": "ভরবেগ",
+        "en": "Momentum"
+      },
+      {
+        "id": "d",
+        "bn": "চার্জ",
+        "en": "Charge"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "আদর্শ প্রবাহী নলে P + ½ρv² + ρgh ধ্রুব — চাপ, গতি ও বিভব শক্তির সমষ্টি সংরক্ষিত।",
+    "explanation_en": "In an ideal flow tube P + ½ρv² + ρgh is constant — pressure, kinetic and potential energy are conserved together."
+  },
+  {
+    "id": "BUP-PHY1-E03-016",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি কণার সরণ x = 5 sin(4πt + π/3) m। এর পর্যায়কাল কত?",
+    "question_en": "A particle moves as x = 5 sin(4πt + π/3) m. What is its period?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2 s",
+        "en": "2 s"
+      },
+      {
+        "id": "b",
+        "bn": "4 s",
+        "en": "4 s"
+      },
+      {
+        "id": "c",
+        "bn": "0.25 s",
+        "en": "0.25 s"
+      },
+      {
+        "id": "d",
+        "bn": "0.5 s",
+        "en": "0.5 s"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "ω = 4π ⇒ T = 2π/ω = 0.5 s।",
+    "explanation_en": "ω = 4π ⇒ T = 2π/ω = 0.5 s."
+  },
+  {
+    "id": "BUP-PHY1-E03-017",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সরল ছন্দিত গতিতে ত্বরণ ও সরণের মধ্যে দশা পার্থক্য কত?",
+    "question_en": "What is the phase difference between acceleration and displacement in SHM?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0",
+        "en": "0"
+      },
+      {
+        "id": "b",
+        "bn": "π/2",
+        "en": "π/2"
+      },
+      {
+        "id": "c",
+        "bn": "π",
+        "en": "π"
+      },
+      {
+        "id": "d",
+        "bn": "π/4",
+        "en": "π/4"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "a = −ω²x, তাই ত্বরণ সর্বদা সরণের বিপরীতে — দশা পার্থক্য π।",
+    "explanation_en": "a = −ω²x, so acceleration always opposes displacement — phase difference π."
+  },
+  {
+    "id": "BUP-PHY1-E03-018",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "k স্প্রিং ধ্রুবকের একটি স্প্রিংকে দুই সমান ভাগে কাটলে প্রতিটি অংশের স্প্রিং ধ্রুবক কত হবে?",
+    "question_en": "A spring of constant k is cut into two equal halves. What is the constant of each half?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2k",
+        "en": "2k"
+      },
+      {
+        "id": "b",
+        "bn": "k/2",
+        "en": "k/2"
+      },
+      {
+        "id": "c",
+        "bn": "k",
+        "en": "k"
+      },
+      {
+        "id": "d",
+        "bn": "4k",
+        "en": "4k"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "k ∝ 1/L; দৈর্ঘ্য অর্ধেক হলে প্রতিটির ধ্রুবক 2k।",
+    "explanation_en": "k ∝ 1/L; halving the length makes each piece 2k."
+  },
+  {
+    "id": "BUP-PHY1-E03-019",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "k ধ্রুবকের দুটি অভিন্ন স্প্রিং সমান্তরালে যুক্ত করে m ভর ঝুলালে পর্যায়কাল কত?",
+    "question_en": "Two identical springs of constant k in parallel carry a mass m. What is the period?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2π√(m/k)",
+        "en": "2π√(m/k)"
+      },
+      {
+        "id": "b",
+        "bn": "2π√(2m/k)",
+        "en": "2π√(2m/k)"
+      },
+      {
+        "id": "c",
+        "bn": "2π√(m/2k)",
+        "en": "2π√(m/2k)"
+      },
+      {
+        "id": "d",
+        "bn": "π√(m/k)",
+        "en": "π√(m/k)"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "সমান্তরালে kₑq = 2k ⇒ T = 2π√(m/2k)।",
+    "explanation_en": "In parallel kₑq = 2k ⇒ T = 2π√(m/2k)."
+  },
+  {
+    "id": "BUP-PHY1-E03-020",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সরল দোলকে সর্বোচ্চ বেগ কোথায়?",
+    "question_en": "Where is the speed of a simple pendulum greatest?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "প্রান্তিক অবস্থানে",
+        "en": "At the extreme position"
+      },
+      {
+        "id": "b",
+        "bn": "সাম্যাবস্থানে (সর্বনিম্ন বিন্দুতে)",
+        "en": "At the mean (lowest) position"
+      },
+      {
+        "id": "c",
+        "bn": "বিস্তারের অর্ধেক দূরত্বে",
+        "en": "At half the amplitude"
+      },
+      {
+        "id": "d",
+        "bn": "সর্বত্র সমান",
+        "en": "Same everywhere"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "সাম্যাবস্থানে বিভব শক্তি সর্বনিম্ন, তাই গতিশক্তি ও বেগ সর্বোচ্চ।",
+    "explanation_en": "At the mean position potential energy is least, so kinetic energy and speed are greatest."
+  },
+  {
+    "id": "BUP-PHY1-E03-021",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পৃথিবীপৃষ্ঠে একটি সেকেন্ড দোলকের দৈর্ঘ্য প্রায় কত? [g = 9.8 m s⁻²]",
+    "question_en": "What is the length of a seconds pendulum at the Earth's surface? [g = 9.8 m s⁻²]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0.5 m",
+        "en": "0.5 m"
+      },
+      {
+        "id": "b",
+        "bn": "1.5 m",
+        "en": "1.5 m"
+      },
+      {
+        "id": "c",
+        "bn": "2 m",
+        "en": "2 m"
+      },
+      {
+        "id": "d",
+        "bn": "0.993 m",
+        "en": "0.993 m"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "সেকেন্ড দোলকের T = 2 s; L = gT²/(4π²) = 9.8 × 4/39.48 ≈ 0.993 m।",
+    "explanation_en": "A seconds pendulum has T = 2 s; L = gT²/(4π²) = 9.8 × 4/39.48 ≈ 0.993 m."
+  },
+  {
+    "id": "BUP-PHY1-E03-022",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "চাঁদে (g চাঁদ = g/6) একটি সরল দোলকের পর্যায়কাল পৃথিবীর তুলনায় কতগুণ?",
+    "question_en": "On the Moon (g = gₑarth/6), how many times the Earth period is a pendulum's period?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "√6 গুণ",
+        "en": "√6 times"
+      },
+      {
+        "id": "b",
+        "bn": "6 গুণ",
+        "en": "6 times"
+      },
+      {
+        "id": "c",
+        "bn": "1/√6 গুণ",
+        "en": "1/√6 times"
+      },
+      {
+        "id": "d",
+        "bn": "1/6 গুণ",
+        "en": "1/6 times"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "T ∝ 1/√g; g ছয়ভাগের এক হলে T √6 গুণ হয়।",
+    "explanation_en": "T ∝ 1/√g; one-sixth the g makes T √6 times larger."
+  },
+  {
+    "id": "BUP-PHY1-E03-023",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সরল ছন্দিত গতিতে কোন সরণে গতিশক্তি ও বিভব শক্তি সমান হয়? (A = বিস্তার)",
+    "question_en": "In SHM, at what displacement are kinetic and potential energy equal? (A = amplitude)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "A/2",
+        "en": "A/2"
+      },
+      {
+        "id": "b",
+        "bn": "A/√2",
+        "en": "A/√2"
+      },
+      {
+        "id": "c",
+        "bn": "A",
+        "en": "A"
+      },
+      {
+        "id": "d",
+        "bn": "A/4",
+        "en": "A/4"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "½kx² = ½ × ½kA² ⇒ x = A/√2।",
+    "explanation_en": "½kx² = ½ × ½kA² ⇒ x = A/√2."
+  },
+  {
+    "id": "BUP-PHY1-E03-024",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সরল ছন্দিত গতিতে স্পন্দনশীল কণার মোট শক্তি বিস্তারের সাথে কীভাবে সম্পর্কিত?",
+    "question_en": "How does the total energy of a particle in SHM depend on amplitude?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "E ∝ A",
+        "en": "E ∝ A"
+      },
+      {
+        "id": "b",
+        "bn": "E ∝ 1/A",
+        "en": "E ∝ 1/A"
+      },
+      {
+        "id": "c",
+        "bn": "E ∝ √A",
+        "en": "E ∝ √A"
+      },
+      {
+        "id": "d",
+        "bn": "E ∝ A²",
+        "en": "E ∝ A²"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "E = ½kA² = ½mω²A² ⇒ E ∝ A²; বিস্তার দ্বিগুণ হলে শক্তি চারগুণ।",
+    "explanation_en": "E = ½kA² = ½mω²A² ⇒ E ∝ A²; doubling amplitude quadruples energy."
+  },
+  {
+    "id": "BUP-PHY1-E03-025",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি দোলকের দোলনকাল ঝুলানো ববের ভরের উপর কীভাবে নির্ভর করে?",
+    "question_en": "How does a pendulum's period depend on the bob's mass?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ভর বাড়লে বাড়ে",
+        "en": "Rises with mass"
+      },
+      {
+        "id": "b",
+        "bn": "ভর বাড়লে কমে",
+        "en": "Falls with mass"
+      },
+      {
+        "id": "c",
+        "bn": "ভরের উপর নির্ভর করে না",
+        "en": "Independent of mass"
+      },
+      {
+        "id": "d",
+        "bn": "ভরের বর্গমূলের সমানুপাতিক",
+        "en": "Proportional to √mass"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "T = 2π√(L/g), এতে ভর নেই — এটি ভরের সূত্র নামে পরিচিত।",
+    "explanation_en": "T = 2π√(L/g) has no mass in it — the law of mass of the pendulum."
+  },
+  {
+    "id": "BUP-PHY1-E03-026",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "স্পন্দনশীল বস্তুর উপর বাহ্যিক পর্যাবৃত্ত বলের কম্পাঙ্ক স্বাভাবিক কম্পাঙ্কের সমান হলে কী ঘটে?",
+    "question_en": "What happens when a driving periodic force matches a body's natural frequency?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অনুনাদ — বিস্তার সর্বোচ্চ হয়",
+        "en": "Resonance — amplitude becomes maximum"
+      },
+      {
+        "id": "b",
+        "bn": "অবমন্দন — স্পন্দন থেমে যায়",
+        "en": "Damping — vibration stops"
+      },
+      {
+        "id": "c",
+        "bn": "বিট সৃষ্টি হয়",
+        "en": "Beats form"
+      },
+      {
+        "id": "d",
+        "bn": "কম্পাঙ্ক দ্বিগুণ হয়",
+        "en": "Frequency doubles"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "অনুনাদে শক্তি স্থানান্তর সর্বোচ্চ হয়, তাই বিস্তার অনেক বেড়ে যায়; এজন্য সৈন্যদের সেতু পার হতে পা মিলিয়ে চলতে নিষেধ করা হয়।",
+    "explanation_en": "At resonance energy transfer is greatest, so amplitude grows hugely; that is why soldiers break step on bridges."
+  },
+  {
+    "id": "BUP-PHY1-E03-027",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি কণার সরণ x = 0.1 cos(10t) m হলে সর্বোচ্চ ত্বরণ কত?",
+    "question_en": "For x = 0.1 cos(10t) m, what is the maximum acceleration?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "1 m s⁻²",
+        "en": "1 m s⁻²"
+      },
+      {
+        "id": "b",
+        "bn": "100 m s⁻²",
+        "en": "100 m s⁻²"
+      },
+      {
+        "id": "c",
+        "bn": "10 m s⁻²",
+        "en": "10 m s⁻²"
+      },
+      {
+        "id": "d",
+        "bn": "0.1 m s⁻²",
+        "en": "0.1 m s⁻²"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "aₘax = ω²A = 100 × 0.1 = 10 m s⁻²।",
+    "explanation_en": "aₘax = ω²A = 100 × 0.1 = 10 m s⁻²."
+  },
+  {
+    "id": "BUP-PHY1-E03-028",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "লিফট a ত্বরণে উপরে উঠলে ভেতরের সরল দোলকের পর্যায়কাল কত?",
+    "question_en": "In a lift accelerating upward at a, what is a simple pendulum's period?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2π√(L/g)",
+        "en": "2π√(L/g)"
+      },
+      {
+        "id": "b",
+        "bn": "2π√(L/(g − a))",
+        "en": "2π√(L/(g − a))"
+      },
+      {
+        "id": "c",
+        "bn": "2π√(L/a)",
+        "en": "2π√(L/a)"
+      },
+      {
+        "id": "d",
+        "bn": "2π√(L/(g + a))",
+        "en": "2π√(L/(g + a))"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "উপরে ত্বরণে কার্যকর g′ = g + a, তাই T = 2π√(L/(g + a)) — পর্যায়কাল কমে।",
+    "explanation_en": "Accelerating up gives effective g′ = g + a, so T = 2π√(L/(g + a)) — the period falls."
+  },
+  {
+    "id": "BUP-PHY1-E03-029",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "মুক্তভাবে পড়ন্ত লিফটে একটি সরল দোলকের পর্যায়কাল কত?",
+    "question_en": "What is a simple pendulum's period in a freely falling lift?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "b",
+        "bn": "2π√(L/g)",
+        "en": "2π√(L/g)"
+      },
+      {
+        "id": "c",
+        "bn": "অসীম (দোলক দোলে না)",
+        "en": "Infinite (it does not swing)"
+      },
+      {
+        "id": "d",
+        "bn": "π√(L/g)",
+        "en": "π√(L/g)"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "মুক্ত পতনে কার্যকর g = 0, তাই T = 2π√(L/0) → অসীম; দোলক স্পন্দিত হয় না।",
+    "explanation_en": "In free fall effective g = 0, so T = 2π√(L/0) → infinite; the pendulum does not oscillate."
+  },
+  {
+    "id": "BUP-PHY1-E03-030",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Periodic Motion",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "দুটি সরল ছন্দিত স্পন্দনের সরণ x₁ = A sinωt ও x₂ = A cosωt। এদের দশা পার্থক্য কত?",
+    "question_en": "Two SHMs are x₁ = A sinωt and x₂ = A cosωt. What is their phase difference?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0",
+        "en": "0"
+      },
+      {
+        "id": "b",
+        "bn": "π",
+        "en": "π"
+      },
+      {
+        "id": "c",
+        "bn": "π/2",
+        "en": "π/2"
+      },
+      {
+        "id": "d",
+        "bn": "π/4",
+        "en": "π/4"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "A cosωt = A sin(ωt + π/2), তাই দশা পার্থক্য π/2।",
+    "explanation_en": "A cosωt = A sin(ωt + π/2), so the phase difference is π/2."
+  }
+]

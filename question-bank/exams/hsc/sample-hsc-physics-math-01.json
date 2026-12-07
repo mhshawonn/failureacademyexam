@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/exam.schema.json",
+  "slug": "sample-hsc-physics-math-01",
+  "title": "HSC Physics & Higher Math Practice 01 (Sample)",
+  "category": "hsc",
+  "subject": "Physics & Higher Mathematics",
+  "exam_type": "subject",
+  "duration_minutes": 12,
+  "positive_marks": 1,
+  "published": true,
+  "questions": [
+    "HSC-PHY-0001",
+    "HSC-PHY-0002",
+    { "id": "HSC-MATH-0001", "marks": 2 },
+    { "id": "HSC-MATH-0002", "marks": 2 },
+    "HSC-CHE-0001"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../schema/question-file.schema.json",
+  "defaults": {
+    "exam_category": "admission",
+    "section": "bup",
+    "year": 2025
+  },
+  "questions": [
+    {
+      "id": "BUP-MATH-0001",
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "question_bn": "যদি $x + \\frac{1}{x} = 3$ হয়, তবে $x^2 + \\frac{1}{x^2}$ এর মান কত?",
+      "question_en": "If $x + \\frac{1}{x} = 3$, what is the value of $x^2 + \\frac{1}{x^2}$?",
+      "options": [
+        { "id": "a", "bn": "৯", "en": "9" },
+        { "id": "b", "bn": "৭", "en": "7" },
+        { "id": "c", "bn": "১১", "en": "11" },
+        { "id": "d", "bn": "৫", "en": "5" }
+      ],
+      "correct_answer": "b",
+      "explanation_bn": "$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2 = 9 - 2 = 7$",
+      "explanation_en": "$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2 = 9 - 2 = 7$"
+    },
+    {
+      "id": "BUP-MATH-0002",
+      "subject": "Mathematics",
+      "chapter": "Simple Interest",
+      "question_bn": "বার্ষিক ৮% সরল মুনাফায় ৫০০০ টাকার ৩ বছরের মুনাফা কত?",
+      "question_en": "What is the simple interest on Tk 5000 for 3 years at 8% per annum?",
+      "options": [
+        { "id": "a", "bn": "১০০০ টাকা", "en": "Tk 1000" },
+        { "id": "b", "bn": "১২০০ টাকা", "en": "Tk 1200" },
+        { "id": "c", "bn": "১৫০০ টাকা", "en": "Tk 1500" },
+        { "id": "d", "bn": "১২৫০ টাকা", "en": "Tk 1250" }
+      ],
+      "correct_answer": "b",
+      "explanation_en": "$I = \\frac{P \\times r \\times t}{100} = \\frac{5000 \\times 8 \\times 3}{100} = 1200$"
+    },
+    {
+      "id": "BUP-MATH-0003",
+      "subject": "Mathematics",
+      "chapter": "Logarithm",
+      "question_en": "What is the value of $\\log_2 64$?",
+      "options": [
+        { "id": "a", "en": "4" },
+        { "id": "b", "en": "8" },
+        { "id": "c", "en": "32" },
+        { "id": "d", "en": "6" }
+      ],
+      "correct_answer": "d",
+      "explanation_en": "$2^6 = 64$, so $\\log_2 64 = 6$."
+    },
+    {
+      "id": "BUP-ENG-0001",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "question_en": "Choose the word closest in meaning to \"Candid\".",
+      "options": [
+        { "id": "a", "en": "Frank" },
+        { "id": "b", "en": "Secretive" },
+        { "id": "c", "en": "Rude" },
+        { "id": "d", "en": "Clever" }
+      ],
+      "correct_answer": "a",
+      "explanation_en": "\"Candid\" means truthful and straightforward, i.e. frank."
+    },
+    {
+      "id": "BUP-GK-0001",
+      "subject": "General Knowledge",
+      "chapter": "Bangladesh Affairs",
+      "question_bn": "বাংলাদেশের জাতীয় সংসদ ভবনের স্থপতি কে?",
+      "question_en": "Who was the architect of the National Parliament House of Bangladesh?",
+      "options": [
+        { "id": "a", "bn": "মাজহারুল ইসলাম", "en": "Muzharul Islam" },
+        { "id": "b", "bn": "ফজলুর রহমান খান", "en": "Fazlur Rahman Khan" },
+        { "id": "c", "bn": "লুই আই কান", "en": "Louis I. Kahn" },
+        { "id": "d", "bn": "হামিদুর রহমান", "en": "Hamidur Rahman" }
+      ],
+      "correct_answer": "c",
+      "explanation_bn": "জাতীয় সংসদ ভবনের নকশা করেন মার্কিন স্থপতি লুই আই কান।",
+      "explanation_en": "The building was designed by American architect Louis I. Kahn."
+    }
+  ]
+}

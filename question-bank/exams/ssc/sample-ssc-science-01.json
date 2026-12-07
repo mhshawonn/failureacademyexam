@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/exam.schema.json",
+  "slug": "sample-ssc-science-01",
+  "title": "SSC Science & Mathematics Practice 01 (Sample)",
+  "category": "ssc",
+  "subject": "Science & Mathematics",
+  "exam_type": "full",
+  "duration_minutes": 10,
+  "positive_marks": 1,
+  "published": true,
+  "questions": ["SSC-PHY-0001", "SSC-PHY-0002", "SSC-MATH-0001", "SSC-MATH-0002", "SSC-CHE-0001"]
+}

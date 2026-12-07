@@ -1,0 +1,84 @@
+{
+  "$schema": "../../schema/question-file.schema.json",
+  "defaults": {
+    "exam_category": "admission",
+    "section": "varsity",
+    "year": 2025
+  },
+  "questions": [
+    {
+      "id": "VAR-PHY-0001",
+      "subject": "Physics",
+      "chapter": "Force",
+      "question_bn": "বলের SI একক কোনটি?",
+      "question_en": "What is the SI unit of force?",
+      "options": [
+        { "id": "a", "bn": "জুল", "en": "Joule" },
+        { "id": "b", "bn": "নিউটন", "en": "Newton" },
+        { "id": "c", "bn": "ওয়াট", "en": "Watt" },
+        { "id": "d", "bn": "প্যাসকেল", "en": "Pascal" }
+      ],
+      "correct_answer": "b",
+      "explanation_en": "$1\\,\\text{N} = 1\\,\\text{kg}\\,\\text{m}\\,\\text{s}^{-2}$"
+    },
+    {
+      "id": "VAR-PHY-0002",
+      "subject": "Physics",
+      "chapter": "Motion",
+      "question_bn": "স্থির অবস্থা থেকে একটি বস্তু $2\\,\\text{m s}^{-2}$ সমত্বরণে চলতে শুরু করলে $5\\,\\text{s}$ পর এর বেগ কত হবে?",
+      "question_en": "A body starts from rest with a uniform acceleration of $2\\,\\text{m s}^{-2}$. What is its velocity after $5\\,\\text{s}$?",
+      "options": [
+        { "id": "a", "en": "$5\\,\\text{m s}^{-1}$" },
+        { "id": "b", "en": "$7\\,\\text{m s}^{-1}$" },
+        { "id": "c", "en": "$10\\,\\text{m s}^{-1}$" },
+        { "id": "d", "en": "$25\\,\\text{m s}^{-1}$" }
+      ],
+      "correct_answer": "c",
+      "explanation_en": "$v = u + at = 0 + 2 \\times 5 = 10\\,\\text{m s}^{-1}$"
+    },
+    {
+      "id": "VAR-CHE-0001",
+      "subject": "Chemistry",
+      "chapter": "Chemical Reactions",
+      "question_en": "Complete the balanced equation: $\\ce{2H2 + O2 -> ?}$",
+      "options": [
+        { "id": "a", "en": "$\\ce{H2O}$" },
+        { "id": "b", "en": "$\\ce{2H2O}$" },
+        { "id": "c", "en": "$\\ce{H2O2}$" },
+        { "id": "d", "en": "$\\ce{2H2O2}$" }
+      ],
+      "correct_answer": "b",
+      "explanation_en": "Four H atoms and two O atoms on the left give $\\ce{2H2O}$ on the right."
+    },
+    {
+      "id": "VAR-CHE-0002",
+      "subject": "Chemistry",
+      "chapter": "Acids and Bases",
+      "question_bn": "২৫°C তাপমাত্রায় বিশুদ্ধ পানির pH কত?",
+      "question_en": "What is the pH of pure water at 25°C?",
+      "options": [
+        { "id": "a", "en": "0" },
+        { "id": "b", "en": "1" },
+        { "id": "c", "en": "7" },
+        { "id": "d", "en": "14" }
+      ],
+      "correct_answer": "c",
+      "explanation_en": "$[\\ce{H+}] = 10^{-7}\\,\\text{M}$, so $\\text{pH} = 7$."
+    },
+    {
+      "id": "VAR-BIO-0001",
+      "subject": "Biology",
+      "chapter": "Cell Biology",
+      "question_bn": "কোষের শক্তিঘর বলা হয় কোনটিকে?",
+      "question_en": "Which organelle is called the powerhouse of the cell?",
+      "options": [
+        { "id": "a", "bn": "রাইবোসোম", "en": "Ribosome" },
+        { "id": "b", "bn": "গলগি বস্তু", "en": "Golgi body" },
+        { "id": "c", "bn": "লাইসোসোম", "en": "Lysosome" },
+        { "id": "d", "bn": "মাইটোকন্ড্রিয়া", "en": "Mitochondria" }
+      ],
+      "correct_answer": "d",
+      "explanation_bn": "মাইটোকন্ড্রিয়ায় কোষীয় শ্বসনের মাধ্যমে ATP তৈরি হয়।"
+    }
+  ]
+}

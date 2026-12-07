@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "BUP-CHE1-E01-001",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) বিক্রিয়ার Kₚ ও K_c এর সম্পর্ক কোনটি?",
+    "question_en": "What is the relation between Kₚ and K_c for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "Kₚ = K_c(RT)",
+        "en": "Kₚ = K_c(RT)"
+      },
+      {
+        "id": "b",
+        "bn": "Kₚ = K_c(RT)⁻¹",
+        "en": "Kₚ = K_c(RT)⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "Kₚ = K_c",
+        "en": "Kₚ = K_c"
+      },
+      {
+        "id": "d",
+        "bn": "Kₚ = K_c(RT)²",
+        "en": "Kₚ = K_c(RT)²"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "Δn = 2 − 3 = −1; Kₚ = K_c(RT)^(Δn) = K_c(RT)⁻¹।",
+    "explanation_en": "Δn = 2 − 3 = −1; Kₚ = K_c(RT)^(Δn) = K_c(RT)⁻¹."
+  },
+  {
+    "id": "BUP-CHE1-E01-002",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "H₂(g) + I₂(g) ⇌ 2HI(g) বিক্রিয়ায় চাপ বৃদ্ধি করলে কী ঘটবে?",
+    "question_en": "What happens when pressure is increased in H₂(g) + I₂(g) ⇌ 2HI(g)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সাম্য ডানে সরবে",
+        "en": "Equilibrium shifts right"
+      },
+      {
+        "id": "b",
+        "bn": "সাম্য বামে সরবে",
+        "en": "Equilibrium shifts left"
+      },
+      {
+        "id": "c",
+        "bn": "K_c বাড়বে",
+        "en": "K_c increases"
+      },
+      {
+        "id": "d",
+        "bn": "সাম্যের অবস্থান অপরিবর্তিত থাকবে",
+        "en": "Equilibrium position is unchanged"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "উভয় পাশে গ্যাসের মোল সংখ্যা সমান (Δn = 0), তাই চাপের প্রভাব নেই।",
+    "explanation_en": "Both sides have equal gas moles (Δn = 0), so pressure has no effect."
+  },
+  {
+    "id": "BUP-CHE1-E01-003",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "N₂ + 3H₂ ⇌ 2NH₃; ΔH = −92 kJ। NH₃ এর উৎপাদন বাড়াতে কোন শর্ত অনুকূল?",
+    "question_en": "N₂ + 3H₂ ⇌ 2NH₃; ΔH = −92 kJ. Which condition favours more NH₃?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "উচ্চ চাপ ও নিম্ন তাপমাত্রা",
+        "en": "High pressure and low temperature"
+      },
+      {
+        "id": "b",
+        "bn": "নিম্ন চাপ ও উচ্চ তাপমাত্রা",
+        "en": "Low pressure and high temperature"
+      },
+      {
+        "id": "c",
+        "bn": "উচ্চ চাপ ও উচ্চ তাপমাত্রা",
+        "en": "High pressure and high temperature"
+      },
+      {
+        "id": "d",
+        "bn": "নিম্ন চাপ ও নিম্ন তাপমাত্রা",
+        "en": "Low pressure and low temperature"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "মোল সংখ্যা কমে (4 → 2) বলে উচ্চ চাপ এবং তাপোৎপাদী বলে নিম্ন তাপমাত্রা অনুকূল (লা-শাতেলিয়ে নীতি)।",
+    "explanation_en": "Moles fall (4 → 2) so high pressure helps, and it is exothermic so low temperature helps (Le Chatelier)."
+  },
+  {
+    "id": "BUP-CHE1-E01-004",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কোনো বিক্রিয়ার হার = k[A]²[B]। A এর ঘনমাত্রা দ্বিগুণ ও B এর অর্ধেক করলে হার কতগুণ হবে?",
+    "question_en": "Rate = k[A]²[B]. If [A] is doubled and [B] halved, how does the rate change?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4 গুণ",
+        "en": "4 times"
+      },
+      {
+        "id": "b",
+        "bn": "অপরিবর্তিত",
+        "en": "Unchanged"
+      },
+      {
+        "id": "c",
+        "bn": "2 গুণ",
+        "en": "2 times"
+      },
+      {
+        "id": "d",
+        "bn": "8 গুণ",
+        "en": "8 times"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "হার ∝ (2)² × (1/2) = 2 গুণ।",
+    "explanation_en": "Rate ∝ (2)² × (1/2) = 2 times."
+  },
+  {
+    "id": "BUP-CHE1-E01-005",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "প্রথম ক্রম বিক্রিয়ার হার ধ্রুবকের একক কোনটি?",
+    "question_en": "What is the unit of the rate constant of a first-order reaction?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "mol L⁻¹ s⁻¹",
+        "en": "mol L⁻¹ s⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "s⁻¹",
+        "en": "s⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "L mol⁻¹ s⁻¹",
+        "en": "L mol⁻¹ s⁻¹"
+      },
+      {
+        "id": "d",
+        "bn": "L² mol⁻² s⁻¹",
+        "en": "L² mol⁻² s⁻¹"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "k এর একক (mol L⁻¹)¹⁻ⁿ s⁻¹; n = 1 হলে s⁻¹।",
+    "explanation_en": "k has units (mol L⁻¹)¹⁻ⁿ s⁻¹; for n = 1 it is s⁻¹."
+  },
+  {
+    "id": "BUP-CHE1-E01-006",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি প্রথম ক্রম বিক্রিয়ার অর্ধায়ু 20 min। বিক্রিয়কের 75% বিয়োজিত হতে কত সময় লাগবে?",
+    "question_en": "A first-order reaction has a half-life of 20 min. How long until 75% of the reactant has reacted?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "30 min",
+        "en": "30 min"
+      },
+      {
+        "id": "b",
+        "bn": "60 min",
+        "en": "60 min"
+      },
+      {
+        "id": "c",
+        "bn": "80 min",
+        "en": "80 min"
+      },
+      {
+        "id": "d",
+        "bn": "40 min",
+        "en": "40 min"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "75% বিয়োজন মানে 25% অবশিষ্ট = দুটি অর্ধায়ু = 2 × 20 = 40 min।",
+    "explanation_en": "75% reacted leaves 25% = two half-lives = 2 × 20 = 40 min."
+  },
+  {
+    "id": "BUP-CHE1-E01-007",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "10⁻⁸ M HCl দ্রবণের pH প্রায় কত?",
+    "question_en": "What is the approximate pH of 10⁻⁸ M HCl?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "8",
+        "en": "8"
+      },
+      {
+        "id": "b",
+        "bn": "6.98",
+        "en": "6.98"
+      },
+      {
+        "id": "c",
+        "bn": "7.02",
+        "en": "7.02"
+      },
+      {
+        "id": "d",
+        "bn": "6",
+        "en": "6"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "পানির নিজস্ব [H⁺] = 10⁻⁷ উপেক্ষা করা যায় না; মোট [H⁺] ≈ 1.05 × 10⁻⁷, pH ≈ 6.98 (এসিড দ্রবণ ক্ষারীয় হতে পারে না)।",
+    "explanation_en": "Water's own [H⁺] = 10⁻⁷ cannot be ignored; total [H⁺] ≈ 1.05 × 10⁻⁷, pH ≈ 6.98 (an acid solution cannot be basic)."
+  },
+  {
+    "id": "BUP-CHE1-E01-008",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "0.005 M Ba(OH)₂ দ্রবণের pH কত?",
+    "question_en": "What is the pH of 0.005 M Ba(OH)₂?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "12",
+        "en": "12"
+      },
+      {
+        "id": "b",
+        "bn": "11.7",
+        "en": "11.7"
+      },
+      {
+        "id": "c",
+        "bn": "2",
+        "en": "2"
+      },
+      {
+        "id": "d",
+        "bn": "2.3",
+        "en": "2.3"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "[OH⁻] = 2 × 0.005 = 0.01 M; pOH = 2; pH = 14 − 2 = 12।",
+    "explanation_en": "[OH⁻] = 2 × 0.005 = 0.01 M; pOH = 2; pH = 14 − 2 = 12."
+  },
+  {
+    "id": "BUP-CHE1-E01-009",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "0.1 M CH₃COOH ও 0.1 M CH₃COONa মিশ্রণের pH কত? [Kₐ = 1.8 × 10⁻⁵]",
+    "question_en": "What is the pH of a mixture of 0.1 M CH₃COOH and 0.1 M CH₃COONa? [Kₐ = 1.8 × 10⁻⁵]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4.0",
+        "en": "4.0"
+      },
+      {
+        "id": "b",
+        "bn": "5.74",
+        "en": "5.74"
+      },
+      {
+        "id": "c",
+        "bn": "7.0",
+        "en": "7.0"
+      },
+      {
+        "id": "d",
+        "bn": "4.74",
+        "en": "4.74"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "হেন্ডারসন সমীকরণ: pH = pKₐ + log([লবণ]/[এসিড]) = 4.74 + log1 = 4.74।",
+    "explanation_en": "Henderson equation: pH = pKₐ + log([salt]/[acid]) = 4.74 + log1 = 4.74."
+  },
+  {
+    "id": "BUP-CHE1-E01-010",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "নিচের কোন লবণের জলীয় দ্রবণ ক্ষারীয়?",
+    "question_en": "Which salt gives a basic aqueous solution?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "NH₄Cl",
+        "en": "NH₄Cl"
+      },
+      {
+        "id": "b",
+        "bn": "NaCl",
+        "en": "NaCl"
+      },
+      {
+        "id": "c",
+        "bn": "Na₂CO₃",
+        "en": "Na₂CO₃"
+      },
+      {
+        "id": "d",
+        "bn": "CuSO₄",
+        "en": "CuSO₄"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "Na₂CO₃ সবল ক্ষার ও দুর্বল এসিডের লবণ; CO₃²⁻ আর্দ্রবিশ্লেষিত হয়ে OH⁻ দেয়। NH₄Cl ও CuSO₄ অম্লীয়, NaCl নিরপেক্ষ।",
+    "explanation_en": "Na₂CO₃ is a salt of a strong base and weak acid; CO₃²⁻ hydrolyses to give OH⁻. NH₄Cl and CuSO₄ are acidic, NaCl neutral."
+  },
+  {
+    "id": "BUP-CHE1-E01-011",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "CaF₂ এর দ্রাব্যতা s mol L⁻¹ হলে এর দ্রাব্যতা গুণফল কত?",
+    "question_en": "If the solubility of CaF₂ is s mol L⁻¹, what is its solubility product?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "s²",
+        "en": "s²"
+      },
+      {
+        "id": "b",
+        "bn": "2s²",
+        "en": "2s²"
+      },
+      {
+        "id": "c",
+        "bn": "4s³",
+        "en": "4s³"
+      },
+      {
+        "id": "d",
+        "bn": "27s⁴",
+        "en": "27s⁴"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "CaF₂ ⇌ Ca²⁺ (s) + 2F⁻ (2s); Kₛₚ = s(2s)² = 4s³।",
+    "explanation_en": "CaF₂ ⇌ Ca²⁺ (s) + 2F⁻ (2s); Kₛₚ = s(2s)² = 4s³."
+  },
+  {
+    "id": "BUP-CHE1-E01-012",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "AgCl এর সম্পৃক্ত দ্রবণে NaCl যোগ করলে AgCl এর দ্রাব্যতা কমে যায়। এর কারণ কোনটি?",
+    "question_en": "Adding NaCl to saturated AgCl solution lowers the solubility of AgCl. Why?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সম-আয়ন প্রভাব",
+        "en": "Common-ion effect"
+      },
+      {
+        "id": "b",
+        "bn": "আর্দ্রবিশ্লেষণ",
+        "en": "Hydrolysis"
+      },
+      {
+        "id": "c",
+        "bn": "জটিল আয়ন গঠন",
+        "en": "Complex-ion formation"
+      },
+      {
+        "id": "d",
+        "bn": "লবণ প্রভাব বৃদ্ধি",
+        "en": "Salt effect"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "Cl⁻ আয়ন বাড়ায় আয়নিক গুণফল Kₛₚ ছাড়িয়ে যায়, ফলে AgCl অধঃক্ষিপ্ত হয়।",
+    "explanation_en": "Extra Cl⁻ pushes the ionic product above Kₛₚ, so AgCl precipitates."
+  },
+  {
+    "id": "BUP-CHE1-E01-013",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সাম্যাবস্থায় ΔG এর মান কত?",
+    "question_en": "What is the value of ΔG at equilibrium?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ধনাত্মক",
+        "en": "Positive"
+      },
+      {
+        "id": "b",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "c",
+        "bn": "ঋণাত্মক",
+        "en": "Negative"
+      },
+      {
+        "id": "d",
+        "bn": "অসীম",
+        "en": "Infinite"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "সাম্যাবস্থায় সম্মুখ ও পশ্চাৎ বিক্রিয়ার প্রবণতা সমান, ΔG = 0; আর ΔG° = −RT lnK।",
+    "explanation_en": "At equilibrium forward and backward tendencies balance, ΔG = 0; and ΔG° = −RT lnK."
+  },
+  {
+    "id": "BUP-CHE1-E01-014",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "CH₄ এর দহন তাপ −890 kJ mol⁻¹। 8 g CH₄ পোড়ালে কত তাপ নির্গত হবে?",
+    "question_en": "The heat of combustion of CH₄ is −890 kJ mol⁻¹. How much heat is released by burning 8 g of CH₄?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "890 kJ",
+        "en": "890 kJ"
+      },
+      {
+        "id": "b",
+        "bn": "222.5 kJ",
+        "en": "222.5 kJ"
+      },
+      {
+        "id": "c",
+        "bn": "1780 kJ",
+        "en": "1780 kJ"
+      },
+      {
+        "id": "d",
+        "bn": "445 kJ",
+        "en": "445 kJ"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "8 g CH₄ = 0.5 mol; তাপ = 0.5 × 890 = 445 kJ।",
+    "explanation_en": "8 g CH₄ = 0.5 mol; heat = 0.5 × 890 = 445 kJ."
+  },
+  {
+    "id": "BUP-CHE1-E01-015",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সবল এসিড ও সবল ক্ষারের প্রশমন তাপ প্রায় কত?",
+    "question_en": "What is the approximate heat of neutralisation of a strong acid by a strong base?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "−57.3 kJ mol⁻¹",
+        "en": "−57.3 kJ mol⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "−13.7 kJ mol⁻¹",
+        "en": "−13.7 kJ mol⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "−100 kJ mol⁻¹",
+        "en": "−100 kJ mol⁻¹"
+      },
+      {
+        "id": "d",
+        "bn": "+57.3 kJ mol⁻¹",
+        "en": "+57.3 kJ mol⁻¹"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "সবল এসিড-ক্ষারে মূলত H⁺ + OH⁻ → H₂O ঘটে, তাই মান প্রায় −57.3 kJ mol⁻¹ (−13.7 kcal); দুর্বল এসিডে মান কম।",
+    "explanation_en": "Strong acid–base neutralisation is just H⁺ + OH⁻ → H₂O, about −57.3 kJ mol⁻¹ (−13.7 kcal); weak acids give less."
+  },
+  {
+    "id": "BUP-CHE1-E01-016",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "হেসের তাপ সমষ্টিকরণ সূত্র কোন নীতির উপর প্রতিষ্ঠিত?",
+    "question_en": "Hess's law of heat summation is based on which principle?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ভর সংরক্ষণ",
+        "en": "Conservation of mass"
+      },
+      {
+        "id": "b",
+        "bn": "ভরক্রিয়া সূত্র",
+        "en": "Law of mass action"
+      },
+      {
+        "id": "c",
+        "bn": "শক্তির সংরক্ষণ",
+        "en": "Conservation of energy"
+      },
+      {
+        "id": "d",
+        "bn": "লা-শাতেলিয়ে নীতি",
+        "en": "Le Chatelier's principle"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "এনথালপি অবস্থা অপেক্ষক; পথ যাই হোক মোট তাপ পরিবর্তন একই — যা শক্তির সংরক্ষণ নীতির ফল।",
+    "explanation_en": "Enthalpy is a state function; total heat change is the same by any path — a result of energy conservation."
+  },
+  {
+    "id": "BUP-CHE1-E01-017",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি দুর্বল এসিডের বিয়োজন ধ্রুবক Kₐ এবং ঘনমাত্রা C হলে বিয়োজন মাত্রা α কত? (α ≪ 1)",
+    "question_en": "For a weak acid with dissociation constant Kₐ and concentration C, what is the degree of dissociation α? (α ≪ 1)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "Kₐ/C",
+        "en": "Kₐ/C"
+      },
+      {
+        "id": "b",
+        "bn": "√(KₐC)",
+        "en": "√(KₐC)"
+      },
+      {
+        "id": "c",
+        "bn": "√(C/Kₐ)",
+        "en": "√(C/Kₐ)"
+      },
+      {
+        "id": "d",
+        "bn": "√(Kₐ/C)",
+        "en": "√(Kₐ/C)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "অস্টওয়াল্ডের লঘুকরণ সূত্র: Kₐ = Cα² ⇒ α = √(Kₐ/C); লঘু করলে α বাড়ে।",
+    "explanation_en": "Ostwald's dilution law: Kₐ = Cα² ⇒ α = √(Kₐ/C); dilution raises α."
+  },
+  {
+    "id": "BUP-CHE1-E01-018",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "মিথাইল অরেঞ্জ নির্দেশকের বর্ণ পরিবর্তনের pH পরিসর কোনটি?",
+    "question_en": "What is the pH range of colour change of methyl orange?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "8.3–10",
+        "en": "8.3–10"
+      },
+      {
+        "id": "b",
+        "bn": "3.1–4.4",
+        "en": "3.1–4.4"
+      },
+      {
+        "id": "c",
+        "bn": "6.0–7.6",
+        "en": "6.0–7.6"
+      },
+      {
+        "id": "d",
+        "bn": "4.4–6.2",
+        "en": "4.4–6.2"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "মিথাইল অরেঞ্জ 3.1–4.4 পরিসরে লাল থেকে হলুদ হয়; তাই সবল এসিড–দুর্বল ক্ষার টাইট্রেশনে উপযোগী। ফেনলফথালিন 8.3–10।",
+    "explanation_en": "Methyl orange turns red to yellow over 3.1–4.4, so it suits strong acid–weak base titrations. Phenolphthalein is 8.3–10."
+  },
+  {
+    "id": "BUP-CHE1-E01-019",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "CH₃COOH বনাম NaOH টাইট্রেশনে কোন নির্দেশক উপযুক্ত?",
+    "question_en": "Which indicator suits the titration of CH₃COOH with NaOH?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "মিথাইল অরেঞ্জ",
+        "en": "Methyl orange"
+      },
+      {
+        "id": "b",
+        "bn": "মিথাইল রেড",
+        "en": "Methyl red"
+      },
+      {
+        "id": "c",
+        "bn": "ফেনলফথালিন",
+        "en": "Phenolphthalein"
+      },
+      {
+        "id": "d",
+        "bn": "যেকোনো নির্দেশক",
+        "en": "Any indicator"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "দুর্বল এসিড–সবল ক্ষারের সমতুল্য বিন্দু ক্ষারীয় (pH ≈ 8.7), যা ফেনলফথালিনের পরিসরে পড়ে।",
+    "explanation_en": "The weak acid–strong base equivalence point is basic (pH ≈ 8.7), within phenolphthalein's range."
+  },
+  {
+    "id": "BUP-CHE1-E01-020",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Chemical Changes",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "25°C এ কোনো দ্রবণের [OH⁻] = 10⁻⁴ M হলে [H⁺] কত?",
+    "question_en": "At 25°C a solution has [OH⁻] = 10⁻⁴ M. What is [H⁺]?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "10⁻⁴ M",
+        "en": "10⁻⁴ M"
+      },
+      {
+        "id": "b",
+        "bn": "10⁻⁷ M",
+        "en": "10⁻⁷ M"
+      },
+      {
+        "id": "c",
+        "bn": "10⁻¹⁴ M",
+        "en": "10⁻¹⁴ M"
+      },
+      {
+        "id": "d",
+        "bn": "10⁻¹⁰ M",
+        "en": "10⁻¹⁰ M"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "[H⁺] = K_w/[OH⁻] = 10⁻¹⁴/10⁻⁴ = 10⁻¹⁰ M।",
+    "explanation_en": "[H⁺] = K_w/[OH⁻] = 10⁻¹⁴/10⁻⁴ = 10⁻¹⁰ M."
+  },
+  {
+    "id": "BUP-CHE1-E01-021",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সিরকা (vinegar) হলো প্রায় কত শতাংশ অ্যাসিটিক এসিডের জলীয় দ্রবণ?",
+    "question_en": "Vinegar is an aqueous solution of about what percentage of acetic acid?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "30–40%",
+        "en": "30–40%"
+      },
+      {
+        "id": "b",
+        "bn": "4–8%",
+        "en": "4–8%"
+      },
+      {
+        "id": "c",
+        "bn": "50%",
+        "en": "50%"
+      },
+      {
+        "id": "d",
+        "bn": "0.1%",
+        "en": "0.1%"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "খাদ্য সংরক্ষণে ব্যবহৃত সিরকায় 4–8% CH₃COOH থাকে; এর অম্লীয় মাধ্যম জীবাণুর বৃদ্ধি রোধ করে।",
+    "explanation_en": "Food vinegar holds 4–8% CH₃COOH; its acidity stops microbial growth."
+  },
+  {
+    "id": "BUP-CHE1-E01-022",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "খাদ্য সংরক্ষণে সোডিয়াম বেনজোয়েট কোন ধরনের খাদ্যে বেশি কার্যকর?",
+    "question_en": "In which kind of food is sodium benzoate most effective as a preservative?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অম্লীয় খাদ্য (pH < 4.5)",
+        "en": "Acidic food (pH < 4.5)"
+      },
+      {
+        "id": "b",
+        "bn": "ক্ষারীয় খাদ্য",
+        "en": "Basic food"
+      },
+      {
+        "id": "c",
+        "bn": "নিরপেক্ষ খাদ্য",
+        "en": "Neutral food"
+      },
+      {
+        "id": "d",
+        "bn": "শুকনো খাদ্য",
+        "en": "Dry food"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "অম্লীয় মাধ্যমে বেনজোয়েট মুক্ত বেনজোয়িক এসিডে পরিণত হয়, যা জীবাণুর কোষে প্রবেশ করে বৃদ্ধি রোধ করে।",
+    "explanation_en": "In acid, benzoate becomes free benzoic acid, which enters microbial cells and stops growth."
+  },
+  {
+    "id": "BUP-CHE1-E01-023",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "দই তৈরিতে কোন ব্যাকটেরিয়া ব্যবহৃত হয়?",
+    "question_en": "Which bacterium is used to make yoghurt?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "Escherichia coli",
+        "en": "Escherichia coli"
+      },
+      {
+        "id": "b",
+        "bn": "Rhizobium",
+        "en": "Rhizobium"
+      },
+      {
+        "id": "c",
+        "bn": "Lactobacillus",
+        "en": "Lactobacillus"
+      },
+      {
+        "id": "d",
+        "bn": "Clostridium",
+        "en": "Clostridium"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "Lactobacillus দুধের ল্যাকটোজকে ল্যাকটিক এসিডে গাঁজন করে, ফলে কেসিন জমাট বেঁধে দই হয়।",
+    "explanation_en": "Lactobacillus ferments lactose to lactic acid, which curdles casein into yoghurt."
+  },
+  {
+    "id": "BUP-CHE1-E01-024",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সাবানের রাসায়নিক প্রকৃতি কী?",
+    "question_en": "What is soap chemically?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "উচ্চতর ফ্যাটি এসিডের সোডিয়াম বা পটাসিয়াম লবণ",
+        "en": "Sodium or potassium salt of higher fatty acids"
+      },
+      {
+        "id": "b",
+        "bn": "অ্যালকাইল বেনজিন সালফোনেট",
+        "en": "Alkyl benzene sulphonate"
+      },
+      {
+        "id": "c",
+        "bn": "গ্লিসারলের এস্টার",
+        "en": "Ester of glycerol"
+      },
+      {
+        "id": "d",
+        "bn": "অ্যামিনো এসিডের লবণ",
+        "en": "Salt of amino acids"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "তেল/চর্বিকে NaOH দিয়ে সাবানীকরণে সাবান (যেমন C₁₇H₃₅COONa) ও গ্লিসারল তৈরি হয়; অ্যালকাইল বেনজিন সালফোনেট হলো ডিটারজেন্ট।",
+    "explanation_en": "Saponifying fat with NaOH gives soap (e.g. C₁₇H₃₅COONa) and glycerol; alkyl benzene sulphonate is a detergent."
+  },
+  {
+    "id": "BUP-CHE1-E01-025",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "খর পানিতে ডিটারজেন্ট সাবানের চেয়ে ভালো কাজ করে কেন?",
+    "question_en": "Why do detergents work better than soap in hard water?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ডিটারজেন্ট বেশি ক্ষারীয় বলে",
+        "en": "Detergents are more alkaline"
+      },
+      {
+        "id": "b",
+        "bn": "ডিটারজেন্টের Ca²⁺/Mg²⁺ লবণ দ্রবণীয় বলে",
+        "en": "Their Ca²⁺/Mg²⁺ salts are soluble"
+      },
+      {
+        "id": "c",
+        "bn": "ডিটারজেন্টে গ্লিসারল থাকে বলে",
+        "en": "Detergents contain glycerol"
+      },
+      {
+        "id": "d",
+        "bn": "ডিটারজেন্ট দ্রুত জৈব ভাঙে বলে",
+        "en": "Detergents biodegrade faster"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "সাবান Ca²⁺/Mg²⁺ এর সাথে অদ্রবণীয় তলানি (scum) দেয়, কিন্তু সালফোনেট ডিটারজেন্টের এসব লবণ দ্রবণীয়, তাই ফেনা হয়।",
+    "explanation_en": "Soap forms insoluble scum with Ca²⁺/Mg²⁺, but sulphonate detergents' salts stay soluble, so they lather."
+  },
+  {
+    "id": "BUP-CHE1-E01-026",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ব্লিচিং পাউডারের কার্যকর উপাদান কোনটি?",
+    "question_en": "What is the active ingredient of bleaching powder?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "CaCO₃",
+        "en": "CaCO₃"
+      },
+      {
+        "id": "b",
+        "bn": "CaO",
+        "en": "CaO"
+      },
+      {
+        "id": "c",
+        "bn": "Ca(OCl)Cl",
+        "en": "Ca(OCl)Cl"
+      },
+      {
+        "id": "d",
+        "bn": "CaSO₄",
+        "en": "CaSO₄"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "ব্লিচিং পাউডার Ca(OCl)Cl, যা থেকে মুক্ত ক্লোরিন (OCl⁻) জারণের মাধ্যমে রং নষ্ট ও জীবাণু ধ্বংস করে।",
+    "explanation_en": "Bleaching powder is Ca(OCl)Cl; its available chlorine (OCl⁻) oxidises dyes and kills germs."
+  },
+  {
+    "id": "BUP-CHE1-E01-027",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "টয়লেট ক্লিনারে সাধারণত কোন এসিড ব্যবহৃত হয়?",
+    "question_en": "Which acid is commonly used in toilet cleaners?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "HCl",
+        "en": "HCl"
+      },
+      {
+        "id": "b",
+        "bn": "HNO₃",
+        "en": "HNO₃"
+      },
+      {
+        "id": "c",
+        "bn": "H₃PO₄ শুধু",
+        "en": "H₃PO₄ only"
+      },
+      {
+        "id": "d",
+        "bn": "CH₃COOH",
+        "en": "CH₃COOH"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "টয়লেট ক্লিনারে লঘু HCl থাকে, যা CaCO₃ জাতীয় দাগ দ্রবীভূত করে; ব্লিচের সাথে মেশালে বিষাক্ত Cl₂ উৎপন্ন হয়।",
+    "explanation_en": "Toilet cleaners contain dilute HCl, which dissolves CaCO₃ stains; mixing with bleach releases toxic Cl₂."
+  },
+  {
+    "id": "BUP-CHE1-E01-028",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গ্লাস ক্লিনারে সাধারণত কোন ক্ষারীয় উপাদান থাকে?",
+    "question_en": "Which basic substance is commonly found in glass cleaners?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "NaOH",
+        "en": "NaOH"
+      },
+      {
+        "id": "b",
+        "bn": "NH₃ (অ্যামোনিয়া দ্রবণ)",
+        "en": "NH₃ (ammonia solution)"
+      },
+      {
+        "id": "c",
+        "bn": "Ca(OH)₂",
+        "en": "Ca(OH)₂"
+      },
+      {
+        "id": "d",
+        "bn": "KOH",
+        "en": "KOH"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "অ্যামোনিয়া দ্রবণ তেল-চর্বির দাগ সরায় এবং দ্রুত উদ্বায়ী হয়ে দাগ না রেখে শুকিয়ে যায়।",
+    "explanation_en": "Ammonia solution removes greasy marks and evaporates quickly without streaks."
+  },
+  {
+    "id": "BUP-CHE1-E01-029",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "খাদ্য সংরক্ষণে লবণ ও চিনি কোন প্রক্রিয়ায় জীবাণু ধ্বংস করে?",
+    "question_en": "How do salt and sugar preserve food against microbes?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "জারণ",
+        "en": "Oxidation"
+      },
+      {
+        "id": "b",
+        "bn": "বিজারণ",
+        "en": "Reduction"
+      },
+      {
+        "id": "c",
+        "bn": "আর্দ্রবিশ্লেষণ",
+        "en": "Hydrolysis"
+      },
+      {
+        "id": "d",
+        "bn": "অভিস্রবণ (জীবাণুকোষ থেকে পানি বের করে)",
+        "en": "Osmosis (drawing water out of microbial cells)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "ঘন লবণ/চিনির দ্রবণ অতিসারক (hypertonic), যা অভিস্রবণে জীবাণুকোষ থেকে পানি টেনে নিয়ে প্লাজমোলাইসিস ঘটায়।",
+    "explanation_en": "Concentrated salt/sugar is hypertonic; osmosis pulls water out of microbial cells, causing plasmolysis."
+  },
+  {
+    "id": "BUP-CHE1-E01-030",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Chemistry",
+    "chapter": "Working Chemistry",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ফরমালিন কী?",
+    "question_en": "What is formalin?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "40% HCHO এর জলীয় দ্রবণ",
+        "en": "40% aqueous HCHO"
+      },
+      {
+        "id": "b",
+        "bn": "40% CH₃OH এর দ্রবণ",
+        "en": "40% CH₃OH solution"
+      },
+      {
+        "id": "c",
+        "bn": "40% CH₃COOH",
+        "en": "40% CH₃COOH"
+      },
+      {
+        "id": "d",
+        "bn": "গ্লুকোজের দ্রবণ",
+        "en": "Glucose solution"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "ফরমালিন 37–40% ফরমালডিহাইডের জলীয় দ্রবণ, যা মৃতদেহ সংরক্ষণে ব্যবহৃত; খাদ্যে মেশানো বেআইনি ও ক্ষতিকর।",
+    "explanation_en": "Formalin is 37–40% aqueous formaldehyde used to preserve specimens; adding it to food is illegal and harmful."
+  }
+]
