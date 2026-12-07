@@ -66,6 +66,7 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
   const [saved, setSaved] = useState<SavedSession | null>(null)
   const [confirmOpen, setConfirmOpen] = useState(false)
   const [paletteOpen, setPaletteOpen] = useState(false)
+  const [dir, setDir] = useState<'next' | 'prev'>('next')
   const submittingRef = useRef(false)
   const questionTopRef = useRef<HTMLDivElement>(null)
 
@@ -132,12 +133,13 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
   const goTo = useCallback(
     (index: number) => {
       const next = Math.min(Math.max(0, index), questions.length - 1)
+      setDir(next >= current ? 'next' : 'prev')
       setCurrent(next)
       setVisited((v) => (v.has(questions[next].id) ? v : new Set(v).add(questions[next].id)))
       setPaletteOpen(false)
       questionTopRef.current?.scrollIntoView({ block: 'start' })
     },
-    [questions],
+    [questions, current],
   )
 
   const resetState = () => {
@@ -240,11 +242,17 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
             role="timer"
             aria-label={`Time remaining ${formatClock(remaining)}`}
             className={cn(
-              'flex items-center rounded-lg border px-3 py-1.5 font-mono text-lg font-bold tabular-nums',
-              lowTime ? 'animate-pulse border-primary bg-primary/15 text-primary' : 'border-gold/40 text-gold',
+              'relative flex items-center overflow-hidden rounded-lg border px-3 py-1.5 font-mono text-lg font-bold tabular-nums transition-colors duration-300',
+              lowTime ? 'fa-urgent border-primary bg-primary/15 text-primary' : 'border-gold/40 text-gold',
             )}
           >
             {formatClock(remaining)}
+            <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-current/15">
+              <span
+                className="block h-full origin-left bg-current transition-transform duration-300 ease-linear"
+                style={{ transform: `scaleX(${exam.durationSeconds ? remaining / exam.durationSeconds : 0})` }}
+              />
+            </span>
           </div>
           <Button variant="outline" size="icon-lg" className="lg:hidden" onClick={() => setPaletteOpen(true)} aria-label="Open question palette">
             <Grid3x3 aria-hidden="true" />
@@ -255,7 +263,7 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
           </Button>
         </div>
         <div className="h-1 bg-secondary" aria-hidden="true">
-          <div className="h-full bg-success transition-all" style={{ width: `${(answeredCount / questions.length) * 100}%` }} />
+          <div className="h-full origin-left bg-success transition-transform duration-500 ease-[var(--ease-out)]" style={{ transform: `scaleX(${answeredCount / questions.length})` }} />
         </div>
       </header>
 
@@ -278,7 +286,9 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
             </div>
           )}
 
-          <QuestionView question={question} index={current} total={questions.length} selected={answers[question.id]} disabled={locked} onSelect={select} />
+          <div key={question.id} className={dir === 'next' ? 'fa-q-next' : 'fa-q-prev'}>
+            <QuestionView question={question} index={current} total={questions.length} selected={answers[question.id]} disabled={locked} onSelect={select} />
+          </div>
 
           <div className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 p-3 backdrop-blur lg:static lg:border-0 lg:bg-transparent lg:p-0">
             <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-2">

@@ -30,3 +30,6 @@ next-env.d.ts
 
 # project uses pnpm (pnpm-lock.yaml)
 package-lock.json
+
+# local design skill (contains an API key in its .env)
+/scroll-site-generator/

@@ -1,28 +1,52 @@
 import { ExamBrowser } from '@/components/home/exam-browser'
-import { SiteHeader } from '@/components/site-header'
+import { Hero } from '@/components/home/hero'
+import { HomeHeader } from '@/components/home/home-header'
+import { HowItWorks } from '@/components/home/how-it-works'
+import { Manifesto } from '@/components/home/manifesto'
+import { StatsStrip } from '@/components/home/stats-strip'
+import { Reveal } from '@/components/motion/reveal'
+import { SmoothScroll } from '@/components/motion/smooth-scroll'
+import { ClosingCta, SiteFooter } from '@/components/site-footer'
 import { getPublishedExams } from '@/lib/exams/data'
 
 export const dynamic = 'force-dynamic'
 
 export default async function HomePage() {
   const exams = await getPublishedExams()
+  const questionCount = exams.reduce((s, e) => s + e.questionCount, 0)
+  const seconds = exams.reduce((s, e) => s + e.durationSeconds, 0)
+  const subjects = new Set(exams.map((e) => e.subject).filter(Boolean)).size
 
   return (
-    <div className="min-h-dvh">
-      <SiteHeader />
-      <main className="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-10 md:px-6 md:py-14">
-        <section className="flex flex-col gap-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold">Practice like it is the real hall</p>
-          <h1 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-balance md:text-6xl">
-            Sit the exam. <span className="text-primary">Fail here</span>, not there.
-          </h1>
-          <p className="max-w-2xl text-base leading-relaxed text-muted-foreground text-pretty md:text-lg">
-            Timed MCQ tests for BUP and Varsity admission, SSC and HSC. Real negative marking, a live question palette, and a full answer
-            review the moment you submit.
-          </p>
-        </section>
-        <ExamBrowser exams={exams} />
-      </main>
-    </div>
+    <SmoothScroll>
+      <div className="relative min-h-dvh">
+        <div aria-hidden="true" className="fa-grain fixed inset-0 z-50" />
+        <HomeHeader />
+        <main>
+          <Hero examCount={exams.length} />
+          <StatsStrip
+            stats={[
+              { value: exams.length, label: 'Timed exams' },
+              { value: questionCount, label: 'Questions with explanations' },
+              { value: questionCount ? Math.round(seconds / questionCount) : 0, suffix: 's', label: 'Per question, on the clock' },
+              { value: subjects, label: 'Subjects covered' },
+            ]}
+          />
+          <section id="exams" aria-label="Exams" className="scroll-mt-20">
+            <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-24 md:px-6 md:py-28">
+              <Reveal className="flex max-w-2xl flex-col gap-4">
+                <p className="text-xs font-semibold uppercase tracking-[0.28em] text-gold">The exam hall</p>
+                <h2 className="text-4xl font-extrabold tracking-[-0.03em] text-balance md:text-5xl">Choose your paper.</h2>
+              </Reveal>
+              <ExamBrowser exams={exams} />
+            </div>
+          </section>
+          <Manifesto />
+          <HowItWorks />
+          <ClosingCta />
+        </main>
+        <SiteFooter />
+      </div>
+    </SmoothScroll>
   )
 }

@@ -1,6 +1,6 @@
 'use client'
 
-import { useId, useState } from 'react'
+import { useId, useState, type CSSProperties } from 'react'
 import Link from 'next/link'
 import { ArrowLeft, Play, RotateCcw } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -43,7 +43,7 @@ export function InstructionsScreen({
           All exams
         </Link>
 
-        <header className="flex flex-col gap-3">
+        <header className="fa-rise flex flex-col gap-3">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold">
             {context} · {EXAM_TYPE_LABELS[exam.examType]}
           </p>
@@ -51,7 +51,7 @@ export function InstructionsScreen({
           {exam.description && <p className="leading-relaxed text-muted-foreground text-pretty">{exam.description}</p>}
         </header>
 
-        <dl className="grid grid-cols-2 overflow-hidden rounded-xl border border-border bg-card sm:grid-cols-4">
+        <dl style={{ '--delay': '80ms' } as CSSProperties} className="fa-rise grid grid-cols-2 overflow-hidden rounded-xl border border-border bg-card sm:grid-cols-4">
           {[
             ['Questions', String(exam.questions.length)],
             ['Maximum marks', formatMarks(exam.totalMarks)],
@@ -65,7 +65,7 @@ export function InstructionsScreen({
           ))}
         </dl>
 
-        <section aria-labelledby="rules-heading" className="flex flex-col gap-3">
+        <section aria-labelledby="rules-heading" style={{ '--delay': '160ms' } as CSSProperties} className="fa-rise flex flex-col gap-3">
           <h2 id="rules-heading" className="text-lg font-bold">
             Before you begin
           </h2>
@@ -79,7 +79,7 @@ export function InstructionsScreen({
           </ol>
         </section>
 
-        <div className="flex flex-col gap-4 rounded-xl border border-border bg-card p-5">
+        <div style={{ '--delay': '240ms' } as CSSProperties} className="fa-rise flex flex-col gap-4 rounded-xl border border-border bg-card p-5">
           <label htmlFor={checkboxId} className="flex cursor-pointer items-start gap-3 leading-relaxed">
             <Checkbox id={checkboxId} checked={agreed} onCheckedChange={(v) => setAgreed(v === true)} className="mt-1" />
             <span>I have read the instructions and I am ready to start.</span>

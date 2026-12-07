@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { ArrowLeft, Check, ListChecks, RotateCcw, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { SiteHeader } from '@/components/site-header'
@@ -54,7 +54,9 @@ export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; re
             <div className="flex flex-col gap-1">
               <p className="text-sm text-muted-foreground">Final score</p>
               <p className="font-mono text-6xl font-extrabold tabular-nums md:text-7xl">
-                <span className={result.score < 0 ? 'text-primary' : 'text-foreground'}>{formatMarks(result.score)}</span>
+                <span className={result.score < 0 ? 'text-primary' : 'text-foreground'}>
+                  <CountTo value={result.score} />
+                </span>
                 <span className="text-2xl text-muted-foreground md:text-3xl"> / {formatMarks(result.totalMarks)}</span>
               </p>
               {result.negativeMarks > 0 && (
@@ -69,14 +71,14 @@ export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; re
                 <span className="font-semibold tabular-nums">{percent.toFixed(1)}%</span>
               </div>
               <div className="h-2 overflow-hidden rounded-full bg-secondary" aria-hidden="true">
-                <div className="h-full rounded-full bg-gold" style={{ width: `${Math.min(100, percent)}%` }} />
+                <div className="fa-grow-x h-full rounded-full bg-gold" style={{ width: `${Math.min(100, percent)}%`, '--delay': '200ms' } as CSSProperties} />
               </div>
             </div>
           </div>
 
           <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {stats.map((s) => (
-              <div key={s.label} className="flex flex-col gap-1 rounded-xl border border-border bg-card p-4">
+            {stats.map((s, i) => (
+              <div key={s.label} style={{ '--delay': `${300 + i * 60}ms` } as CSSProperties} className="fa-rise flex flex-col gap-1 rounded-xl border border-border bg-card p-4">
                 <dt className="text-xs text-muted-foreground">{s.label}</dt>
                 <dd className={cn('text-2xl font-bold tabular-nums', s.tone)}>{s.value}</dd>
               </div>
@@ -190,5 +192,28 @@ export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; re
         </section>
       </main>
     </div>
+  )
+}
+
+/** Counts the final score up from zero once; the real value is announced immediately to screen readers. */
+function CountTo({ value }: { value: number }) {
+  const [shown, setShown] = useState(value)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    let raf = 0
+    const start = performance.now()
+    const tick = (t: number) => {
+      const p = Math.min(1, (t - start) / 900)
+      setShown(Math.round(value * (1 - Math.pow(1 - p, 3)) * 100) / 100)
+      if (p < 1) raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  }, [value])
+  return (
+    <>
+      <span aria-hidden="true">{formatMarks(shown)}</span>
+      <span className="sr-only">{formatMarks(value)}</span>
+    </>
   )
 }

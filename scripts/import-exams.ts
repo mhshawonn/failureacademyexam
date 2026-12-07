@@ -72,7 +72,7 @@ async function importExam(supabase: ReturnType<typeof getServiceClient>, file: s
 
   const uids = exam.questions.map((q) => q.id)
   const found = new Map<string, { id: string; category: string; section: string | null; marks: number }>()
-  for (const ids of chunk(uids, 300)) {
+  for (const ids of chunk(uids, 100)) {
     const { data, error } = await supabase.from('questions').select('id, question_uid, category, section, marks').in('question_uid', ids)
     if (error) return fail(`Database error: ${error.message}`)
     data.forEach((q) => found.set(q.question_uid, { ...q, marks: Number(q.marks) }))

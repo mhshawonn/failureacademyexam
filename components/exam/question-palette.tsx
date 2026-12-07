@@ -65,7 +65,7 @@ export function QuestionPalette({
                   aria-current={i === current ? 'step' : undefined}
                   aria-label={`Question ${i + 1}, ${STATUS_LABEL[status]}`}
                   className={cn(
-                    'relative flex aspect-square w-full items-center justify-center rounded-lg border text-sm font-semibold tabular-nums transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
+                    'relative flex aspect-square w-full items-center justify-center rounded-lg border text-sm font-semibold tabular-nums transition-[transform,background-color,border-color,color] duration-200 hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
                     STATUS_STYLE[status],
                     i === current && 'ring-2 ring-gold ring-offset-2 ring-offset-card',
                   )}

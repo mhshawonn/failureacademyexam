@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "BUP-PHY1-E06-001",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি তরঙ্গের সমীকরণ y = 0.05 sin(200πt − 0.5πx), যেখানে x মিটারে ও t সেকেন্ডে। তরঙ্গের বেগ কত?",
+    "question_en": "A wave is y = 0.05 sin(200πt − 0.5πx), x in metres and t in seconds. What is its speed?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "100 m s⁻¹",
+        "en": "100 m s⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "400 m s⁻¹",
+        "en": "400 m s⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "200 m s⁻¹",
+        "en": "200 m s⁻¹"
+      },
+      {
+        "id": "d",
+        "bn": "50 m s⁻¹",
+        "en": "50 m s⁻¹"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "v = ω/k = 200π/0.5π = 400 m s⁻¹।",
+    "explanation_en": "v = ω/k = 200π/0.5π = 400 m s⁻¹."
+  },
+  {
+    "id": "BUP-PHY1-E06-002",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একই তরঙ্গের দুটি বিন্দুর পথ পার্থক্য λ/4 হলে দশা পার্থক্য কত?",
+    "question_en": "Two points on a wave have a path difference of λ/4. What is their phase difference?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "π/4",
+        "en": "π/4"
+      },
+      {
+        "id": "b",
+        "bn": "π",
+        "en": "π"
+      },
+      {
+        "id": "c",
+        "bn": "2π",
+        "en": "2π"
+      },
+      {
+        "id": "d",
+        "bn": "π/2",
+        "en": "π/2"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "দশা পার্থক্য = (2π/λ) × পথ পার্থক্য = (2π/λ)(λ/4) = π/2।",
+    "explanation_en": "Phase difference = (2π/λ) × path difference = (2π/λ)(λ/4) = π/2."
+  },
+  {
+    "id": "BUP-PHY1-E06-003",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "টানা তারে আড় তরঙ্গের বেগ কোনটি? (T = টান, μ = একক দৈর্ঘ্যের ভর)",
+    "question_en": "What is the speed of a transverse wave on a stretched string? (T = tension, μ = mass per unit length)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "√(μ/T)",
+        "en": "√(μ/T)"
+      },
+      {
+        "id": "b",
+        "bn": "√(T/μ)",
+        "en": "√(T/μ)"
+      },
+      {
+        "id": "c",
+        "bn": "T/μ",
+        "en": "T/μ"
+      },
+      {
+        "id": "d",
+        "bn": "√(Tμ)",
+        "en": "√(Tμ)"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "v = √(T/μ); টান চারগুণ করলে বেগ দ্বিগুণ হয়।",
+    "explanation_en": "v = √(T/μ); quadrupling tension doubles the speed."
+  },
+  {
+    "id": "BUP-PHY1-E06-004",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "নিউটনের সূত্রে বায়ুতে শব্দের বেগ 280 m s⁻¹ পাওয়া যায়। ল্যাপলাস কোন সংশোধন করেন?",
+    "question_en": "Newton's formula gives sound speed in air as 280 m s⁻¹. What correction did Laplace make?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শব্দ সঞ্চালন রুদ্ধতাপীয় প্রক্রিয়া, তাই P এর স্থলে γP",
+        "en": "Sound travel is adiabatic, so γP replaces P"
+      },
+      {
+        "id": "b",
+        "bn": "শব্দ সঞ্চালন সমোষ্ণ প্রক্রিয়া",
+        "en": "Sound travel is isothermal"
+      },
+      {
+        "id": "c",
+        "bn": "ঘনত্বের স্থলে চাপ",
+        "en": "Pressure replaces density"
+      },
+      {
+        "id": "d",
+        "bn": "তাপমাত্রার প্রভাব বাদ দেন",
+        "en": "Ignored temperature"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "ল্যাপলাস: v = √(γP/ρ); γ = 1.4 হলে v ≈ 332 m s⁻¹, যা পরীক্ষালব্ধ মানের সাথে মেলে।",
+    "explanation_en": "Laplace: v = √(γP/ρ); with γ = 1.4, v ≈ 332 m s⁻¹, matching experiment."
+  },
+  {
+    "id": "BUP-PHY1-E06-005",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "বায়ুতে শব্দের বেগ পরম তাপমাত্রার সাথে কীভাবে সম্পর্কিত?",
+    "question_en": "How does the speed of sound in air depend on absolute temperature?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "v ∝ T",
+        "en": "v ∝ T"
+      },
+      {
+        "id": "b",
+        "bn": "v ∝ T²",
+        "en": "v ∝ T²"
+      },
+      {
+        "id": "c",
+        "bn": "v ∝ √T",
+        "en": "v ∝ √T"
+      },
+      {
+        "id": "d",
+        "bn": "v ∝ 1/T",
+        "en": "v ∝ 1/T"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "v = √(γRT/M) ⇒ v ∝ √T; চাপ পরিবর্তনে বেগ বদলায় না।",
+    "explanation_en": "v = √(γRT/M) ⇒ v ∝ √T; pressure changes do not affect it."
+  },
+  {
+    "id": "BUP-PHY1-E06-006",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "256 Hz ও 260 Hz কম্পাঙ্কের দুটি সুরশলাকা একসাথে বাজালে প্রতি সেকেন্ডে কয়টি বীট শোনা যাবে?",
+    "question_en": "Two tuning forks of 256 Hz and 260 Hz sound together. How many beats per second are heard?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4",
+        "en": "4"
+      },
+      {
+        "id": "b",
+        "bn": "2",
+        "en": "2"
+      },
+      {
+        "id": "c",
+        "bn": "258",
+        "en": "258"
+      },
+      {
+        "id": "d",
+        "bn": "516",
+        "en": "516"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "বীট সংখ্যা = |f₁ − f₂| = 260 − 256 = 4।",
+    "explanation_en": "Beat frequency = |f₁ − f₂| = 260 − 256 = 4."
+  },
+  {
+    "id": "BUP-PHY1-E06-007",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "স্থির তরঙ্গে পরপর দুটি নিস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব কত?",
+    "question_en": "What is the distance between two consecutive nodes in a stationary wave?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "λ",
+        "en": "λ"
+      },
+      {
+        "id": "b",
+        "bn": "λ/4",
+        "en": "λ/4"
+      },
+      {
+        "id": "c",
+        "bn": "2λ",
+        "en": "2λ"
+      },
+      {
+        "id": "d",
+        "bn": "λ/2",
+        "en": "λ/2"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "পরপর দুটি নিস্পন্দ বা সুস্পন্দ বিন্দুর দূরত্ব λ/2; নিস্পন্দ থেকে পরবর্তী সুস্পন্দ λ/4।",
+    "explanation_en": "Consecutive nodes (or antinodes) are λ/2 apart; node to next antinode is λ/4."
+  },
+  {
+    "id": "BUP-PHY1-E06-008",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "উভয় প্রান্ত খোলা একটি নলের মৌলিক কম্পাঙ্ক f হলে একই দৈর্ঘ্যের এক প্রান্ত বন্ধ নলের মৌলিক কম্পাঙ্ক কত?",
+    "question_en": "An open pipe has fundamental f. What is the fundamental of a closed pipe of the same length?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2f",
+        "en": "2f"
+      },
+      {
+        "id": "b",
+        "bn": "f/2",
+        "en": "f/2"
+      },
+      {
+        "id": "c",
+        "bn": "f",
+        "en": "f"
+      },
+      {
+        "id": "d",
+        "bn": "4f",
+        "en": "4f"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "খোলা নলে f = v/2L, বন্ধ নলে f′ = v/4L = f/2।",
+    "explanation_en": "Open pipe f = v/2L, closed pipe f′ = v/4L = f/2."
+  },
+  {
+    "id": "BUP-PHY1-E06-009",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "এক প্রান্ত বন্ধ নলে কোন সমমেলগুলো উৎপন্ন হয়?",
+    "question_en": "Which harmonics does a pipe closed at one end produce?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সকল সমমেল",
+        "en": "All harmonics"
+      },
+      {
+        "id": "b",
+        "bn": "শুধু যুগ্ম সমমেল",
+        "en": "Even harmonics only"
+      },
+      {
+        "id": "c",
+        "bn": "শুধু বিজোড় সমমেল",
+        "en": "Odd harmonics only"
+      },
+      {
+        "id": "d",
+        "bn": "শুধু মৌলিক সুর",
+        "en": "Fundamental only"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "বন্ধ নলে কম্পাঙ্ক f, 3f, 5f… — শুধু বিজোড় সমমেল; খোলা নলে সকল সমমেল।",
+    "explanation_en": "A closed pipe gives f, 3f, 5f… — odd harmonics only; an open pipe gives all."
+  },
+  {
+    "id": "BUP-PHY1-E06-010",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শব্দের তীব্রতা 100 গুণ বাড়লে তীব্রতা লেভেল কত ডেসিবেল বাড়বে?",
+    "question_en": "If sound intensity rises 100 times, by how many decibels does the intensity level rise?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "100 dB",
+        "en": "100 dB"
+      },
+      {
+        "id": "b",
+        "bn": "2 dB",
+        "en": "2 dB"
+      },
+      {
+        "id": "c",
+        "bn": "10 dB",
+        "en": "10 dB"
+      },
+      {
+        "id": "d",
+        "bn": "20 dB",
+        "en": "20 dB"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "β = 10 log(I₂/I₁) = 10 log100 = 20 dB।",
+    "explanation_en": "β = 10 log(I₂/I₁) = 10 log100 = 20 dB."
+  },
+  {
+    "id": "BUP-PHY1-E06-011",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "মানুষের শ্রাব্যতার কম্পাঙ্ক সীমা কত?",
+    "question_en": "What is the human audible frequency range?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "20 Hz – 20 kHz",
+        "en": "20 Hz – 20 kHz"
+      },
+      {
+        "id": "b",
+        "bn": "2 Hz – 2 kHz",
+        "en": "2 Hz – 2 kHz"
+      },
+      {
+        "id": "c",
+        "bn": "200 Hz – 200 kHz",
+        "en": "200 Hz – 200 kHz"
+      },
+      {
+        "id": "d",
+        "bn": "20 kHz – 200 kHz",
+        "en": "20 kHz – 200 kHz"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "20 Hz এর কম অবশ্রাব্য এবং 20 kHz এর বেশি শব্দোত্তর (আল্ট্রাসাউন্ড)।",
+    "explanation_en": "Below 20 Hz is infrasound and above 20 kHz ultrasound."
+  },
+  {
+    "id": "BUP-PHY1-E06-012",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শব্দ তরঙ্গ কোন ধরনের তরঙ্গ?",
+    "question_en": "What type of wave is sound in air?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অনুপ্রস্থ যান্ত্রিক তরঙ্গ",
+        "en": "Transverse mechanical wave"
+      },
+      {
+        "id": "b",
+        "bn": "অনুদৈর্ঘ্য যান্ত্রিক তরঙ্গ",
+        "en": "Longitudinal mechanical wave"
+      },
+      {
+        "id": "c",
+        "bn": "তড়িৎচৌম্বক তরঙ্গ",
+        "en": "Electromagnetic wave"
+      },
+      {
+        "id": "d",
+        "bn": "অনুপ্রস্থ তড়িৎচৌম্বক তরঙ্গ",
+        "en": "Transverse EM wave"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "বায়ুতে শব্দ সংকোচন-প্রসারণ রূপে চলে, কণার কম্পন তরঙ্গের দিকের সমান্তরাল; শব্দ চলতে মাধ্যম লাগে।",
+    "explanation_en": "In air sound travels as compressions and rarefactions, with particles vibrating along the wave; it needs a medium."
+  },
+  {
+    "id": "BUP-PHY1-E06-013",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি টানা তারের দৈর্ঘ্য অর্ধেক করলে (টান একই) মৌলিক কম্পাঙ্ক কতগুণ হবে?",
+    "question_en": "If a stretched string's length is halved (same tension), how does its fundamental frequency change?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অর্ধেক",
+        "en": "Halves"
+      },
+      {
+        "id": "b",
+        "bn": "চারগুণ",
+        "en": "Becomes four times"
+      },
+      {
+        "id": "c",
+        "bn": "দ্বিগুণ",
+        "en": "Doubles"
+      },
+      {
+        "id": "d",
+        "bn": "অপরিবর্তিত",
+        "en": "Unchanged"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "f = (1/2L)√(T/μ) ⇒ f ∝ 1/L; দৈর্ঘ্য অর্ধেক হলে কম্পাঙ্ক দ্বিগুণ।",
+    "explanation_en": "f = (1/2L)√(T/μ) ⇒ f ∝ 1/L; halving length doubles the frequency."
+  },
+  {
+    "id": "BUP-PHY1-E06-014",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি সুরশলাকার কম্পাঙ্ক 340 Hz। বায়ুতে (v = 340 m s⁻¹) একটি পূর্ণ কম্পনে তরঙ্গ কত দূর যায়?",
+    "question_en": "A tuning fork of 340 Hz sounds in air (v = 340 m s⁻¹). How far does the wave travel in one complete vibration?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0.5 m",
+        "en": "0.5 m"
+      },
+      {
+        "id": "b",
+        "bn": "2 m",
+        "en": "2 m"
+      },
+      {
+        "id": "c",
+        "bn": "340 m",
+        "en": "340 m"
+      },
+      {
+        "id": "d",
+        "bn": "1 m",
+        "en": "1 m"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "একটি পূর্ণ কম্পনে তরঙ্গ এক তরঙ্গদৈর্ঘ্য যায়: λ = v/f = 1 m।",
+    "explanation_en": "In one vibration the wave travels one wavelength: λ = v/f = 1 m."
+  },
+  {
+    "id": "BUP-PHY1-E06-015",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি উৎস স্থির শ্রোতার দিকে এগিয়ে আসলে শ্রোতা কী শুনবে?",
+    "question_en": "A source moves toward a stationary listener. What does the listener hear?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "উচ্চতর কম্পাঙ্ক (ডপলার ক্রিয়া)",
+        "en": "A higher frequency (Doppler effect)"
+      },
+      {
+        "id": "b",
+        "bn": "নিম্নতর কম্পাঙ্ক",
+        "en": "A lower frequency"
+      },
+      {
+        "id": "c",
+        "bn": "একই কম্পাঙ্ক",
+        "en": "The same frequency"
+      },
+      {
+        "id": "d",
+        "bn": "কোনো শব্দ শুনবে না",
+        "en": "No sound"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "উৎস এগিয়ে এলে সামনের তরঙ্গদৈর্ঘ্য সংকুচিত হয়, তাই আপাত কম্পাঙ্ক বাড়ে: f′ = f v/(v − vₛ)।",
+    "explanation_en": "An approaching source squeezes the waves ahead, so the apparent frequency rises: f′ = f v/(v − vₛ)."
+  },
+  {
+    "id": "BUP-PHY1-E06-016",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গ্যাসের গতিতত্ত্ব অনুযায়ী গ্যাসের চাপ কোনটি? (ρ = ঘনত্ব, c = rms বেগ)",
+    "question_en": "By kinetic theory, what is the pressure of a gas? (ρ = density, c = rms speed)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "P = ρc²",
+        "en": "P = ρc²"
+      },
+      {
+        "id": "b",
+        "bn": "P = ⅓ρc",
+        "en": "P = ⅓ρc"
+      },
+      {
+        "id": "c",
+        "bn": "P = ⅓ρc²",
+        "en": "P = ⅓ρc²"
+      },
+      {
+        "id": "d",
+        "bn": "P = ⅔ρc²",
+        "en": "P = ⅔ρc²"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "P = ⅓ρc² = ⅓(mN/V)c²।",
+    "explanation_en": "P = ⅓ρc² = ⅓(mN/V)c²."
+  },
+  {
+    "id": "BUP-PHY1-E06-017",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কোনো গ্যাসের তাপমাত্রা 27°C থেকে 927°C করলে rms বেগ কতগুণ হবে?",
+    "question_en": "If a gas is heated from 27°C to 927°C, by what factor does its rms speed change?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4 গুণ",
+        "en": "4 times"
+      },
+      {
+        "id": "b",
+        "bn": "√2 গুণ",
+        "en": "√2 times"
+      },
+      {
+        "id": "c",
+        "bn": "2 গুণ",
+        "en": "2 times"
+      },
+      {
+        "id": "d",
+        "bn": "3 গুণ",
+        "en": "3 times"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "c ∝ √T; 300 K → 1200 K ⇒ √4 = 2 গুণ।",
+    "explanation_en": "c ∝ √T; 300 K → 1200 K ⇒ √4 = 2 times."
+  },
+  {
+    "id": "BUP-PHY1-E06-018",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "বোল্টজম্যান ধ্রুবক k এর মান কোনটি?",
+    "question_en": "What is Boltzmann's constant k?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "R × N_A",
+        "en": "R × N_A"
+      },
+      {
+        "id": "b",
+        "bn": "N_A/R",
+        "en": "N_A/R"
+      },
+      {
+        "id": "c",
+        "bn": "R/N_A",
+        "en": "R/N_A"
+      },
+      {
+        "id": "d",
+        "bn": "R/M",
+        "en": "R/M"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "k = R/N_A = 8.314/(6.022 × 10²³) ≈ 1.38 × 10⁻²³ J K⁻¹।",
+    "explanation_en": "k = R/N_A = 8.314/(6.022 × 10²³) ≈ 1.38 × 10⁻²³ J K⁻¹."
+  },
+  {
+    "id": "BUP-PHY1-E06-019",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি দ্বিপরমাণুক গ্যাস অণুর (সাধারণ তাপমাত্রায়) স্বাধীনতার মাত্রা কত?",
+    "question_en": "How many degrees of freedom does a diatomic gas molecule have (at ordinary temperature)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "3",
+        "en": "3"
+      },
+      {
+        "id": "b",
+        "bn": "6",
+        "en": "6"
+      },
+      {
+        "id": "c",
+        "bn": "7",
+        "en": "7"
+      },
+      {
+        "id": "d",
+        "bn": "5",
+        "en": "5"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "3টি রৈখিক ও 2টি ঘূর্ণন স্বাধীনতার মাত্রা = 5; কম্পন উচ্চ তাপমাত্রায় যুক্ত হয়।",
+    "explanation_en": "3 translational and 2 rotational = 5; vibration adds only at high temperature."
+  },
+  {
+    "id": "BUP-PHY1-E06-020",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শক্তির সমবিভাজন নীতি অনুযায়ী প্রতিটি স্বাধীনতার মাত্রায় গড় শক্তি কত?",
+    "question_en": "By equipartition, what is the average energy per degree of freedom?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "½kT",
+        "en": "½kT"
+      },
+      {
+        "id": "b",
+        "bn": "kT",
+        "en": "kT"
+      },
+      {
+        "id": "c",
+        "bn": "(3/2)kT",
+        "en": "(3/2)kT"
+      },
+      {
+        "id": "d",
+        "bn": "2kT",
+        "en": "2kT"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "প্রতিটি স্বাধীনতার মাত্রায় ½kT শক্তি থাকে; একপরমাণুক গ্যাসে মোট (3/2)kT।",
+    "explanation_en": "Each degree of freedom holds ½kT; a monatomic gas has (3/2)kT in total."
+  },
+  {
+    "id": "BUP-PHY1-E06-021",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একপরমাণুক গ্যাসের γ = Cₚ/C_v এর মান কত?",
+    "question_en": "What is γ = Cₚ/C_v for a monatomic gas?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "1.40",
+        "en": "1.40"
+      },
+      {
+        "id": "b",
+        "bn": "1.67",
+        "en": "1.67"
+      },
+      {
+        "id": "c",
+        "bn": "1.33",
+        "en": "1.33"
+      },
+      {
+        "id": "d",
+        "bn": "1.00",
+        "en": "1.00"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "C_v = (3/2)R, Cₚ = (5/2)R ⇒ γ = 5/3 ≈ 1.67; দ্বিপরমাণুকে 1.4।",
+    "explanation_en": "C_v = (3/2)R, Cₚ = (5/2)R ⇒ γ = 5/3 ≈ 1.67; diatomic gives 1.4."
+  },
+  {
+    "id": "BUP-PHY1-E06-022",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "আদর্শ গ্যাসের ক্ষেত্রে Cₚ − C_v এর মান কত?",
+    "question_en": "For an ideal gas, what is Cₚ − C_v?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "γR",
+        "en": "γR"
+      },
+      {
+        "id": "b",
+        "bn": "0",
+        "en": "0"
+      },
+      {
+        "id": "c",
+        "bn": "R/γ",
+        "en": "R/γ"
+      },
+      {
+        "id": "d",
+        "bn": "R",
+        "en": "R"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "মেয়ারের সম্পর্ক: Cₚ − C_v = R (প্রতি মোলে)।",
+    "explanation_en": "Mayer's relation: Cₚ − C_v = R (per mole)."
+  },
+  {
+    "id": "BUP-PHY1-E06-023",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পরম শূন্য তাপমাত্রায় আদর্শ গ্যাসের অণুর গড় গতিশক্তি কত?",
+    "question_en": "What is the average kinetic energy of an ideal-gas molecule at absolute zero?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "b",
+        "bn": "অসীম",
+        "en": "Infinite"
+      },
+      {
+        "id": "c",
+        "bn": "(3/2)k",
+        "en": "(3/2)k"
+      },
+      {
+        "id": "d",
+        "bn": "k/2",
+        "en": "k/2"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "E = (3/2)kT; T = 0 হলে গতিশক্তি শূন্য (চিরায়ত তত্ত্বে)।",
+    "explanation_en": "E = (3/2)kT; at T = 0 it is zero (in classical theory)."
+  },
+  {
+    "id": "BUP-PHY1-E06-024",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "আপেক্ষিক আর্দ্রতা 100% হলে কী বোঝায়?",
+    "question_en": "What does 100% relative humidity mean?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "বায়ু সম্পূর্ণ শুষ্ক",
+        "en": "The air is perfectly dry"
+      },
+      {
+        "id": "b",
+        "bn": "বায়ু জলীয় বাষ্পে সম্পৃক্ত",
+        "en": "The air is saturated with vapour"
+      },
+      {
+        "id": "c",
+        "bn": "শিশিরাঙ্ক শূন্য",
+        "en": "The dew point is zero"
+      },
+      {
+        "id": "d",
+        "bn": "বাষ্পীভবন দ্রুততম",
+        "en": "Evaporation is fastest"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "বায়ুতে উপস্থিত বাষ্পচাপ ঐ তাপমাত্রার সম্পৃক্ত বাষ্পচাপের সমান, তাই আর বাষ্পীভবন হয় না; তাপমাত্রা = শিশিরাঙ্ক।",
+    "explanation_en": "The vapour pressure equals the saturated value at that temperature, so no more evaporates; temperature = dew point."
+  },
+  {
+    "id": "BUP-PHY1-E06-025",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গ্যাস অণুর গড় মুক্ত পথ কিসের ব্যস্তানুপাতিক?",
+    "question_en": "The mean free path of gas molecules is inversely proportional to what?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "তাপমাত্রা",
+        "en": "Temperature"
+      },
+      {
+        "id": "b",
+        "bn": "অণুর বেগ",
+        "en": "Molecular speed"
+      },
+      {
+        "id": "c",
+        "bn": "একক আয়তনে অণুর সংখ্যা ও ব্যাসের বর্গ",
+        "en": "Number per unit volume and diameter squared"
+      },
+      {
+        "id": "d",
+        "bn": "অণুর ভর",
+        "en": "Molecular mass"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "λ = 1/(√2 π d² n); চাপ বাড়লে n বাড়ে, তাই গড় মুক্ত পথ কমে।",
+    "explanation_en": "λ = 1/(√2 π d² n); higher pressure raises n, shortening the mean free path."
+  },
+  {
+    "id": "BUP-PHY1-E06-026",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একই তাপমাত্রায় H₂ ও O₂ অণুর গড় গতিশক্তির অনুপাত কত?",
+    "question_en": "At the same temperature, what is the ratio of average KE of H₂ and O₂ molecules?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "16 : 1",
+        "en": "16 : 1"
+      },
+      {
+        "id": "b",
+        "bn": "4 : 1",
+        "en": "4 : 1"
+      },
+      {
+        "id": "c",
+        "bn": "1 : 16",
+        "en": "1 : 16"
+      },
+      {
+        "id": "d",
+        "bn": "1 : 1",
+        "en": "1 : 1"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "গড় রৈখিক গতিশক্তি (3/2)kT শুধু তাপমাত্রার উপর নির্ভর করে, তাই অনুপাত 1 : 1; তবে rms বেগ 4 : 1।",
+    "explanation_en": "Average translational KE (3/2)kT depends only on temperature, so 1 : 1; the rms speeds are 4 : 1."
+  },
+  {
+    "id": "BUP-PHY1-E06-027",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "আদর্শ গ্যাস সমীকরণ PV = nRT তে R এর মান কত?",
+    "question_en": "What is R in PV = nRT?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0.0821 J mol⁻¹ K⁻¹",
+        "en": "0.0821 J mol⁻¹ K⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "8.314 J mol⁻¹ K⁻¹",
+        "en": "8.314 J mol⁻¹ K⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "1.38 × 10⁻²³ J K⁻¹",
+        "en": "1.38 × 10⁻²³ J K⁻¹"
+      },
+      {
+        "id": "d",
+        "bn": "6.022 × 10²³ mol⁻¹",
+        "en": "6.022 × 10²³ mol⁻¹"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "R = 8.314 J mol⁻¹ K⁻¹ = 0.0821 L atm mol⁻¹ K⁻¹।",
+    "explanation_en": "R = 8.314 J mol⁻¹ K⁻¹ = 0.0821 L atm mol⁻¹ K⁻¹."
+  },
+  {
+    "id": "BUP-PHY1-E06-028",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "স্থির আয়তনে গ্যাসের তাপমাত্রা বাড়লে চাপ বাড়ে কেন?",
+    "question_en": "Why does a gas's pressure rise with temperature at constant volume?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অণুর সংখ্যা বাড়ে বলে",
+        "en": "More molecules form"
+      },
+      {
+        "id": "b",
+        "bn": "অণুর আকার বাড়ে বলে",
+        "en": "Molecules grow bigger"
+      },
+      {
+        "id": "c",
+        "bn": "অণুগুলো দেয়ালে বেশি বেগে ও ঘনঘন ধাক্কা দেয় বলে",
+        "en": "Molecules hit the walls faster and more often"
+      },
+      {
+        "id": "d",
+        "bn": "আন্তঃআণবিক আকর্ষণ বাড়ে বলে",
+        "en": "Attraction between molecules grows"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "তাপমাত্রা বাড়লে গড় বেগ বাড়ে, ফলে প্রতি সংঘর্ষে ভরবেগের পরিবর্তন ও সংঘর্ষের হার দুটোই বাড়ে — চাপের সূত্র।",
+    "explanation_en": "Higher temperature raises molecular speed, increasing both momentum change per hit and collision rate — Gay-Lussac's law."
+  },
+  {
+    "id": "BUP-PHY1-E06-029",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শিশিরাঙ্কে বায়ুর তাপমাত্রা নামলে কী ঘটে?",
+    "question_en": "What happens when air cools to its dew point?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "জলীয় বাষ্প ঘনীভূত হতে শুরু করে",
+        "en": "Water vapour starts to condense"
+      },
+      {
+        "id": "b",
+        "bn": "বায়ুর চাপ শূন্য হয়",
+        "en": "Air pressure becomes zero"
+      },
+      {
+        "id": "c",
+        "bn": "আপেক্ষিক আর্দ্রতা শূন্য হয়",
+        "en": "Relative humidity becomes zero"
+      },
+      {
+        "id": "d",
+        "bn": "বাষ্পীভবন বেড়ে যায়",
+        "en": "Evaporation increases"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "শিশিরাঙ্কে বায়ু উপস্থিত বাষ্প দ্বারা সম্পৃক্ত হয়; আরও ঠান্ডা হলে বাষ্প শিশির বা কুয়াশা হিসেবে ঘনীভূত হয়।",
+    "explanation_en": "At the dew point the air is saturated by its vapour; further cooling condenses it as dew or fog."
+  },
+  {
+    "id": "BUP-PHY1-E06-030",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Ideal Gas and Kinetic Theory",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "আদর্শ গ্যাসের অন্তঃস্থ শক্তি কিসের উপর নির্ভর করে?",
+    "question_en": "On what does the internal energy of an ideal gas depend?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শুধু চাপ",
+        "en": "Pressure only"
+      },
+      {
+        "id": "b",
+        "bn": "শুধু আয়তন",
+        "en": "Volume only"
+      },
+      {
+        "id": "c",
+        "bn": "চাপ ও আয়তন উভয়ের উপর",
+        "en": "Both pressure and volume"
+      },
+      {
+        "id": "d",
+        "bn": "শুধু তাপমাত্রা",
+        "en": "Temperature only"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "আদর্শ গ্যাসে আন্তঃআণবিক বল নেই, তাই অন্তঃস্থ শক্তি কেবল গতিশক্তি, যা শুধু তাপমাত্রার অপেক্ষক: U = (f/2)nRT।",
+    "explanation_en": "An ideal gas has no intermolecular forces, so its internal energy is purely kinetic and depends only on temperature: U = (f/2)nRT."
+  }
+]

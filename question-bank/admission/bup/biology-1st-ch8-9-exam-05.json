@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "BUP-BIO1-E05-001",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "যে ভাজক টিস্যু উদ্ভিদের পর্বমধ্যের গোড়ায় থাকে, তাকে কী বলে?",
+    "question_en": "What is the meristem at the base of internodes called?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শীর্ষস্থ ভাজক টিস্যু",
+        "en": "Apical meristem"
+      },
+      {
+        "id": "b",
+        "bn": "পার্শ্বীয় ভাজক টিস্যু",
+        "en": "Lateral meristem"
+      },
+      {
+        "id": "c",
+        "bn": "নিবেশিত ভাজক টিস্যু",
+        "en": "Intercalary meristem"
+      },
+      {
+        "id": "d",
+        "bn": "প্রাথমিক ভাজক টিস্যু",
+        "en": "Primary meristem"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "নিবেশিত (intercalary) ভাজক টিস্যু ঘাস ও বাঁশের পর্বমধ্যের গোড়ায় থাকে এবং দৈর্ঘ্যে বৃদ্ধি ঘটায়।",
+    "explanation_en": "The intercalary meristem at the base of internodes in grasses and bamboo gives growth in length."
+  },
+  {
+    "id": "BUP-BIO1-E05-002",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কোষপ্রাচীরের কোণগুলোতে পেকটিন ও সেলুলোজ জমে পুরু হয় কোন টিস্যুতে?",
+    "question_en": "In which tissue are cell walls thickened at the corners with pectin and cellulose?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "প্যারেনকাইমা",
+        "en": "Parenchyma"
+      },
+      {
+        "id": "b",
+        "bn": "কোলেনকাইমা",
+        "en": "Collenchyma"
+      },
+      {
+        "id": "c",
+        "bn": "স্ক্লেরেনকাইমা",
+        "en": "Sclerenchyma"
+      },
+      {
+        "id": "d",
+        "bn": "অ্যারেনকাইমা",
+        "en": "Aerenchyma"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "কোলেনকাইমা সজীব কোষ, কোণায় স্থূলীকরণ থাকে, যা তরুণ কাণ্ড ও পত্রবৃন্তে নমনীয় দৃঢ়তা দেয়।",
+    "explanation_en": "Collenchyma cells are living with corner thickenings, giving flexible support to young stems and petioles."
+  },
+  {
+    "id": "BUP-BIO1-E05-003",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "লিগনিনযুক্ত মৃত কোষ দিয়ে গঠিত যান্ত্রিক টিস্যু কোনটি?",
+    "question_en": "Which mechanical tissue is made of dead lignified cells?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "স্ক্লেরেনকাইমা",
+        "en": "Sclerenchyma"
+      },
+      {
+        "id": "b",
+        "bn": "কোলেনকাইমা",
+        "en": "Collenchyma"
+      },
+      {
+        "id": "c",
+        "bn": "ক্লোরেনকাইমা",
+        "en": "Chlorenchyma"
+      },
+      {
+        "id": "d",
+        "bn": "এপিডার্মিস",
+        "en": "Epidermis"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "স্ক্লেরেনকাইমার কোষ লিগনিনে পুরু, পরিণত অবস্থায় মৃত; তন্তু ও স্ক্লেরাইড এর দুই রূপ।",
+    "explanation_en": "Sclerenchyma cells are thickened with lignin and dead at maturity; fibres and sclereids are its two forms."
+  },
+  {
+    "id": "BUP-BIO1-E05-004",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "জাইলেমের কোন উপাদানটি সজীব?",
+    "question_en": "Which component of xylem is living?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ট্র্যাকিড",
+        "en": "Tracheid"
+      },
+      {
+        "id": "b",
+        "bn": "ভেসেল",
+        "en": "Vessel"
+      },
+      {
+        "id": "c",
+        "bn": "জাইলেম প্যারেনকাইমা",
+        "en": "Xylem parenchyma"
+      },
+      {
+        "id": "d",
+        "bn": "জাইলেম তন্তু",
+        "en": "Xylem fibre"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "জাইলেমের চারটি উপাদানের মধ্যে শুধু প্যারেনকাইমা সজীব, যা খাদ্য সঞ্চয় ও পার্শ্বীয় পরিবহনে কাজ করে।",
+    "explanation_en": "Of xylem's four elements only parenchyma is living; it stores food and helps lateral transport."
+  },
+  {
+    "id": "BUP-BIO1-E05-005",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ফ্লোয়েমের কোন কোষে নিউক্লিয়াস থাকে না কিন্তু সজীব থাকে?",
+    "question_en": "Which phloem cell is living but lacks a nucleus at maturity?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সঙ্গীকোষ",
+        "en": "Companion cell"
+      },
+      {
+        "id": "b",
+        "bn": "সিভনল",
+        "en": "Sieve tube"
+      },
+      {
+        "id": "c",
+        "bn": "ফ্লোয়েম তন্তু",
+        "en": "Phloem fibre"
+      },
+      {
+        "id": "d",
+        "bn": "ফ্লোয়েম প্যারেনকাইমা",
+        "en": "Phloem parenchyma"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "পরিণত সিভনলে নিউক্লিয়াস থাকে না; পাশের সঙ্গীকোষ প্লাজমোডেজমাটা দিয়ে এর বিপাক নিয়ন্ত্রণ করে।",
+    "explanation_en": "A mature sieve tube has no nucleus; the neighbouring companion cell controls it through plasmodesmata."
+  },
+  {
+    "id": "BUP-BIO1-E05-006",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একবীজপত্রী কাণ্ডে ভাস্কুলার বান্ডল কেমন?",
+    "question_en": "What kind of vascular bundles are found in a monocot stem?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সংযুক্ত, সমপার্শ্বীয় ও বদ্ধ",
+        "en": "Conjoint, collateral and closed"
+      },
+      {
+        "id": "b",
+        "bn": "সংযুক্ত, সমপার্শ্বীয় ও মুক্ত",
+        "en": "Conjoint, collateral and open"
+      },
+      {
+        "id": "c",
+        "bn": "অরীয়",
+        "en": "Radial"
+      },
+      {
+        "id": "d",
+        "bn": "দ্বিপার্শ্বীয়",
+        "en": "Bicollateral"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "একবীজপত্রী কাণ্ডে জাইলেম-ফ্লোয়েমের মাঝে ক্যাম্বিয়াম নেই (বদ্ধ), বান্ডলগুলো বিক্ষিপ্ত; তাই গৌণ বৃদ্ধি হয় না।",
+    "explanation_en": "Monocot stems have no cambium between xylem and phloem (closed) and scattered bundles, so no secondary growth."
+  },
+  {
+    "id": "BUP-BIO1-E05-007",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "দ্বিবীজপত্রী মূলে জাইলেম ও ফ্লোয়েম কীভাবে সাজানো থাকে?",
+    "question_en": "How are xylem and phloem arranged in a dicot root?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সংযুক্ত ও সমপার্শ্বীয়",
+        "en": "Conjoint and collateral"
+      },
+      {
+        "id": "b",
+        "bn": "দ্বিপার্শ্বীয়",
+        "en": "Bicollateral"
+      },
+      {
+        "id": "c",
+        "bn": "কেন্দ্রিক",
+        "en": "Concentric"
+      },
+      {
+        "id": "d",
+        "bn": "অরীয় (ভিন্ন ব্যাসার্ধে)",
+        "en": "Radial (on different radii)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "মূলে জাইলেম ও ফ্লোয়েম পৃথক ব্যাসার্ধে একান্তরভাবে থাকে এবং জাইলেম এক্সার্ক।",
+    "explanation_en": "In roots xylem and phloem alternate on separate radii, with exarch xylem."
+  },
+  {
+    "id": "BUP-BIO1-E05-008",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গৌণ বৃদ্ধিতে বর্ষবলয় (annual ring) তৈরি হয় কিসের জন্য?",
+    "question_en": "What forms the annual rings in secondary growth?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ফেলোজেনের ক্রিয়ায়",
+        "en": "Phellogen activity"
+      },
+      {
+        "id": "b",
+        "bn": "শীর্ষস্থ ভাজকের ক্রিয়ায়",
+        "en": "Apical meristem activity"
+      },
+      {
+        "id": "c",
+        "bn": "বসন্ত ও শরৎকালীন কাষ্ঠের পার্থক্যে",
+        "en": "The difference between spring and autumn wood"
+      },
+      {
+        "id": "d",
+        "bn": "পিথের বৃদ্ধিতে",
+        "en": "Growth of the pith"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "বসন্তে ক্যাম্বিয়াম বড় ও হালকা রঙের কোষ এবং শীতের আগে ছোট ও গাঢ় কোষ তৈরি করে; এক জোড়া মিলে এক বর্ষবলয়।",
+    "explanation_en": "In spring the cambium forms large pale cells and before winter small dark cells; each pair makes one annual ring."
+  },
+  {
+    "id": "BUP-BIO1-E05-009",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ত্বকীয় টিস্যুতন্ত্রের অংশ নয় কোনটি?",
+    "question_en": "Which is not part of the epidermal tissue system?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "পত্ররন্ধ্র",
+        "en": "Stomata"
+      },
+      {
+        "id": "b",
+        "bn": "ট্রাইকোম",
+        "en": "Trichomes"
+      },
+      {
+        "id": "c",
+        "bn": "কিউটিকল",
+        "en": "Cuticle"
+      },
+      {
+        "id": "d",
+        "bn": "অন্তঃত্বক",
+        "en": "Endodermis"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "অন্তঃত্বক (এন্ডোডার্মিস) ভিত্তি টিস্যুতন্ত্রের অংশ; পত্ররন্ধ্র, রোম ও কিউটিকল ত্বকীয় তন্ত্রের।",
+    "explanation_en": "The endodermis belongs to the ground tissue system; stomata, hairs and cuticle are epidermal."
+  },
+  {
+    "id": "BUP-BIO1-E05-010",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Tissue and Tissue System",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "মূলের অন্তঃত্বকে ক্যাসপেরিয়ান স্ট্রিপ কোন পদার্থে তৈরি?",
+    "question_en": "What is the Casparian strip of the root endodermis made of?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সুবেরিন",
+        "en": "Suberin"
+      },
+      {
+        "id": "b",
+        "bn": "পেকটিন",
+        "en": "Pectin"
+      },
+      {
+        "id": "c",
+        "bn": "সেলুলোজ",
+        "en": "Cellulose"
+      },
+      {
+        "id": "d",
+        "bn": "কাইটিন",
+        "en": "Chitin"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "সুবেরিনের ক্যাসপেরিয়ান স্ট্রিপ অ্যাপোপ্লাস্ট পথ বন্ধ করে, ফলে পানি ও খনিজকে কোষঝিল্লি পেরিয়ে ঢুকতে হয়।",
+    "explanation_en": "The suberin Casparian strip blocks the apoplast path, forcing water and minerals through cell membranes."
+  },
+  {
+    "id": "BUP-BIO1-E05-011",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সালোকসংশ্লেষণের আলোক বিক্রিয়া কোথায় ঘটে?",
+    "question_en": "Where do the light reactions of photosynthesis take place?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "স্ট্রোমা",
+        "en": "Stroma"
+      },
+      {
+        "id": "b",
+        "bn": "থাইলাকয়েড ঝিল্লি",
+        "en": "Thylakoid membrane"
+      },
+      {
+        "id": "c",
+        "bn": "সাইটোপ্লাজম",
+        "en": "Cytoplasm"
+      },
+      {
+        "id": "d",
+        "bn": "মাইটোকন্ড্রিয়া",
+        "en": "Mitochondria"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "থাইলাকয়েড ঝিল্লির ফটোসিস্টেমে আলো শোষণ, পানির ফটোলাইসিস এবং ATP ও NADPH তৈরি হয়; ক্যালভিন চক্র স্ট্রোমায়।",
+    "explanation_en": "Photosystems in the thylakoid membrane absorb light, split water and make ATP and NADPH; the Calvin cycle is in the stroma."
+  },
+  {
+    "id": "BUP-BIO1-E05-012",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ফটোসিস্টেম II এর বিক্রিয়া কেন্দ্র কোনটি?",
+    "question_en": "What is the reaction centre of photosystem II?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "P680",
+        "en": "P680"
+      },
+      {
+        "id": "b",
+        "bn": "P700",
+        "en": "P700"
+      },
+      {
+        "id": "c",
+        "bn": "P870",
+        "en": "P870"
+      },
+      {
+        "id": "d",
+        "bn": "P430",
+        "en": "P430"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "PS II এর বিক্রিয়া কেন্দ্র P680 এবং PS I এর P700 (680 ও 700 nm আলো সর্বোচ্চ শোষণ করে)।",
+    "explanation_en": "PS II's reaction centre is P680 and PS I's is P700 (absorbing best at 680 and 700 nm)."
+  },
+  {
+    "id": "BUP-BIO1-E05-013",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ক্যালভিন চক্রে এক অণু গ্লুকোজ তৈরিতে কত অণু ATP ও NADPH লাগে?",
+    "question_en": "How many ATP and NADPH does the Calvin cycle use to make one glucose?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "12 ATP ও 18 NADPH",
+        "en": "12 ATP and 18 NADPH"
+      },
+      {
+        "id": "b",
+        "bn": "6 ATP ও 6 NADPH",
+        "en": "6 ATP and 6 NADPH"
+      },
+      {
+        "id": "c",
+        "bn": "18 ATP ও 12 NADPH",
+        "en": "18 ATP and 12 NADPH"
+      },
+      {
+        "id": "d",
+        "bn": "38 ATP ও 12 NADPH",
+        "en": "38 ATP and 12 NADPH"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "প্রতি CO₂ তে 3 ATP ও 2 NADPH; 6 CO₂ এর জন্য 18 ATP ও 12 NADPH।",
+    "explanation_en": "Each CO₂ needs 3 ATP and 2 NADPH; six CO₂ need 18 ATP and 12 NADPH."
+  },
+  {
+    "id": "BUP-BIO1-E05-014",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "C₄ উদ্ভিদে CO₂ এর প্রাথমিক গ্রাহক কোনটি?",
+    "question_en": "What is the primary CO₂ acceptor in C₄ plants?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "RuBP",
+        "en": "RuBP"
+      },
+      {
+        "id": "b",
+        "bn": "PGA",
+        "en": "PGA"
+      },
+      {
+        "id": "c",
+        "bn": "OAA",
+        "en": "OAA"
+      },
+      {
+        "id": "d",
+        "bn": "PEP (ফসফোইনলপাইরুভেট)",
+        "en": "PEP (phosphoenolpyruvate)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "মেসোফিল কোষে PEP কার্বক্সিলেজ CO₂ কে PEP এর সাথে যুক্ত করে 4-কার্বনের OAA তৈরি করে।",
+    "explanation_en": "In mesophyll cells PEP carboxylase adds CO₂ to PEP, forming 4-carbon OAA."
+  },
+  {
+    "id": "BUP-BIO1-E05-015",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "C₄ উদ্ভিদের পাতায় বিশেষ অন্তর্গঠনকে কী বলে?",
+    "question_en": "What is the special leaf anatomy of C₄ plants called?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ক্র্যাঞ্জ অ্যানাটমি",
+        "en": "Kranz anatomy"
+      },
+      {
+        "id": "b",
+        "bn": "স্পঞ্জি মেসোফিল",
+        "en": "Spongy mesophyll"
+      },
+      {
+        "id": "c",
+        "bn": "প্যালিসেড স্তর",
+        "en": "Palisade layer"
+      },
+      {
+        "id": "d",
+        "bn": "হাইডাথোড",
+        "en": "Hydathode"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "ভাস্কুলার বান্ডলের চারপাশে বৃত্তাকার বান্ডল শিথ কোষ (\"ক্র্যাঞ্জ\" = মালা) থাকে, যেখানে ক্যালভিন চক্র ঘটে; যেমন ভুট্টা ও আখ।",
+    "explanation_en": "Wreath-like bundle-sheath cells (\"Kranz\") around the veins run the Calvin cycle, as in maize and sugarcane."
+  },
+  {
+    "id": "BUP-BIO1-E05-016",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গ্লাইকোলাইসিসের শেষ উৎপাদ কোনটি?",
+    "question_en": "What is the end product of glycolysis?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অ্যাসিটাইল CoA",
+        "en": "Acetyl CoA"
+      },
+      {
+        "id": "b",
+        "bn": "ল্যাকটিক এসিড",
+        "en": "Lactic acid"
+      },
+      {
+        "id": "c",
+        "bn": "পাইরুভিক এসিড",
+        "en": "Pyruvic acid"
+      },
+      {
+        "id": "d",
+        "bn": "সাইট্রিক এসিড",
+        "en": "Citric acid"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "সাইটোপ্লাজমে এক অণু গ্লুকোজ ভেঙে দুই অণু পাইরুভিক এসিড, নিট 2 ATP ও 2 NADH তৈরি হয়।",
+    "explanation_en": "In the cytoplasm one glucose becomes two pyruvic acid with net 2 ATP and 2 NADH."
+  },
+  {
+    "id": "BUP-BIO1-E05-017",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ক্রেবস চক্রের প্রথম স্থায়ী যৌগ কোনটি?",
+    "question_en": "What is the first stable compound of the Krebs cycle?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অক্সালোঅ্যাসিটিক এসিড",
+        "en": "Oxaloacetic acid"
+      },
+      {
+        "id": "b",
+        "bn": "সাইট্রিক এসিড",
+        "en": "Citric acid"
+      },
+      {
+        "id": "c",
+        "bn": "ম্যালিক এসিড",
+        "en": "Malic acid"
+      },
+      {
+        "id": "d",
+        "bn": "সাকসিনিক এসিড",
+        "en": "Succinic acid"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "অ্যাসিটাইল CoA (2C) ও অক্সালোঅ্যাসিটেট (4C) মিলে সাইট্রিক এসিড (6C) তৈরি করে, তাই এর নাম সাইট্রিক এসিড চক্র।",
+    "explanation_en": "Acetyl CoA (2C) and oxaloacetate (4C) join to form citric acid (6C), hence the citric acid cycle."
+  },
+  {
+    "id": "BUP-BIO1-E05-018",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শ্বসনিক কোশেন্ট (RQ) কার্বোহাইড্রেটের জন্য কত?",
+    "question_en": "What is the respiratory quotient (RQ) for carbohydrate?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0.7",
+        "en": "0.7"
+      },
+      {
+        "id": "b",
+        "bn": "0.9",
+        "en": "0.9"
+      },
+      {
+        "id": "c",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "d",
+        "bn": "1",
+        "en": "1"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O; RQ = CO₂/O₂ = 6/6 = 1; ফ্যাটে প্রায় 0.7 ও প্রোটিনে প্রায় 0.9।",
+    "explanation_en": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O; RQ = 6/6 = 1; fat is about 0.7 and protein about 0.9."
+  },
+  {
+    "id": "BUP-BIO1-E05-019",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "প্রস্বেদন সবচেয়ে বেশি ঘটে কোন পথে?",
+    "question_en": "Through which route does most transpiration occur?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "কিউটিকল",
+        "en": "Cuticle"
+      },
+      {
+        "id": "b",
+        "bn": "লেন্টিসেল",
+        "en": "Lenticels"
+      },
+      {
+        "id": "c",
+        "bn": "পত্ররন্ধ্র",
+        "en": "Stomata"
+      },
+      {
+        "id": "d",
+        "bn": "মূলরোম",
+        "en": "Root hairs"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "মোট প্রস্বেদনের প্রায় 90% পত্ররন্ধ্রের মাধ্যমে ঘটে; কিউটিকল ও লেন্টিসেল দিয়ে সামান্য।",
+    "explanation_en": "About 90% of transpiration is through stomata; little passes through the cuticle and lenticels."
+  },
+  {
+    "id": "BUP-BIO1-E05-020",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "উদ্ভিদে পানির ঊর্ধ্বমুখী পরিবহন ব্যাখ্যায় সবচেয়ে গ্রহণযোগ্য মতবাদ কোনটি?",
+    "question_en": "Which theory best explains the ascent of sap in plants?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "মূলজ চাপ মতবাদ",
+        "en": "Root pressure theory"
+      },
+      {
+        "id": "b",
+        "bn": "সংসক্তি-টান মতবাদ (ডিক্সন ও জলি)",
+        "en": "Cohesion–tension theory (Dixon and Joly)"
+      },
+      {
+        "id": "c",
+        "bn": "কৈশিক মতবাদ",
+        "en": "Capillarity theory"
+      },
+      {
+        "id": "d",
+        "bn": "প্রাণশক্তি মতবাদ",
+        "en": "Vital force theory"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "প্রস্বেদন টান সৃষ্টি করে এবং পানির অণুর সংসক্তি ও জাইলেম প্রাচীরে আসঞ্জনের ফলে অবিচ্ছিন্ন পানিস্তম্ভ উপরে ওঠে।",
+    "explanation_en": "Transpiration pull plus cohesion of water and adhesion to xylem walls lifts an unbroken water column."
+  },
+  {
+    "id": "BUP-BIO1-E05-021",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ফ্লোয়েমে খাদ্য পরিবহন ব্যাখ্যায় কোন মতবাদ বেশি গ্রহণযোগ্য?",
+    "question_en": "Which theory best explains food transport in phloem?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সংসক্তি-টান মতবাদ",
+        "en": "Cohesion–tension theory"
+      },
+      {
+        "id": "b",
+        "bn": "মূলজ চাপ মতবাদ",
+        "en": "Root pressure theory"
+      },
+      {
+        "id": "c",
+        "bn": "চাপ প্রবাহ মতবাদ (মুঞ্চ)",
+        "en": "Pressure-flow theory (Münch)"
+      },
+      {
+        "id": "d",
+        "bn": "সক্রিয় শোষণ মতবাদ",
+        "en": "Active absorption theory"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "উৎসে (পাতা) চিনি জমে রসস্ফীতি চাপ বাড়ে এবং গ্রাহকে (মূল, ফল) চাপ কম; এই চাপ পার্থক্যে খাদ্যরস প্রবাহিত হয়।",
+    "explanation_en": "Sugar loading at the source (leaf) raises turgor, while the sink (root, fruit) has low pressure; sap flows down this gradient."
+  },
+  {
+    "id": "BUP-BIO1-E05-022",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পত্ররন্ধ্র বন্ধ করতে সাহায্যকারী \"স্ট্রেস হরমোন\" কোনটি?",
+    "question_en": "Which \"stress hormone\" helps close stomata?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অক্সিন",
+        "en": "Auxin"
+      },
+      {
+        "id": "b",
+        "bn": "জিবারেলিন",
+        "en": "Gibberellin"
+      },
+      {
+        "id": "c",
+        "bn": "সাইটোকাইনিন",
+        "en": "Cytokinin"
+      },
+      {
+        "id": "d",
+        "bn": "অ্যাবসিসিক এসিড (ABA)",
+        "en": "Abscisic acid (ABA)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "খরায় ABA রক্ষীকোষ থেকে K⁺ বের করে দেয়, ফলে রসস্ফীতি কমে রন্ধ্র বন্ধ হয় এবং পানি সংরক্ষিত হয়।",
+    "explanation_en": "In drought ABA drives K⁺ out of guard cells, so they lose turgor, stomata close and water is saved."
+  },
+  {
+    "id": "BUP-BIO1-E05-023",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কোন হরমোন কোষ বিভাজন ত্বরান্বিত করে এবং পাতার বার্ধক্য বিলম্বিত করে?",
+    "question_en": "Which hormone promotes cell division and delays leaf ageing?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সাইটোকাইনিন",
+        "en": "Cytokinin"
+      },
+      {
+        "id": "b",
+        "bn": "ইথিলিন",
+        "en": "Ethylene"
+      },
+      {
+        "id": "c",
+        "bn": "অ্যাবসিসিক এসিড",
+        "en": "Abscisic acid"
+      },
+      {
+        "id": "d",
+        "bn": "অক্সিন",
+        "en": "Auxin"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "সাইটোকাইনিন (যেমন কাইনেটিন) কোষ বিভাজন বাড়ায় এবং ক্লোরোফিল ভাঙন ধীর করে বার্ধক্য বিলম্বিত করে (রিচমন্ড-ল্যাং প্রভাব)।",
+    "explanation_en": "Cytokinins (e.g. kinetin) boost cell division and slow chlorophyll loss, delaying senescence (Richmond–Lang effect)."
+  },
+  {
+    "id": "BUP-BIO1-E05-024",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "শীর্ষ প্রকটতা (apical dominance) কোন হরমোনের প্রভাবে ঘটে?",
+    "question_en": "Which hormone causes apical dominance?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "জিবারেলিন",
+        "en": "Gibberellin"
+      },
+      {
+        "id": "b",
+        "bn": "অক্সিন",
+        "en": "Auxin"
+      },
+      {
+        "id": "c",
+        "bn": "সাইটোকাইনিন",
+        "en": "Cytokinin"
+      },
+      {
+        "id": "d",
+        "bn": "ইথিলিন",
+        "en": "Ethylene"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "শীর্ষ মুকুলের অক্সিন পার্শ্বীয় মুকুলের বৃদ্ধি দমন করে; শীর্ষ কেটে দিলে পার্শ্বীয় শাখা গজায়।",
+    "explanation_en": "Auxin from the apical bud suppresses side buds; cutting the tip lets side branches grow."
+  },
+  {
+    "id": "BUP-BIO1-E05-025",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "খনিজ লবণের অভাবে পাতায় ক্লোরোসিস হয়, বিশেষত পুরনো পাতায় আগে। কোন উপাদানের অভাব?",
+    "question_en": "Chlorosis appearing first in older leaves suggests a lack of which element?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "নাইট্রোজেন",
+        "en": "Nitrogen"
+      },
+      {
+        "id": "b",
+        "bn": "ক্যালসিয়াম",
+        "en": "Calcium"
+      },
+      {
+        "id": "c",
+        "bn": "আয়রন",
+        "en": "Iron"
+      },
+      {
+        "id": "d",
+        "bn": "সালফার",
+        "en": "Sulphur"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "N উদ্ভিদে সচল, তাই অভাবে পুরনো পাতা থেকে নতুন পাতায় সরে যায় এবং পুরনো পাতা আগে হলুদ হয়; Fe ও Ca অচল বলে নতুন পাতায় লক্ষণ।",
+    "explanation_en": "N is mobile, so in shortage it moves from old to young leaves and old leaves yellow first; immobile Fe and Ca show in young leaves."
+  },
+  {
+    "id": "BUP-BIO1-E05-026",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "আলোকশ্বসন (photorespiration) সাধারণত কোন উদ্ভিদে বেশি হয়?",
+    "question_en": "In which plants is photorespiration usually highest?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "C₄ উদ্ভিদ",
+        "en": "C₄ plants"
+      },
+      {
+        "id": "b",
+        "bn": "CAM উদ্ভিদ",
+        "en": "CAM plants"
+      },
+      {
+        "id": "c",
+        "bn": "C₃ উদ্ভিদ",
+        "en": "C₃ plants"
+      },
+      {
+        "id": "d",
+        "bn": "শৈবাল",
+        "en": "Algae"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "উচ্চ তাপ ও O₂ তে রুবিসকো O₂ যুক্ত করে CO₂ হারায়; C₄ উদ্ভিদে বান্ডল শিথে CO₂ ঘন থাকায় এটি প্রায় হয় না।",
+    "explanation_en": "In heat and high O₂, RuBisCO adds O₂ and loses CO₂; C₄ plants concentrate CO₂ in the bundle sheath, so it hardly occurs."
+  },
+  {
+    "id": "BUP-BIO1-E05-027",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "CAM উদ্ভিদে পত্ররন্ধ্র কখন খোলা থাকে?",
+    "question_en": "When are stomata open in CAM plants?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "দিনে",
+        "en": "By day"
+      },
+      {
+        "id": "b",
+        "bn": "রাতে",
+        "en": "At night"
+      },
+      {
+        "id": "c",
+        "bn": "সবসময়",
+        "en": "Always"
+      },
+      {
+        "id": "d",
+        "bn": "কখনো না",
+        "en": "Never"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "মরু উদ্ভিদ (যেমন আনারস, ক্যাকটাস) রাতে রন্ধ্র খুলে CO₂ ম্যালেট রূপে জমায় এবং দিনে রন্ধ্র বন্ধ রেখে সালোকসংশ্লেষণ করে।",
+    "explanation_en": "Desert plants (e.g. pineapple, cactus) open stomata at night to store CO₂ as malate and photosynthesise by day with stomata shut."
+  },
+  {
+    "id": "BUP-BIO1-E05-028",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "প্রতি অণু NADH থেকে ইলেকট্রন পরিবহন তন্ত্রে কয়টি ATP তৈরি হয় (প্রচলিত হিসাবে)?",
+    "question_en": "How many ATP does one NADH yield in the electron transport chain (conventional count)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "2",
+        "en": "2"
+      },
+      {
+        "id": "b",
+        "bn": "1",
+        "en": "1"
+      },
+      {
+        "id": "c",
+        "bn": "4",
+        "en": "4"
+      },
+      {
+        "id": "d",
+        "bn": "3",
+        "en": "3"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "প্রচলিত হিসাবে NADH → 3 ATP ও FADH₂ → 2 ATP; আধুনিক হিসাবে প্রায় 2.5 ও 1.5।",
+    "explanation_en": "Conventionally NADH → 3 ATP and FADH₂ → 2 ATP; modern values are about 2.5 and 1.5."
+  },
+  {
+    "id": "BUP-BIO1-E05-029",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "অভিস্রবণে পানি কোন দিকে প্রবাহিত হয়?",
+    "question_en": "In osmosis, which way does water move?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "উচ্চ দ্রব ঘনত্ব থেকে নিম্ন দ্রব ঘনত্বের দিকে",
+        "en": "From high to low solute concentration"
+      },
+      {
+        "id": "b",
+        "bn": "উভয় দিকে সমানভাবে, নিট প্রবাহ নেই",
+        "en": "Equally both ways, no net flow"
+      },
+      {
+        "id": "c",
+        "bn": "নিম্ন পানি বিভব থেকে উচ্চ পানি বিভবের দিকে",
+        "en": "From low to high water potential"
+      },
+      {
+        "id": "d",
+        "bn": "উচ্চ পানি বিভব থেকে নিম্ন পানি বিভবের দিকে",
+        "en": "From high to low water potential"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "অর্ধভেদ্য পর্দার মধ্য দিয়ে পানি উচ্চ পানি বিভব (লঘু দ্রবণ) থেকে নিম্ন পানি বিভবে (ঘন দ্রবণ) যায়।",
+    "explanation_en": "Water crosses a semi-permeable membrane from high water potential (dilute) to low water potential (concentrated)."
+  },
+  {
+    "id": "BUP-BIO1-E05-030",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Biology",
+    "chapter": "Plant Physiology",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "ইমবাইবিশনের (অন্তঃশোষণ) উদাহরণ কোনটি?",
+    "question_en": "Which is an example of imbibition?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শুকনো বীজ পানিতে ভিজিয়ে রাখলে ফুলে ওঠা",
+        "en": "Dry seeds swelling when soaked"
+      },
+      {
+        "id": "b",
+        "bn": "পাতা থেকে পানি বাষ্পীভবন",
+        "en": "Water evaporating from leaves"
+      },
+      {
+        "id": "c",
+        "bn": "মূলরোমে সক্রিয় শোষণ",
+        "en": "Active uptake in root hairs"
+      },
+      {
+        "id": "d",
+        "bn": "ফ্লোয়েমে খাদ্য পরিবহন",
+        "en": "Food transport in phloem"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "শুকনো কলয়েডীয় পদার্থ (সেলুলোজ, প্রোটিন) পানি শোষণ করে ফুলে ওঠে; এতে প্রবল চাপ সৃষ্টি হয় যা বীজত্বক ফাটায়।",
+    "explanation_en": "Dry colloids (cellulose, protein) soak up water and swell, creating enough pressure to burst the seed coat."
+  }
+]

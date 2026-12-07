@@ -57,13 +57,13 @@ async function main() {
   const supabase = getServiceClient()
 
   const existingByUid = new Map<string, { id: string; content_hash: string }>()
-  for (const ids of chunk(candidates.map((c) => c.question.question_uid), 300)) {
+  for (const ids of chunk(candidates.map((c) => c.question.question_uid), 100)) {
     const { data, error } = await supabase.from('questions').select('id, question_uid, content_hash').in('question_uid', ids)
     if (error) throw new Error(`Could not read existing questions: ${error.message}`)
     data.forEach((r) => existingByUid.set(r.question_uid, r))
   }
   const existingByStem = new Map<string, string>()
-  for (const stems of chunk([...new Set(candidates.map((c) => c.stem))], 300)) {
+  for (const stems of chunk([...new Set(candidates.map((c) => c.stem))], 100)) {
     const { data, error } = await supabase.from('questions').select('question_uid, stem_hash').in('stem_hash', stems)
     if (error) throw new Error(`Could not read existing questions: ${error.message}`)
     data.forEach((r) => existingByStem.set(r.stem_hash, r.question_uid))

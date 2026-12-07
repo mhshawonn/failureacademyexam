@@ -74,15 +74,15 @@ export function QuestionView({
               disabled={disabled}
               onClick={() => onSelect(opt.id)}
               className={cn(
-                'flex items-start gap-4 rounded-xl border px-4 py-3.5 text-left leading-relaxed transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-not-allowed',
+                'flex items-start gap-4 rounded-xl border px-4 py-3.5 text-left leading-relaxed transition-[background-color,border-color,transform] duration-150 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-not-allowed',
                 checked ? 'border-gold bg-gold/10' : 'border-border bg-card hover:border-foreground/25 hover:bg-accent',
               )}
             >
               <span
                 aria-hidden="true"
                 className={cn(
-                  'flex size-8 shrink-0 items-center justify-center rounded-full border text-sm font-bold uppercase',
-                  checked ? 'border-gold bg-gold text-background' : 'border-border text-muted-foreground',
+                  'flex size-8 shrink-0 items-center justify-center rounded-full border text-sm font-bold uppercase transition-colors duration-150',
+                  checked ? 'fa-pop border-gold bg-gold text-background' : 'border-border text-muted-foreground',
                 )}
               >
                 {String.fromCharCode(65 + i)}

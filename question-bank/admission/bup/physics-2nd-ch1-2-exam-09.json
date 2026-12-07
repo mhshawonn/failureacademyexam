@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "BUP-PHY2-E09-001",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তাপগতিবিদ্যার প্রথম সূত্রের গাণিতিক রূপ কোনটি?",
+    "question_en": "What is the mathematical form of the first law of thermodynamics?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "dQ = dU − dW",
+        "en": "dQ = dU − dW"
+      },
+      {
+        "id": "b",
+        "bn": "dQ = dU + dW",
+        "en": "dQ = dU + dW"
+      },
+      {
+        "id": "c",
+        "bn": "dU = dQ + dW",
+        "en": "dU = dQ + dW"
+      },
+      {
+        "id": "d",
+        "bn": "dQ = dW",
+        "en": "dQ = dW"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "সিস্টেমে প্রদত্ত তাপ = অন্তঃস্থ শক্তির বৃদ্ধি + সিস্টেম কর্তৃক কৃতকাজ; এটি শক্তির সংরক্ষণ নীতি।",
+    "explanation_en": "Heat supplied = rise in internal energy + work done by the system; it expresses energy conservation."
+  },
+  {
+    "id": "BUP-PHY2-E09-002",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সমোষ্ণ প্রক্রিয়ায় আদর্শ গ্যাসের অন্তঃস্থ শক্তির পরিবর্তন কত?",
+    "question_en": "What is the change in internal energy of an ideal gas in an isothermal process?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "dQ",
+        "en": "dQ"
+      },
+      {
+        "id": "b",
+        "bn": "−dW",
+        "en": "−dW"
+      },
+      {
+        "id": "c",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "d",
+        "bn": "nC_vdT ≠ 0",
+        "en": "nC_vdT ≠ 0"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "আদর্শ গ্যাসের U শুধু T এর উপর নির্ভর করে; T ধ্রুব থাকায় dU = 0, ফলে dQ = dW।",
+    "explanation_en": "An ideal gas's U depends only on T; with T constant dU = 0, so dQ = dW."
+  },
+  {
+    "id": "BUP-PHY2-E09-003",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "রুদ্ধতাপীয় প্রক্রিয়ার সমীকরণ কোনটি?",
+    "question_en": "What is the equation of an adiabatic process?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "PV = ধ্রুবক",
+        "en": "PV = constant"
+      },
+      {
+        "id": "b",
+        "bn": "P/T = ধ্রুবক",
+        "en": "P/T = constant"
+      },
+      {
+        "id": "c",
+        "bn": "V/T = ধ্রুবক",
+        "en": "V/T = constant"
+      },
+      {
+        "id": "d",
+        "bn": "PV^γ = ধ্রুবক",
+        "en": "PV^γ = constant"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "রুদ্ধতাপীয় প্রক্রিয়ায় PV^γ = ধ্রুবক এবং TV^(γ−1) = ধ্রুবক; সমোষ্ণে PV = ধ্রুবক।",
+    "explanation_en": "Adiabatic: PV^γ = constant and TV^(γ−1) = constant; isothermal: PV = constant."
+  },
+  {
+    "id": "BUP-PHY2-E09-004",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি গ্যাসকে 2 × 10⁵ Pa স্থির চাপে 2 L থেকে 5 L এ প্রসারিত করলে কৃতকাজ কত?",
+    "question_en": "A gas expands at a constant 2 × 10⁵ Pa from 2 L to 5 L. How much work is done?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "60 J",
+        "en": "60 J"
+      },
+      {
+        "id": "b",
+        "bn": "6000 J",
+        "en": "6000 J"
+      },
+      {
+        "id": "c",
+        "bn": "600 J",
+        "en": "600 J"
+      },
+      {
+        "id": "d",
+        "bn": "1000 J",
+        "en": "1000 J"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "W = PΔV = 2 × 10⁵ × 3 × 10⁻³ = 600 J।",
+    "explanation_en": "W = PΔV = 2 × 10⁵ × 3 × 10⁻³ = 600 J."
+  },
+  {
+    "id": "BUP-PHY2-E09-005",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি কার্নো ইঞ্জিনের দক্ষতা 50%; উৎসের তাপমাত্রা 600 K হলে তাপগ্রাহকের তাপমাত্রা কত?",
+    "question_en": "A Carnot engine has 50% efficiency with a 600 K source. What is the sink temperature?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "200 K",
+        "en": "200 K"
+      },
+      {
+        "id": "b",
+        "bn": "300 K",
+        "en": "300 K"
+      },
+      {
+        "id": "c",
+        "bn": "400 K",
+        "en": "400 K"
+      },
+      {
+        "id": "d",
+        "bn": "150 K",
+        "en": "150 K"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "η = 1 − T₂/T₁ ⇒ 0.5 = 1 − T₂/600 ⇒ T₂ = 300 K।",
+    "explanation_en": "η = 1 − T₂/T₁ ⇒ 0.5 = 1 − T₂/600 ⇒ T₂ = 300 K."
+  },
+  {
+    "id": "BUP-PHY2-E09-006",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "কার্নো ইঞ্জিনের দক্ষতা 100% হতে হলে তাপগ্রাহকের তাপমাত্রা কত হতে হবে?",
+    "question_en": "For a Carnot engine to be 100% efficient, what must the sink temperature be?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "উৎসের সমান",
+        "en": "Equal to the source"
+      },
+      {
+        "id": "b",
+        "bn": "273 K",
+        "en": "273 K"
+      },
+      {
+        "id": "c",
+        "bn": "অসীম",
+        "en": "Infinite"
+      },
+      {
+        "id": "d",
+        "bn": "0 K (যা অর্জনযোগ্য নয়)",
+        "en": "0 K (unattainable)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "η = 1 − T₂/T₁ = 1 হতে T₂ = 0 K লাগবে, যা তৃতীয় সূত্র অনুযায়ী অর্জন অসম্ভব; তাই 100% দক্ষতা সম্ভব নয়।",
+    "explanation_en": "η = 1 needs T₂ = 0 K, which the third law says cannot be reached; so 100% efficiency is impossible."
+  },
+  {
+    "id": "BUP-PHY2-E09-007",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "0°C তাপমাত্রার 1 kg বরফ গলে একই তাপমাত্রার পানি হলে এনট্রপির পরিবর্তন কত? [L = 3.36 × 10⁵ J kg⁻¹]",
+    "question_en": "1 kg of ice at 0°C melts into water at 0°C. What is the entropy change? [L = 3.36 × 10⁵ J kg⁻¹]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "1231 J K⁻¹",
+        "en": "1231 J K⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "3.36 × 10⁵ J K⁻¹",
+        "en": "3.36 × 10⁵ J K⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "0",
+        "en": "0"
+      },
+      {
+        "id": "d",
+        "bn": "2462 J K⁻¹",
+        "en": "2462 J K⁻¹"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "ΔS = Q/T = mL/T = 3.36 × 10⁵/273 ≈ 1231 J K⁻¹; এনট্রপি বাড়ে।",
+    "explanation_en": "ΔS = Q/T = mL/T = 3.36 × 10⁵/273 ≈ 1231 J K⁻¹; entropy rises."
+  },
+  {
+    "id": "BUP-PHY2-E09-008",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তাপগতিবিদ্যার দ্বিতীয় সূত্রের ক্লসিয়াস বিবৃতি কোনটি?",
+    "question_en": "What is the Clausius statement of the second law?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শক্তি সৃষ্টি বা ধ্বংস করা যায় না",
+        "en": "Energy cannot be created or destroyed"
+      },
+      {
+        "id": "b",
+        "bn": "বাহ্যিক কাজ ছাড়া তাপ নিম্ন থেকে উচ্চ তাপমাত্রার বস্তুতে স্বতঃস্ফূর্তভাবে যায় না",
+        "en": "Heat cannot flow by itself from a colder to a hotter body"
+      },
+      {
+        "id": "c",
+        "bn": "সব তাপ কাজে রূপান্তর করা যায়",
+        "en": "All heat can be turned into work"
+      },
+      {
+        "id": "d",
+        "bn": "পরম শূন্য তাপমাত্রা অর্জনযোগ্য",
+        "en": "Absolute zero can be reached"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "ক্লসিয়াস বিবৃতি রেফ্রিজারেটরের নীতি ব্যাখ্যা করে; কেলভিন-প্ল্যাঙ্ক বিবৃতি বলে কোনো ইঞ্জিন সব তাপকে কাজে রূপান্তর করতে পারে না।",
+    "explanation_en": "The Clausius statement underlies refrigerators; the Kelvin–Planck statement says no engine turns all heat into work."
+  },
+  {
+    "id": "BUP-PHY2-E09-009",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি রেফ্রিজারেটরের কার্যসম্পাদন সহগ (COP) কোনটি? (T₁ = গরম, T₂ = ঠান্ডা)",
+    "question_en": "What is the coefficient of performance (COP) of a refrigerator? (T₁ = hot, T₂ = cold)",
+    "options": [
+      {
+        "id": "a",
+        "bn": "T₁/(T₁ − T₂)",
+        "en": "T₁/(T₁ − T₂)"
+      },
+      {
+        "id": "b",
+        "bn": "(T₁ − T₂)/T₁",
+        "en": "(T₁ − T₂)/T₁"
+      },
+      {
+        "id": "c",
+        "bn": "T₂/(T₁ − T₂)",
+        "en": "T₂/(T₁ − T₂)"
+      },
+      {
+        "id": "d",
+        "bn": "T₂/T₁",
+        "en": "T₂/T₁"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "COP = Q₂/W = T₂/(T₁ − T₂); এর মান 1 এর বেশি হতে পারে।",
+    "explanation_en": "COP = Q₂/W = T₂/(T₁ − T₂); it can exceed 1."
+  },
+  {
+    "id": "BUP-PHY2-E09-010",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "প্রত্যাবর্তী প্রক্রিয়ায় মহাবিশ্বের মোট এনট্রপির পরিবর্তন কত?",
+    "question_en": "In a reversible process, what is the total entropy change of the universe?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "ধনাত্মক",
+        "en": "Positive"
+      },
+      {
+        "id": "b",
+        "bn": "ঋণাত্মক",
+        "en": "Negative"
+      },
+      {
+        "id": "c",
+        "bn": "অসীম",
+        "en": "Infinite"
+      },
+      {
+        "id": "d",
+        "bn": "শূন্য",
+        "en": "Zero"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "প্রত্যাবর্তী প্রক্রিয়ায় ΔS_মোট = 0, অপ্রত্যাবর্তী (বাস্তব) প্রক্রিয়ায় ΔS_মোট > 0।",
+    "explanation_en": "Reversible: ΔS(total) = 0; irreversible (real) processes: ΔS(total) > 0."
+  },
+  {
+    "id": "BUP-PHY2-E09-011",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তাপগতিবিদ্যার শূন্যতম সূত্র কোন ধারণার ভিত্তি তৈরি করে?",
+    "question_en": "The zeroth law of thermodynamics provides the basis for what?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "তাপমাত্রা",
+        "en": "Temperature"
+      },
+      {
+        "id": "b",
+        "bn": "অন্তঃস্থ শক্তি",
+        "en": "Internal energy"
+      },
+      {
+        "id": "c",
+        "bn": "এনট্রপি",
+        "en": "Entropy"
+      },
+      {
+        "id": "d",
+        "bn": "কাজ",
+        "en": "Work"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "A ও B প্রত্যেকে C এর সাথে তাপীয় সাম্যে থাকলে A ও B পরস্পর সাম্যে থাকে — এটি তাপমাত্রা ও থার্মোমিটারের ভিত্তি।",
+    "explanation_en": "If A and B are each in thermal equilibrium with C, they are in equilibrium with each other — the basis of temperature and thermometers."
+  },
+  {
+    "id": "BUP-PHY2-E09-012",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "P-V লেখচিত্রে বদ্ধ চক্রের ক্ষেত্রফল কী নির্দেশ করে?",
+    "question_en": "What does the area enclosed by a cycle on a P–V diagram represent?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "অন্তঃস্থ শক্তি",
+        "en": "Internal energy"
+      },
+      {
+        "id": "b",
+        "bn": "এনট্রপি",
+        "en": "Entropy"
+      },
+      {
+        "id": "c",
+        "bn": "প্রতি চক্রে নিট কৃতকাজ",
+        "en": "Net work done per cycle"
+      },
+      {
+        "id": "d",
+        "bn": "তাপমাত্রা",
+        "en": "Temperature"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "চক্রে ΔU = 0, তাই বদ্ধ ক্ষেত্রফল = নিট কাজ = নিট শোষিত তাপ।",
+    "explanation_en": "Over a cycle ΔU = 0, so the enclosed area = net work = net heat absorbed."
+  },
+  {
+    "id": "BUP-PHY2-E09-013",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "হঠাৎ সংকোচনে (যেমন সাইকেলের পাম্প) গ্যাসের তাপমাত্রা বাড়ে কেন?",
+    "question_en": "Why does a gas heat up when compressed suddenly (e.g. a bicycle pump)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "প্রক্রিয়াটি সমোষ্ণ বলে",
+        "en": "The process is isothermal"
+      },
+      {
+        "id": "b",
+        "bn": "প্রক্রিয়াটি রুদ্ধতাপীয়, কৃতকাজ অন্তঃস্থ শক্তি বাড়ায়",
+        "en": "It is adiabatic, so work raises internal energy"
+      },
+      {
+        "id": "c",
+        "bn": "ঘর্ষণ শূন্য বলে",
+        "en": "Friction is zero"
+      },
+      {
+        "id": "d",
+        "bn": "চাপ স্থির থাকে বলে",
+        "en": "Pressure stays constant"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "দ্রুত প্রক্রিয়ায় তাপ বিনিময়ের সময় নেই (Q = 0); গ্যাসের উপর কৃতকাজ সরাসরি অন্তঃস্থ শক্তি ও তাপমাত্রা বাড়ায়।",
+    "explanation_en": "A fast process leaves no time for heat exchange (Q = 0); work done on the gas goes straight into internal energy and temperature."
+  },
+  {
+    "id": "BUP-PHY2-E09-014",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সমআয়তন প্রক্রিয়ায় গ্যাস কর্তৃক কৃতকাজ কত?",
+    "question_en": "How much work does a gas do in an isochoric process?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "b",
+        "bn": "PΔV",
+        "en": "PΔV"
+      },
+      {
+        "id": "c",
+        "bn": "nRT ln2",
+        "en": "nRT ln2"
+      },
+      {
+        "id": "d",
+        "bn": "nC_vΔT",
+        "en": "nC_vΔT"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "আয়তন অপরিবর্তিত (ΔV = 0), তাই W = 0 এবং সব তাপ অন্তঃস্থ শক্তি বাড়ায়: Q = nC_vΔT।",
+    "explanation_en": "Volume is fixed (ΔV = 0), so W = 0 and all heat raises internal energy: Q = nC_vΔT."
+  },
+  {
+    "id": "BUP-PHY2-E09-015",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "এনট্রপি কিসের পরিমাপ?",
+    "question_en": "Entropy is a measure of what?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "তাপমাত্রার",
+        "en": "Temperature"
+      },
+      {
+        "id": "b",
+        "bn": "চাপের",
+        "en": "Pressure"
+      },
+      {
+        "id": "c",
+        "bn": "কাজের",
+        "en": "Work"
+      },
+      {
+        "id": "d",
+        "bn": "বিশৃঙ্খলার (অনিয়মিততার)",
+        "en": "Disorder (randomness)"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "এনট্রপি সিস্টেমের আণবিক বিশৃঙ্খলা নির্দেশ করে; বোল্টজম্যান: S = k lnW।",
+    "explanation_en": "Entropy measures molecular disorder; Boltzmann: S = k lnW."
+  },
+  {
+    "id": "BUP-PHY2-E09-016",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "3 μC ও −4 μC দুটি চার্জ বায়ুতে 0.3 m দূরে থাকলে তাদের মধ্যকার বল কত? [k = 9 × 10⁹ N m² C⁻²]",
+    "question_en": "Charges of 3 μC and −4 μC are 0.3 m apart in air. What force acts between them? [k = 9 × 10⁹ N m² C⁻²]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "1.2 N আকর্ষণ",
+        "en": "1.2 N attractive"
+      },
+      {
+        "id": "b",
+        "bn": "1.2 N বিকর্ষণ",
+        "en": "1.2 N repulsive"
+      },
+      {
+        "id": "c",
+        "bn": "0.36 N আকর্ষণ",
+        "en": "0.36 N attractive"
+      },
+      {
+        "id": "d",
+        "bn": "12 N আকর্ষণ",
+        "en": "12 N attractive"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "F = kq₁q₂/r² = 9 × 10⁹ × 12 × 10⁻¹²/0.09 = 1.2 N; বিপরীত চার্জ বলে আকর্ষণ।",
+    "explanation_en": "F = kq₁q₂/r² = 9 × 10⁹ × 12 × 10⁻¹²/0.09 = 1.2 N; opposite charges attract."
+  },
+  {
+    "id": "BUP-PHY2-E09-017",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "পরাবৈদ্যুতিক ধ্রুবক K এর মাধ্যমে দুটি চার্জ রাখলে বল কতগুণ হবে?",
+    "question_en": "If two charges are placed in a medium of dielectric constant K, how does the force change?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "K গুণ",
+        "en": "K times"
+      },
+      {
+        "id": "b",
+        "bn": "K² গুণ",
+        "en": "K² times"
+      },
+      {
+        "id": "c",
+        "bn": "1/K গুণ",
+        "en": "1/K times"
+      },
+      {
+        "id": "d",
+        "bn": "অপরিবর্তিত",
+        "en": "Unchanged"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "মাধ্যমে F = q₁q₂/(4πε₀Kr²), তাই বল K গুণ কমে; পানিতে (K ≈ 80) বল প্রায় 80 গুণ কম।",
+    "explanation_en": "In a medium F = q₁q₂/(4πε₀Kr²), so the force falls by K; in water (K ≈ 80) it is about 80 times smaller."
+  },
+  {
+    "id": "BUP-PHY2-E09-018",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি আহিত পরিবাহী গোলকের ভেতরে তড়িৎ প্রাবল্য কত?",
+    "question_en": "What is the electric field inside a charged conducting sphere?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "kq/r²",
+        "en": "kq/r²"
+      },
+      {
+        "id": "b",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "c",
+        "bn": "kq/R²",
+        "en": "kq/R²"
+      },
+      {
+        "id": "d",
+        "bn": "অসীম",
+        "en": "Infinite"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "পরিবাহীর সব চার্জ পৃষ্ঠে থাকে, তাই ভেতরে E = 0 এবং বিভব পৃষ্ঠের বিভবের সমান (ধ্রুব)।",
+    "explanation_en": "All charge sits on a conductor's surface, so E = 0 inside and the potential is constant, equal to the surface value."
+  },
+  {
+    "id": "BUP-PHY2-E09-019",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তড়িৎ দ্বিমেরুর অক্ষের উপর কোনো বিন্দুতে প্রাবল্য দূরত্বের সাথে কীভাবে পরিবর্তিত হয় (r ≫ দ্বিমেরু দৈর্ঘ্য)?",
+    "question_en": "How does a dipole's field on its axis vary with distance (r ≫ dipole length)?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "E ∝ 1/r",
+        "en": "E ∝ 1/r"
+      },
+      {
+        "id": "b",
+        "bn": "E ∝ 1/r²",
+        "en": "E ∝ 1/r²"
+      },
+      {
+        "id": "c",
+        "bn": "E ∝ 1/r⁴",
+        "en": "E ∝ 1/r⁴"
+      },
+      {
+        "id": "d",
+        "bn": "E ∝ 1/r³",
+        "en": "E ∝ 1/r³"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "অক্ষীয় বিন্দুতে E = 2kp/r³ এবং বিষুবীয় বিন্দুতে E = kp/r³, উভয় ক্ষেত্রে 1/r³।",
+    "explanation_en": "Axial E = 2kp/r³ and equatorial E = kp/r³, both ∝ 1/r³."
+  },
+  {
+    "id": "BUP-PHY2-E09-020",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি সমতল ধারকের পাতদ্বয়ের মাঝে K পরাবৈদ্যুতিক মাধ্যম ঢোকালে ধারকত্ব কতগুণ হবে?",
+    "question_en": "Filling a parallel-plate capacitor with a dielectric of constant K changes its capacitance by what factor?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "K গুণ",
+        "en": "K times"
+      },
+      {
+        "id": "b",
+        "bn": "1/K গুণ",
+        "en": "1/K times"
+      },
+      {
+        "id": "c",
+        "bn": "K² গুণ",
+        "en": "K² times"
+      },
+      {
+        "id": "d",
+        "bn": "অপরিবর্তিত",
+        "en": "Unchanged"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "C = Kε₀A/d, তাই ধারকত্ব K গুণ বাড়ে।",
+    "explanation_en": "C = Kε₀A/d, so capacitance grows K times."
+  },
+  {
+    "id": "BUP-PHY2-E09-021",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "2 μF ধারককে 100 V বিভবে আহিত করলে সঞ্চিত শক্তি কত?",
+    "question_en": "A 2 μF capacitor is charged to 100 V. What energy is stored?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "0.02 J",
+        "en": "0.02 J"
+      },
+      {
+        "id": "b",
+        "bn": "0.2 J",
+        "en": "0.2 J"
+      },
+      {
+        "id": "c",
+        "bn": "0.01 J",
+        "en": "0.01 J"
+      },
+      {
+        "id": "d",
+        "bn": "2 J",
+        "en": "2 J"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "U = ½CV² = ½ × 2 × 10⁻⁶ × 10⁴ = 0.01 J।",
+    "explanation_en": "U = ½CV² = ½ × 2 × 10⁻⁶ × 10⁴ = 0.01 J."
+  },
+  {
+    "id": "BUP-PHY2-E09-022",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তিনটি 6 μF ধারক সমান্তরালে ও পরে শ্রেণিতে যুক্ত করলে তুল্য ধারকত্বের অনুপাত কত?",
+    "question_en": "Three 6 μF capacitors are joined first in parallel, then in series. What is the ratio of equivalent capacitances?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "3 : 1",
+        "en": "3 : 1"
+      },
+      {
+        "id": "b",
+        "bn": "1 : 9",
+        "en": "1 : 9"
+      },
+      {
+        "id": "c",
+        "bn": "6 : 1",
+        "en": "6 : 1"
+      },
+      {
+        "id": "d",
+        "bn": "9 : 1",
+        "en": "9 : 1"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "সমান্তরালে 18 μF, শ্রেণিতে 2 μF; অনুপাত 9 : 1।",
+    "explanation_en": "Parallel 18 μF, series 2 μF; ratio 9 : 1."
+  },
+  {
+    "id": "BUP-PHY2-E09-023",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সমবিভব তলে একটি চার্জকে এক বিন্দু থেকে অন্য বিন্দুতে নিতে কত কাজ লাগে?",
+    "question_en": "How much work is needed to move a charge between two points on an equipotential surface?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "qV",
+        "en": "qV"
+      },
+      {
+        "id": "b",
+        "bn": "শূন্য",
+        "en": "Zero"
+      },
+      {
+        "id": "c",
+        "bn": "q/V",
+        "en": "q/V"
+      },
+      {
+        "id": "d",
+        "bn": "অসীম",
+        "en": "Infinite"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "W = q(V_B − V_A) এবং সমবিভব তলে V_B = V_A, তাই কাজ শূন্য; তড়িৎ বলরেখা সমবিভব তলের লম্ব।",
+    "explanation_en": "W = q(V_B − V_A), and V_B = V_A on an equipotential surface, so no work is done; field lines are perpendicular to it."
+  },
+  {
+    "id": "BUP-PHY2-E09-024",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "1 C চার্জ রাখা একটি বিন্দু থেকে 9 m দূরে বিভব কত? [k = 9 × 10⁹ N m² C⁻²]",
+    "question_en": "What is the potential 9 m from a 1 C point charge? [k = 9 × 10⁹ N m² C⁻²]",
+    "options": [
+      {
+        "id": "a",
+        "bn": "10⁸ V",
+        "en": "10⁸ V"
+      },
+      {
+        "id": "b",
+        "bn": "10⁹ V",
+        "en": "10⁹ V"
+      },
+      {
+        "id": "c",
+        "bn": "9 × 10⁸ V",
+        "en": "9 × 10⁸ V"
+      },
+      {
+        "id": "d",
+        "bn": "10¹⁰ V",
+        "en": "10¹⁰ V"
+      }
+    ],
+    "correct_answer": "b",
+    "marks": 1,
+    "explanation_bn": "V = kq/r = 9 × 10⁹ × 1/9 = 10⁹ V।",
+    "explanation_en": "V = kq/r = 9 × 10⁹ × 1/9 = 10⁹ V."
+  },
+  {
+    "id": "BUP-PHY2-E09-025",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "তড়িৎ প্রাবল্যের একক কোনটি?",
+    "question_en": "What is the unit of electric field intensity?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "V m⁻¹",
+        "en": "V m⁻¹"
+      },
+      {
+        "id": "b",
+        "bn": "C m⁻¹",
+        "en": "C m⁻¹"
+      },
+      {
+        "id": "c",
+        "bn": "N C",
+        "en": "N C"
+      },
+      {
+        "id": "d",
+        "bn": "J C⁻¹",
+        "en": "J C⁻¹"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "E = F/q একক N C⁻¹, যা V m⁻¹ এর সমান; J C⁻¹ হলো বিভবের একক (V)।",
+    "explanation_en": "E = F/q in N C⁻¹, equal to V m⁻¹; J C⁻¹ is the volt (potential)."
+  },
+  {
+    "id": "BUP-PHY2-E09-026",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "গাউসের সূত্র অনুযায়ী একটি বদ্ধ তলের মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স কত?",
+    "question_en": "By Gauss's law, what is the total electric flux through a closed surface?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "q ε₀",
+        "en": "q ε₀"
+      },
+      {
+        "id": "b",
+        "bn": "শূন্য সর্বদা",
+        "en": "Always zero"
+      },
+      {
+        "id": "c",
+        "bn": "q/ε₀ (q = তলের ভেতরের মোট চার্জ)",
+        "en": "q/ε₀ (q = net enclosed charge)"
+      },
+      {
+        "id": "d",
+        "bn": "q/(4πε₀)",
+        "en": "q/(4πε₀)"
+      }
+    ],
+    "correct_answer": "c",
+    "marks": 1,
+    "explanation_bn": "Φ = ∮E·dA = q_ভেতরে/ε₀; বাইরের চার্জ মোট ফ্লাক্সে অবদান রাখে না।",
+    "explanation_en": "Φ = ∮E·dA = q(enclosed)/ε₀; outside charges add nothing to the net flux."
+  },
+  {
+    "id": "BUP-PHY2-E09-027",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "R ব্যাসার্ধের একটি বিচ্ছিন্ন গোলকীয় পরিবাহীর ধারকত্ব কত?",
+    "question_en": "What is the capacitance of an isolated spherical conductor of radius R?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "4πε₀R",
+        "en": "4πε₀R"
+      },
+      {
+        "id": "b",
+        "bn": "ε₀/R",
+        "en": "ε₀/R"
+      },
+      {
+        "id": "c",
+        "bn": "4πε₀R²",
+        "en": "4πε₀R²"
+      },
+      {
+        "id": "d",
+        "bn": "R/(4πε₀)",
+        "en": "R/(4πε₀)"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "V = q/(4πε₀R) ⇒ C = q/V = 4πε₀R; পৃথিবীর ধারকত্ব প্রায় 711 μF।",
+    "explanation_en": "V = q/(4πε₀R) ⇒ C = q/V = 4πε₀R; Earth's capacitance is about 711 μF."
+  },
+  {
+    "id": "BUP-PHY2-E09-028",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "সুষম তড়িৎক্ষেত্রে রাখা তড়িৎ দ্বিমেরুর উপর কী কাজ করে?",
+    "question_en": "What acts on an electric dipole in a uniform electric field?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "শুধু নিট বল",
+        "en": "Only a net force"
+      },
+      {
+        "id": "b",
+        "bn": "বল ও টর্ক উভয়ই শূন্য",
+        "en": "Neither force nor torque"
+      },
+      {
+        "id": "c",
+        "bn": "নিট বল ও টর্ক উভয়ই",
+        "en": "Both a net force and a torque"
+      },
+      {
+        "id": "d",
+        "bn": "শুধু টর্ক, নিট বল শূন্য",
+        "en": "Only a torque, zero net force"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "দুই মেরুর উপর সমান ও বিপরীত বল ক্রিয়া করে নিট বল শূন্য, কিন্তু টর্ক τ = pE sinθ দ্বিমেরুকে ক্ষেত্রের দিকে ঘোরায়।",
+    "explanation_en": "Equal and opposite forces on the poles cancel, but a torque τ = pE sinθ turns the dipole toward the field."
+  },
+  {
+    "id": "BUP-PHY2-E09-029",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "বজ্রপাত থেকে ভবন রক্ষায় তড়িৎ নিরোধক দণ্ড কোন নীতিতে কাজ করে?",
+    "question_en": "On what principle does a lightning conductor protect a building?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "সূচালো প্রান্তে চার্জের ঘনত্ব বেশি থাকায় চার্জ নিঃসরণ (কোরোনা)",
+        "en": "High charge density at sharp points causes discharge (corona)"
+      },
+      {
+        "id": "b",
+        "bn": "পরাবৈদ্যুতিক ভাঙন",
+        "en": "Dielectric breakdown"
+      },
+      {
+        "id": "c",
+        "bn": "তড়িৎচৌম্বক আবেশ",
+        "en": "Electromagnetic induction"
+      },
+      {
+        "id": "d",
+        "bn": "ফটো-তড়িৎ ক্রিয়া",
+        "en": "Photoelectric effect"
+      }
+    ],
+    "correct_answer": "a",
+    "marks": 1,
+    "explanation_bn": "সূচালো প্রান্তে বক্রতার ব্যাসার্ধ কম, তাই পৃষ্ঠ চার্জ ঘনত্ব ও প্রাবল্য বেশি; ফলে মেঘের চার্জ নিরাপদে মাটিতে চলে যায়।",
+    "explanation_en": "A sharp tip has a small radius of curvature, so surface charge density and field are high, letting cloud charge drain safely to earth."
+  },
+  {
+    "id": "BUP-PHY2-E09-030",
+    "exam_category": "admission",
+    "section": "bup",
+    "subject": "Physics",
+    "chapter": "Static Electricity",
+    "year": 2026,
+    "question_type": "mcq",
+    "question_bn": "একটি ধারকের পাতদ্বয়ের দূরত্ব দ্বিগুণ করলে (অন্য সব অপরিবর্তিত) ধারকত্ব কতগুণ হবে?",
+    "question_en": "If the plate separation of a capacitor is doubled (all else fixed), how does its capacitance change?",
+    "options": [
+      {
+        "id": "a",
+        "bn": "দ্বিগুণ",
+        "en": "Doubles"
+      },
+      {
+        "id": "b",
+        "bn": "চারগুণ",
+        "en": "Becomes four times"
+      },
+      {
+        "id": "c",
+        "bn": "অপরিবর্তিত",
+        "en": "Unchanged"
+      },
+      {
+        "id": "d",
+        "bn": "অর্ধেক",
+        "en": "Halves"
+      }
+    ],
+    "correct_answer": "d",
+    "marks": 1,
+    "explanation_bn": "C = ε₀A/d ⇒ C ∝ 1/d; দূরত্ব দ্বিগুণ হলে ধারকত্ব অর্ধেক।",
+    "explanation_en": "C = ε₀A/d ⇒ C ∝ 1/d; doubling the gap halves the capacitance."
+  }
+]
