@@ -27,3 +27,6 @@ yarn-error.log*
 next-env.d.ts
 # question import run logs
 /question-bank/.reports/
+
+# project uses pnpm (pnpm-lock.yaml)
+package-lock.json
