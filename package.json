@@ -10,7 +10,8 @@
     "validate:questions": "tsx scripts/validate-questions.ts",
     "import:questions": "tsx scripts/import-questions.ts",
     "import:exams": "tsx scripts/import-exams.ts",
-    "import:all": "tsx scripts/import-questions.ts && tsx scripts/import-exams.ts"
+    "import:all": "tsx scripts/import-questions.ts && tsx scripts/import-exams.ts",
+    "provision:accounts": "tsx scripts/provision-accounts.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

@@ -94,7 +94,7 @@ export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; re
               <RotateCcw aria-hidden="true" />
               Retake Exam
             </Button>
-            <Link href="/" className="inline-flex h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground">
+            <Link href="/portal" className="inline-flex h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground">
               <ArrowLeft className="size-4" aria-hidden="true" />
               Back to exam list
             </Link>

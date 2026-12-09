@@ -10,14 +10,14 @@ const bengali = Noto_Sans_Bengali({ subsets: ['bengali'], variable: '--font-beng
 export const metadata: Metadata = {
   title: 'Exam Arena | Failure Academy',
   description: 'Timed MCQ practice exams for BUP and Varsity admission, SSC and HSC, with instant scoring, negative marking and full answer review.',
-  generator: 'v0.app',
+  applicationName: 'Exam Arena',
   icons: {
     icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon-32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
     ],
-    apple: '/apple-icon.png',
+    apple: { url: '/apple-icon.png', sizes: '180x180' },
   },
 }
 

@@ -33,3 +33,11 @@ package-lock.json
 
 # local design skill (contains an API key in its .env)
 /scroll-site-generator/
+
+# Template with no secrets
+!.env.example
+
+# Raw exam uploads (converted copies live in question-bank/; answer keys must not be public)
+/BUP/
+/Varsity/
+.DS_Store

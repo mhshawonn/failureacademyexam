@@ -1,44 +1,44 @@
-import { ExamBrowser } from '@/components/home/exam-browser'
 import { Hero } from '@/components/home/hero'
 import { HomeHeader } from '@/components/home/home-header'
 import { HowItWorks } from '@/components/home/how-it-works'
 import { Manifesto } from '@/components/home/manifesto'
+import { SectionCards } from '@/components/home/section-cards'
 import { StatsStrip } from '@/components/home/stats-strip'
 import { Reveal } from '@/components/motion/reveal'
 import { SmoothScroll } from '@/components/motion/smooth-scroll'
 import { ClosingCta, SiteFooter } from '@/components/site-footer'
-import { getPublishedExams } from '@/lib/exams/data'
+import { getSession } from '@/lib/auth/session'
+import { portalPath } from '@/lib/auth/sections'
+import { getPublicOverview } from '@/lib/exams/data'
 
 export const dynamic = 'force-dynamic'
 
 export default async function HomePage() {
-  const exams = await getPublishedExams()
-  const questionCount = exams.reduce((s, e) => s + e.questionCount, 0)
-  const seconds = exams.reduce((s, e) => s + e.durationSeconds, 0)
-  const subjects = new Set(exams.map((e) => e.subject).filter(Boolean)).size
+  // Public page: aggregate counts only. Exam lists live behind login in /portal/<section>.
+  const [overview, session] = await Promise.all([getPublicOverview(), getSession()])
 
   return (
     <SmoothScroll>
       <div className="relative min-h-dvh">
         <div aria-hidden="true" className="fa-grain fixed inset-0 z-50" />
-        <HomeHeader />
+        <HomeHeader portalHref={session ? portalPath(session.section) : null} />
         <main>
-          <Hero examCount={exams.length} />
+          <Hero examCount={overview.exams} />
           <StatsStrip
             stats={[
-              { value: exams.length, label: 'Timed exams' },
-              { value: questionCount, label: 'Questions with explanations' },
-              { value: questionCount ? Math.round(seconds / questionCount) : 0, suffix: 's', label: 'Per question, on the clock' },
-              { value: subjects, label: 'Subjects covered' },
+              { value: overview.exams, label: 'Timed exams' },
+              { value: overview.questions, label: 'Questions with explanations' },
+              { value: overview.secondsPerQuestion, suffix: 's', label: 'Per question, on the clock' },
+              { value: overview.subjects, label: 'Subjects covered' },
             ]}
           />
           <section id="exams" aria-label="Exams" className="scroll-mt-20">
             <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-24 md:px-6 md:py-28">
               <Reveal className="flex max-w-2xl flex-col gap-4">
                 <p className="text-xs font-semibold uppercase tracking-[0.28em] text-gold">The exam hall</p>
-                <h2 className="text-4xl font-extrabold tracking-[-0.03em] text-balance md:text-5xl">Choose your paper.</h2>
+                <h2 className="text-4xl font-extrabold tracking-[-0.03em] text-balance md:text-5xl">Choose your section.</h2>
               </Reveal>
-              <ExamBrowser exams={exams} />
+              <SectionCards counts={overview.bySection} signedIn={session?.section ?? null} />
             </div>
           </section>
           <Manifesto />

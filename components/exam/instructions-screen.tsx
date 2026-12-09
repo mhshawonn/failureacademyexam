@@ -38,7 +38,7 @@ export function InstructionsScreen({
     <div className="min-h-dvh">
       <SiteHeader />
       <main className="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-10 md:px-6">
-        <Link href="/" className="inline-flex items-center gap-2 self-start text-sm text-muted-foreground hover:text-foreground">
+        <Link href="/portal" className="inline-flex items-center gap-2 self-start text-sm text-muted-foreground hover:text-foreground">
           <ArrowLeft className="size-4" aria-hidden="true" />
           All exams
         </Link>

@@ -5,7 +5,7 @@ import { BrandMark } from '@/components/site-header'
 import { cn } from '@/lib/utils'
 
 /** Sticky header: transparent over the hero, glass once the page scrolls. */
-export function HomeHeader() {
+export function HomeHeader({ portalHref }: { portalHref: string | null }) {
   const [scrolled, setScrolled] = useState(false)
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
@@ -31,10 +31,10 @@ export function HomeHeader() {
             How it works
           </a>
           <a
-            href="#exams"
+            href={portalHref ?? '/login'}
             className="ml-2 inline-flex h-9 items-center rounded-lg border border-gold/40 px-3.5 font-semibold text-gold transition-colors hover:bg-gold/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            Start practising
+            {portalHref ? 'My portal' : 'Log in'}
           </a>
         </nav>
       </div>

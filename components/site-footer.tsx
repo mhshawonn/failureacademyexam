@@ -34,13 +34,14 @@ export function SiteFooter() {
         <nav aria-label="Footer" className="flex gap-12 text-sm">
           <ul className="flex flex-col gap-2">
             <li className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Practice</li>
-            <li><a href="#exams" className="hover:text-gold">All exams</a></li>
-            <li><a href="#how-it-works" className="hover:text-gold">How it works</a></li>
+            <li><a href="/#exams" className="hover:text-gold">Exam sections</a></li>
+            <li><a href="/#how-it-works" className="hover:text-gold">How it works</a></li>
+            <li><a href="/login" className="hover:text-gold">Log in</a></li>
           </ul>
           <ul className="flex flex-col gap-2">
             <li className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Promise</li>
-            <li className="text-muted-foreground">No login</li>
-            <li className="text-muted-foreground">No limits</li>
+            <li className="text-muted-foreground">Real exam timing</li>
+            <li className="text-muted-foreground">Instant answer review</li>
           </ul>
         </nav>
       </div>
