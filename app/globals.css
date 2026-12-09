@@ -190,99 +190,221 @@
   .fa-spotlight:hover::before { opacity: 1; }
 }
 
-/* ── 3D exam stack (hero) ── */
-.fa-stage { perspective: 1500px; perspective-origin: 50% 40%; }
-.fa-3d { transform-style: preserve-3d; }
-.fa-rig {
-  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-  transition: transform 900ms var(--ease-out);
-}
-.fa-explode {
-  transform: rotateX(calc(16deg + var(--explode, 0) * 20deg)) rotateY(-20deg) rotateZ(calc(var(--explode, 0) * -4deg));
-}
-.fa-float { animation: fa-float 8s var(--ease-in-out) infinite; }
-.fa-stage[data-paused='true'] .fa-float { animation-play-state: paused; }
-.fa-layer {
-  position: absolute;
-  transform: translate3d(0, 0, calc(var(--z, 0px) + var(--explode, 0) * var(--dz, 0px)));
-  backface-visibility: hidden;
-}
-
 /* Lenis (smooth scroll on the home page only) */
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: hidden; }
 
-/* ── The Dreamer (hero illustration) ─────────────────────────────────────
-   Four SVG depth planes. --px/--py: pointer (-1..1), --sp: scroll (0..1),
-   per plane --d (pointer depth, px) and --s (scroll travel, px). Every loop
-   starts and ends on its rest pose, so reduced-motion lands on a still. */
-.fa-dreamer-mask {
-  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 64%, transparent 100%);
-  mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 64%, transparent 100%);
+/* ── Home page: pure black × crimson ─────────────────────────────────────
+   Scoped with :has() so the portals and exam screens keep their own theme.
+   Black is the foundation; crimson is reserved for accents and the CTA. */
+:root:has(.fa-noir) {
+  --background: #090909;
+  --foreground: #f5f5f5;
+  --card: #171717;
+  --card-foreground: #f5f5f5;
+  --popover: #171717;
+  --popover-foreground: #f5f5f5;
+  --primary: #c60024;
+  --primary-foreground: #ffffff;
+  --secondary: #111111;
+  --secondary-foreground: #f5f5f5;
+  --muted: #111111;
+  --muted-foreground: #999999;
+  --accent: #1d1d1d;
+  --accent-foreground: #f5f5f5;
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.12);
+  --ring: #e5354f;
+  /* "gold" accents on shared components (header, footer) become a readable crimson tint. */
+  --gold: #e5354f;
+  color-scheme: dark;
 }
-.fa-dreamer svg g, .fa-dreamer svg rect, .fa-dreamer svg circle, .fa-dreamer svg ellipse { transform-box: view-box; }
-.fa-dreamer .dr-plane { transform: translate3d(0, calc(var(--sp) * var(--s) * 1px), 0); }
-.fa-dreamer .dr-par {
-  transform: translate3d(calc(var(--px) * var(--d) * -1px), calc(var(--py) * var(--d) * -0.7px), 0);
-  transition: transform 1.6s var(--ease-out);
-}
-.fa-dreamer .dr-in { animation: dr-in 1.5s var(--ease-out) both; animation-delay: var(--delay, 0ms); }
-.fa-dreamer-camera { transform-origin: 300px 380px; animation: dr-camera 24s var(--ease-in-out) infinite; }
-.fa-dreamer .dr-breathe { transform-origin: 430px 540px; animation: dr-breathe 5.2s var(--ease-in-out) infinite; }
-.fa-dreamer .dr-head { transform-origin: 404px 392px; animation: dr-head 10.4s var(--ease-in-out) infinite; }
-.fa-dreamer .dr-dream { animation: dr-dream 7s var(--ease-in-out) infinite; }
-.fa-dreamer .dr-twinkle { animation: dr-twinkle var(--dur, 5s) var(--ease-in-out) var(--delay, 0s) infinite; }
-.fa-dreamer .dr-lamp-on { animation: dr-lamp-on 1.1s linear 1.1s both; }
-.fa-dreamer .dr-lamp { animation: dr-lamp 7.5s linear infinite; }
-.fa-dreamer .dr-dust { opacity: 0; animation: dr-dust var(--dur, 12s) linear var(--delay, 0s) infinite; }
-.fa-dreamer[data-paused='true'] * { animation-play-state: paused !important; }
+.fa-noir ::selection { background: rgb(198 0 36 / 0.55); color: #fff; }
 
-@keyframes dr-in {
-  from { opacity: 0; transform: translate3d(0, 16px, 0); }
-  to { opacity: 1; transform: none; }
+/* Hero */
+.fa-hero-glow {
+  background:
+    radial-gradient(closest-side at 46% 58%, rgb(198 0 36 / 0.22), transparent 72%),
+    radial-gradient(closest-side at 40% 50%, rgb(255 190 120 / 0.06), transparent 60%);
 }
-@keyframes dr-camera {
-  0%, 100% { transform: none; }
-  50% { transform: translate3d(-4px, -3px, 0) scale(1.012); }
+.fa-hero-stage {
+  -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 74%, transparent 98%);
 }
-@keyframes dr-breathe {
-  0%, 100% { transform: none; }
-  45% { transform: translate3d(0, -1.6px, 0) scaleY(1.009); }
+@keyframes fa-hero-in {
+  from { transform: translate3d(0, 22px, 0) scale(0.97); }
+  to { transform: none; }
 }
-@keyframes dr-head {
-  0%, 100% { transform: none; }
-  50% { transform: rotate(0.8deg); }
+/* Transform-only entrance: the still is the LCP element, so it is never transparent. */
+.fa-hero-in { animation: fa-hero-in 1.1s var(--ease-out) both; }
+@supports (animation-timeline: scroll()) {
+  @keyframes fa-hero-drift { to { transform: translate3d(0, 14vh, 0); } }
+  .fa-hero-parallax { animation: fa-hero-drift linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
 }
-@keyframes dr-dream {
-  0%, 100% { opacity: 0.82; }
-  50% { opacity: 1; }
+
+/* Primary CTA: lift + a slow crimson sheen on hover only. */
+.fa-cta {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 32px -12px rgb(198 0 36 / 0.75);
+  transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast), box-shadow var(--dur-base) var(--ease-out);
 }
-@keyframes dr-twinkle {
-  0%, 100% { opacity: 0.9; }
-  50% { opacity: 0.35; }
+.fa-cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.22) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 700ms var(--ease-out);
 }
-@keyframes dr-lamp-on {
-  0% { opacity: 0; }
-  30% { opacity: 0.75; }
-  42% { opacity: 0.2; }
-  60%, 100% { opacity: 1; }
+.fa-cta:hover { transform: translateY(-2px); background-color: #a9001f; box-shadow: 0 18px 40px -12px rgb(198 0 36 / 0.85); }
+.fa-cta:hover::after { transform: translateX(120%); }
+.fa-cta:active { transform: translateY(0) scale(0.98); }
+
+/* Section cards: CSS perspective tilt with layered depth. */
+.fa-tilt { perspective: 900px; }
+.fa-tilt-inner {
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 600ms var(--ease-out);
 }
-@keyframes dr-lamp {
-  0%, 100% { opacity: 1; }
-  18% { opacity: 0.93; }
-  21% { opacity: 0.99; }
-  55% { opacity: 0.95; }
-  80% { opacity: 1; }
+.fa-tilt[data-active='true'] .fa-tilt-inner { transition-duration: 120ms; }
+.fa-card {
+  transform-style: preserve-3d;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 24px 48px -28px rgb(0 0 0 / 0.9);
+  transition: border-color var(--dur-base), box-shadow var(--dur-slow) var(--ease-out);
 }
-@keyframes dr-dust {
-  0% { opacity: 0; transform: translate3d(0, 0, 0); }
-  20% { opacity: 0.9; }
-  75% { opacity: 0.6; }
-  100% { opacity: 0; transform: translate3d(14px, -38px, 0); }
+.fa-tilt:hover .fa-card {
+  border-color: rgb(198 0 36 / 0.45);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.06) inset, 0 40px 70px -30px rgb(0 0 0 / 0.95), 0 0 0 1px rgb(198 0 36 / 0.12), 0 30px 60px -40px rgb(198 0 36 / 0.6);
+}
+.fa-z-1 { transform: translateZ(10px); }
+.fa-z-2 { transform: translateZ(28px); }
+.fa-z-3 { transform: translateZ(46px); }
+.fa-card-mark {
+  position: absolute;
+  right: -0.08em;
+  bottom: -0.22em;
+  font-size: 7.5rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(255 255 255 / 0.07);
+  pointer-events: none;
+  user-select: none;
+  transition: -webkit-text-stroke-color var(--dur-slow);
+}
+.fa-tilt:hover .fa-card-mark { -webkit-text-stroke-color: rgb(198 0 36 / 0.35); }
+.fa-card-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgb(255 255 255 / 0.07), transparent 60%);
+  transition: opacity var(--dur-base);
+}
+.fa-tilt[data-active='true'] .fa-card-glare { opacity: 1; }
+.fa-card-enter[data-reveal='pending'] { transform: perspective(900px) translate3d(0, 40px, 0) rotateX(14deg); }
+
+/* Greeting card (CSS 3D) */
+.fa-greet-backdrop { animation: fa-fade-in 300ms var(--ease-out) both; }
+.fa-greet-stage { perspective: 1400px; animation: fa-greet-in 520ms var(--ease-out) both; }
+.fa-greet-card { transform-style: preserve-3d; }
+.fa-greet-cover {
+  transform-style: preserve-3d;
+  transform-origin: 0 50%;
+  transition: transform 1000ms cubic-bezier(0.6, 0, 0.2, 1);
+}
+.fa-greet-face, .fa-greet-back { backface-visibility: hidden; }
+.fa-greet-back { transform: rotateY(180deg); }
+.fa-greet[data-phase='open'] .fa-greet-cover,
+.fa-greet[data-phase='leaving'] .fa-greet-cover { transform: rotateY(-168deg); }
+@media (max-width: 640px) {
+  /* No room beside the card on phones: the swung-open cover fades away. */
+  .fa-greet-cover { transition: transform 1000ms cubic-bezier(0.6, 0, 0.2, 1), opacity 300ms ease 650ms; }
+  .fa-greet[data-phase='open'] .fa-greet-cover, .fa-greet[data-phase='leaving'] .fa-greet-cover { opacity: 0; }
+}
+.fa-greet-line { opacity: 0; }
+.fa-greet[data-phase='open'] .fa-greet-line,
+.fa-greet[data-phase='leaving'] .fa-greet-line { animation: fa-rise 600ms var(--ease-out) both; animation-delay: calc(480ms + var(--d, 0ms)); }
+.fa-greet-kid { transform: translate3d(0, 14px, 0) scale(0.94); transition: transform 900ms var(--ease-out) 350ms; }
+.fa-greet[data-phase='open'] .fa-greet-kid { transform: none; }
+.fa-greet-arm { transform-origin: 34.5% 52.3%; }
+.fa-greet[data-phase='open'] .fa-greet-arm { animation: fa-wave 1.5s var(--ease-in-out) 700ms 2 both; }
+.fa-greet[data-phase='leaving'] .fa-greet-backdrop { animation: fa-fade-out 260ms ease-in both; }
+.fa-greet[data-phase='leaving'] .fa-greet-stage { animation: fa-greet-out 260ms ease-in both; }
+@keyframes fa-fade-in { from { opacity: 0; } }
+@keyframes fa-fade-out { to { opacity: 0; } }
+@keyframes fa-greet-in { from { opacity: 0; transform: translate3d(0, 30px, 0) scale(0.92) rotateX(10deg); } }
+@keyframes fa-greet-out { to { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.96); } }
+@keyframes fa-wave {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-12deg); }
+  40% { transform: rotate(6deg); }
+  60% { transform: rotate(-10deg); }
+  80% { transform: rotate(4deg); }
+}
+
+/* Pen cursor (desktop, fine pointer). The nib tip is the hotspot. */
+html.fa-pen-on, html.fa-pen-on body, html.fa-pen-on a, html.fa-pen-on button, html.fa-pen-on [role='button'], html.fa-pen-on label { cursor: none; }
+html.fa-pen-on :is(input, textarea, select, [contenteditable='true'], [contenteditable='']) { cursor: revert; }
+.fa-pen-layer { position: fixed; inset: 0; z-index: 90; pointer-events: none; }
+.fa-pen {
+  position: fixed;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+  opacity: 0;
+  transition: opacity 200ms;
+}
+.fa-pen[data-visible='true'] { opacity: 1; }
+.fa-pen[data-state='native'] { opacity: 0; }
+.fa-pen-svg {
+  display: block;
+  margin-left: -11px;
+  transform-origin: 11px 0;
+  transform: rotate(-36deg);
+  filter: drop-shadow(2px 4px 4px rgb(0 0 0 / 0.55));
+  transition: transform 220ms var(--ease-out);
+}
+.fa-pen[data-state='hover'] .fa-pen-svg { transform: rotate(-24deg) scale(1.18) translateY(-3px); }
+.fa-pen[data-press='true'] .fa-pen-svg { transform: rotate(-36deg) scale(0.9); }
+.fa-pen::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: -14px;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1.5px solid rgb(198 0 36 / 0.7);
+  transform: scale(0.3);
+  opacity: 0;
+  transition: transform 260ms var(--ease-out), opacity 200ms;
+}
+.fa-pen[data-state='hover']::before { transform: scale(1); opacity: 1; }
+.fa-ink-drop {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgb(198 0 36 / 0.9), rgb(169 0 31 / 0.5) 60%, transparent 70%);
+  animation: fa-ink 650ms var(--ease-out) forwards;
+}
+@keyframes fa-ink {
+  0% { transform: scale(0.4); opacity: 1; }
+  100% { transform: scale(5); opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .fa-hero-parallax { animation: none !important; }
+
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

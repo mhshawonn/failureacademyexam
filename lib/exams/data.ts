@@ -1,4 +1,5 @@
 import 'server-only'
+import { unstable_cache } from 'next/cache'
 import { getServerSupabase } from '@/lib/supabase/admin'
 import type { SectionId } from '@/lib/auth/sections'
 import type { KeyedQuestion } from './scoring'
@@ -114,6 +115,9 @@ export async function getPublicOverview() {
   }
   return { exams, questions, secondsPerQuestion: questions ? Math.round(seconds / questions) : 0, subjects: subjects.size, bySection }
 }
+
+/** Public homepage counts change only when exams are imported: cache them for 5 minutes. */
+export const getPublicOverviewCached = unstable_cache(getPublicOverview, ['public-overview-v1'], { revalidate: 300 })
 
 /**
  * Serial position from the slug, so a series lists in order:
