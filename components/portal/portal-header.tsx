@@ -1,6 +1,5 @@
-import { LogOut } from 'lucide-react'
-import { logout } from '@/app/actions/auth'
 import { BrandMark } from '@/components/site-header'
+import { LogoutButton } from './logout-button'
 import type { SectionMeta } from '@/lib/auth/sections'
 
 /** Sticky portal bar: brand, signed-in section, logout. */
@@ -14,15 +13,7 @@ export function PortalBar({ section }: { section: SectionMeta }) {
             <span className="size-1.5 rounded-full bg-emerald-400" aria-hidden="true" />
             {section.label} section
           </span>
-          <form action={logout}>
-            <button
-              type="submit"
-              className="inline-flex h-9 items-center gap-2 rounded-lg border border-border px-3 text-sm font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:bg-primary/10 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-            >
-              <LogOut className="size-4" aria-hidden="true" />
-              Log out
-            </button>
-          </form>
+          <LogoutButton />
         </div>
       </div>
     </header>

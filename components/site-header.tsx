@@ -6,7 +6,7 @@ export function BrandMark() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/logo.png" alt="" width={40} height={40} className="size-10 shrink-0 rounded-full ring-1 ring-white/10" />
       <span className="flex flex-col leading-tight">
-        <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Failure Academy</span>
+        <span className="whitespace-nowrap text-xs font-semibold uppercase tracking-[0.2em] text-gold">Failure Academy</span>
         <span className="text-sm font-bold text-foreground">Exam Arena</span>
       </span>
     </Link>

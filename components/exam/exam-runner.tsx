@@ -91,6 +91,13 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
       setConfirmOpen(false)
       setPaletteOpen(false)
       setError(null)
+      // Never queue or fake a submission offline: scoring needs the server.
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+        setError('You are offline. Your answers are kept on this page; reconnect to the Internet, then submit again.')
+        setPhase('error')
+        submittingRef.current = false
+        return
+      }
       setPhase('submitting')
       try {
         const res = await submitExam(exam.slug, finalAnswers)
@@ -112,6 +119,14 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
     },
     [exam.slug],
   )
+
+  // A submission blocked by a lost connection is retried as soon as the browser is back online.
+  useEffect(() => {
+    if (phase !== 'error') return
+    const retry = () => submit(answers)
+    window.addEventListener('online', retry, { once: true })
+    return () => window.removeEventListener('online', retry)
+  }, [phase, answers, submit])
 
   useEffect(() => {
     if (phase !== 'running' || deadline === null) return

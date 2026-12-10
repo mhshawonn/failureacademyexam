@@ -1,7 +1,8 @@
 'use server'
 
 import { getSession } from '@/lib/auth/session'
-import { getAnswerKey } from '@/lib/exams/data'
+import { getAnswerKey, SLUG_RE } from '@/lib/exams/data'
+import { clientIp, hitLimit, LIMITS } from '@/lib/security/rate-limit'
 import { scoreExam } from '@/lib/exams/scoring'
 import type { AnswerMap, ExamResult } from '@/lib/exams/types'
 
@@ -12,8 +13,12 @@ export async function submitExam(slug: unknown, answers: unknown): Promise<Submi
   // Server actions are public endpoints: authenticate and authorise here too.
   const session = await getSession()
   if (!session) return { ok: false, error: 'Your session has expired. Please log in again to submit.' }
-  if (typeof slug !== 'string' || slug.length > 120) return { ok: false, error: 'Invalid examination.' }
+  if (typeof slug !== 'string' || slug.length > 120 || !SLUG_RE.test(slug)) return { ok: false, error: 'Invalid examination.' }
   if (typeof answers !== 'object' || answers === null || Array.isArray(answers)) return { ok: false, error: 'Invalid answers.' }
+
+  if (await hitLimit(LIMITS.submissions, session.userId, await clientIp())) {
+    return { ok: false, error: 'Too many submissions in a short time. Please wait a minute and try again.' }
+  }
 
   let key: Awaited<ReturnType<typeof getAnswerKey>>
   try {
@@ -29,7 +34,7 @@ export async function submitExam(slug: unknown, answers: unknown): Promise<Submi
   const clean: AnswerMap = {}
   for (const [questionId, optionId] of entries) {
     const q = byId.get(questionId)
-    if (!q || typeof optionId !== 'string' || !q.optionIds.includes(optionId)) {
+    if (!q || typeof optionId !== 'string' || optionId.length > 64 || !q.optionIds.includes(optionId)) {
       return { ok: false, error: 'Your submission contains answers that do not belong to this examination.' }
     }
     clean[questionId] = optionId

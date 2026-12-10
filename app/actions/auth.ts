@@ -3,6 +3,7 @@
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { portalPath, sectionForUsername, SECTIONS } from '@/lib/auth/sections'
+import { clientIp, hitLimit, isLimited, LIMITS } from '@/lib/security/rate-limit'
 import { accountEmail, authClient, clearedCookies, COOKIE, revokeSession, SESSION_MAX_AGE_SECONDS, sessionCookies } from '@/lib/auth/supabase-auth'
 
 export type LoginState = {
@@ -27,8 +28,16 @@ export async function login(_prev: LoginState, form: FormData): Promise<LoginSta
   if (!password) fieldErrors.password = 'Enter your password.'
   if (fieldErrors.username || fieldErrors.password) return { fieldErrors, username }
 
+  const ip = await clientIp()
+  const tooMany = { error: 'Too many failed sign-in attempts. Please wait 15 minutes and try again.', username }
+  if (await isLimited(LIMITS.loginFailuresPerIp, ip)) return tooMany
+
   const section = sectionForUsername(username)
-  if (!section) return { fieldErrors: { username: 'We could not find an account with that username.' }, username }
+  if (!section) {
+    await hitLimit(LIMITS.loginFailuresPerIp, ip)
+    return { fieldErrors: { username: 'We could not find an account with that username.' }, username }
+  }
+  if (await isLimited(LIMITS.loginFailuresPerIpAccount, ip, section)) return tooMany
 
   let result
   try {
@@ -39,7 +48,10 @@ export async function login(_prev: LoginState, form: FormData): Promise<LoginSta
   const { data, error } = result
   if (error || !data.session) {
     if (error?.status === 429) return { error: 'Too many sign-in attempts. Please wait a few minutes and try again.', username }
-    if (error?.code === 'invalid_credentials' || error?.status === 400) return { fieldErrors: { password: 'Incorrect password.' }, username }
+    if (error?.code === 'invalid_credentials' || error?.status === 400) {
+      await Promise.all([hitLimit(LIMITS.loginFailuresPerIp, ip), hitLimit(LIMITS.loginFailuresPerIpAccount, ip, section)])
+      return { fieldErrors: { password: 'Incorrect password.' }, username }
+    }
     return { error: 'We could not sign you in right now. Please try again.', username }
   }
 

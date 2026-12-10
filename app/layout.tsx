@@ -1,5 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
+import { connection } from 'next/server'
+import { ServiceWorkerRegister } from '@/components/pwa/sw-register'
 import { Manrope, Noto_Sans_Bengali } from 'next/font/google'
 import 'katex/dist/katex.min.css'
 import './globals.css'
@@ -12,6 +14,7 @@ export const metadata: Metadata = {
   title: 'Exam Arena | Failure Academy',
   description: 'Timed MCQ practice exams for BUP and Varsity admission, SSC and HSC, with instant scoring, negative marking and full answer review.',
   applicationName: 'Exam Arena',
+  appleWebApp: { capable: true, title: 'Exam Arena', statusBarStyle: 'black' },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -24,15 +27,18 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'dark',
-  themeColor: '#0d1324',
+  themeColor: '#090909',
 }
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  // Render every page per request, so each one carries the proxy's fresh CSP nonce.
+  await connection()
   return (
     <html lang="en" className={`dark bg-background ${manrope.variable} ${bengali.variable}`}>
       <body className="font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
+        <ServiceWorkerRegister />
       </body>
     </html>
   )

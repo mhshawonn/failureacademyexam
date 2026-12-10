@@ -37,7 +37,8 @@ package-lock.json
 # Template with no secrets
 !.env.example
 
-# Raw exam uploads (converted copies live in question-bank/; answer keys must not be public)
+# Question bank and raw exam uploads contain answer keys: never commit them (data lives in Supabase).
+/question-bank/
 /BUP/
 /Varsity/
 .DS_Store
