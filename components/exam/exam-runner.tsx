@@ -53,7 +53,7 @@ function formatClock(totalSeconds: number) {
   return h ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`
 }
 
-export function ExamRunner({ exam }: { exam: ExamForTaking }) {
+export function ExamRunner({ exam, backHref = '/portal', backLabel = 'All exams' }: { exam: ExamForTaking; backHref?: string; backLabel?: string }) {
   const [phase, setPhase] = useState<Phase>('instructions')
   const [answers, setAnswers] = useState<AnswerMap>({})
   const [marked, setMarked] = useState<Set<string>>(() => new Set())
@@ -205,11 +205,11 @@ export function ExamRunner({ exam }: { exam: ExamForTaking }) {
   }
 
   if (phase === 'instructions') {
-    return <InstructionsScreen exam={exam} canResume={saved !== null} onStart={start} onResume={resume} />
+    return <InstructionsScreen exam={exam} backHref={backHref} backLabel={backLabel} canResume={saved !== null} onStart={start} onResume={resume} />
   }
 
   if (phase === 'result' && result) {
-    return <ResultView exam={exam} result={result} onRetake={retake} />
+    return <ResultView exam={exam} backHref={backHref} result={result} onRetake={retake} />
   }
 
   const remaining = deadline === null ? exam.durationSeconds : Math.max(0, Math.ceil((deadline - now) / 1000))

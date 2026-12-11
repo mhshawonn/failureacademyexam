@@ -19,7 +19,7 @@ const STATUS_META: Record<ReviewStatus, { label: string; className: string }> = 
   unanswered: { label: 'Unanswered', className: 'bg-secondary text-muted-foreground' },
 }
 
-export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; result: ExamResult; onRetake: () => void }) {
+export function ResultView({ exam, backHref, result, onRetake }: { exam: ExamForTaking; backHref: string; result: ExamResult; onRetake: () => void }) {
   const [filter, setFilter] = useState<Filter>('all')
   const reviewRef = useRef<HTMLElement>(null)
   const reviewById = useMemo(() => new Map(result.review.map((r) => [r.questionId, r])), [result.review])
@@ -94,7 +94,7 @@ export function ResultView({ exam, result, onRetake }: { exam: ExamForTaking; re
               <RotateCcw aria-hidden="true" />
               Retake Exam
             </Button>
-            <Link href="/portal" className="inline-flex h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground">
+            <Link href={backHref} className="inline-flex h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground">
               <ArrowLeft className="size-4" aria-hidden="true" />
               Back to exam list
             </Link>

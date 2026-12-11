@@ -42,3 +42,6 @@ package-lock.json
 /BUP/
 /Varsity/
 .DS_Store
+
+# pdf.js runtime assets (copied from node_modules by scripts/copy-pdfjs.mjs)
+/public/pdfjs/

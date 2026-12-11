@@ -6,6 +6,9 @@ import { SiteFooter } from '@/components/site-footer'
 import { requireSession } from '@/lib/auth/session'
 import { isSectionId, portalPath, SECTIONS } from '@/lib/auth/sections'
 import { getPublishedExams } from '@/lib/exams/data'
+import { AcademicHeading, AcademicShell } from '@/components/academic/academic-shell'
+import { ModeCards } from '@/components/academic/mode-cards'
+import { getAcademicCatalog, modeCount } from '@/lib/exams/catalog'
 
 export const dynamic = 'force-dynamic'
 
@@ -23,6 +26,28 @@ export default async function SectionPortal({ params }: { params: Promise<{ sect
   if (session.section !== requested) redirect(portalPath(session.section))
 
   const meta = SECTIONS[session.section]
+
+  // SSC / HSC: a dashboard with the two examination modes.
+  const academic = await getAcademicCatalog(session.section)
+  if (academic) {
+    return (
+      <AcademicShell section={meta} crumbs={[{ label: meta.label }]}>
+        <AcademicHeading
+          eyebrow={`${meta.label} · ${meta.fullName}`}
+          title={
+            <>
+              {meta.label} <span className="text-[#C60024]">Examination</span> Arena
+            </>
+          }
+          subtitle="Choose a mode, then a subject. Group filters help you find your subjects, but every subject stays open to you."
+        />
+        <div className="mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-14">
+          <ModeCards level={academic.level} counts={{ mcq: modeCount(academic, 'mcq'), written: modeCount(academic, 'written') }} />
+        </div>
+      </AcademicShell>
+    )
+  }
+
   const exams = await getPublishedExams(session.section)
 
   return (

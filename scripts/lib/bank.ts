@@ -12,7 +12,7 @@ import {
 export const ROOT = path.resolve(__dirname, '..', '..')
 export const BANK_DIR = path.join(ROOT, 'question-bank')
 export const EXAMS_DIR = path.join(BANK_DIR, 'exams')
-const SKIP_DIRS = new Set(['exams', 'schema', 'examples', 'assets', 'node_modules'])
+const SKIP_DIRS = new Set(['exams', 'papers', 'schema', 'examples', 'assets', 'node_modules'])
 
 export const args = new Set(process.argv.slice(2))
 export const flag = (name: string) => args.has(`--${name}`)

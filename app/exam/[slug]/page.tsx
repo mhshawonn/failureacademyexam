@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { ExamRunner } from '@/components/exam/exam-runner'
 import { getSession, requireSession } from '@/lib/auth/session'
 import { getExamForTaking } from '@/lib/exams/data'
+import { isLevel, subjectFor } from '@/lib/exams/subjects'
 
 export const dynamic = 'force-dynamic'
 
@@ -19,5 +20,15 @@ export default async function ExamPage({ params }: { params: Promise<{ slug: str
   // Scoped to the session's section: another section's exam is indistinguishable from a missing one.
   const exam = await getExamForTaking(slug, session.section)
   if (!exam || exam.questions.length === 0) notFound()
-  return <ExamRunner exam={exam} />
+
+  const level = session.section
+  if (!isLevel(level)) return <ExamRunner exam={exam} />
+
+  // SSC / HSC: same engine, black × crimson theme, and "back" returns to the exam's subject.
+  const subject = subjectFor(level, exam.subject)
+  return (
+    <div className="fa-noir">
+      <ExamRunner exam={exam} backHref={`/portal/${level}/mcq/${subject.key}`} backLabel={subject.name} />
+    </div>
+  )
 }

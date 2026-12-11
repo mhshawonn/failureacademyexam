@@ -30,7 +30,9 @@ the browser: every check runs on the server or in the database.
 | Rate limiting | Failed logins: 8 per IP per account and 20 per IP per 15 min. Submissions: 120 per account+IP per minute. Postgres-backed (hashed keys), per-instance memory fallback | `lib/security/rate-limit.ts` |
 | Request size | Server actions capped at 128 KB | `next.config.mjs` |
 | CSRF | Server actions only accept same-origin `Origin` (Next.js built-in); cookies are `SameSite=Lax` | Next.js |
-| CORS | No API routes and no CORS headers: browsers block cross-origin reads | — |
+| CORS | One same-origin route (`/paper/[slug]/file`), no CORS headers: browsers block cross-origin reads | — |
+| Question papers | PDFs live in the **private** Storage bucket `question-papers` (no public URL, no storage policies, so section tokens can neither list, read nor upload). The server checks the session's level, then returns a 120-second signed URL for that one published paper; other levels, unpublished papers and bad slugs get 404, signed-out requests 401 | `lib/exams/papers.ts`, `app/paper/[slug]/file/route.ts` |
+| SSC / HSC portals | Every `/portal/[section]/[mode]/…` page derives the level from the session; another section's URL redirects to the account's own portal | `lib/exams/academic-route.ts` |
 | Headers | Nonce CSP with `strict-dynamic`, `frame-ancestors 'none'`, `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`; HSTS (HTTPS), nosniff, Referrer-Policy, X-Frame-Options, COOP, CORP, Permissions-Policy | `proxy.ts`, `next.config.mjs` |
 | Caching | Session-aware pages are `Cache-Control: private, no-store`; the service worker never caches HTML, RSC data or POSTs | `proxy.ts`, `public/sw.js` |
 | Errors | Users see generic messages; Next.js hides server error details in production (digest only) | — |
@@ -81,5 +83,8 @@ Vercel serves HTTPS automatically; a custom domain must also be HTTPS. HSTS and
   budget (20 failures / 15 min).
 - **Git history** still contains 13 BUP question files (with answers) from earlier commits. Making the
   repository private, or rewriting history, removes that exposure.
+- **Question papers can be saved by a determined viewer.** The viewer has no download button and the
+  signed URL expires after 120 s, but anything a browser can display, its user can capture. Do not
+  upload papers that must stay secret until an exam starts.
 - **`style-src 'unsafe-inline'`** is needed for React style attributes and KaTeX; scripts are strictly
   nonce-based.

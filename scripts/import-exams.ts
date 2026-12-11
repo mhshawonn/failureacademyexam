@@ -1,5 +1,6 @@
 import path from 'node:path'
 import { validateExam, type NormalizedExam } from '../lib/question-bank/schema'
+import { findSubject } from '../lib/exams/subjects'
 import { EXAMS_DIR, ROOT, chunk, flag, getServiceClient, readJson, rel, walkJson } from './lib/bank'
 
 /**
@@ -68,6 +69,10 @@ async function main() {
 
 async function importExam(supabase: ReturnType<typeof getServiceClient>, file: string, exam: NormalizedExam, warnings: string[]) {
   const messages = [...warnings]
+  // SSC / HSC portals list exams by catalog subject; unknown names still work, under "Other subjects".
+  if ((exam.category === 'ssc' || exam.category === 'hsc') && !findSubject(exam.category, exam.subject)) {
+    messages.push(`Subject "${exam.subject ?? ''}" is not in the ${exam.category.toUpperCase()} catalog (lib/exams/subjects.ts): it will be listed under "Other subjects"`)
+  }
   const fail = (m: string) => ({ file, slug: exam.slug, status: 'failed' as const, messages: [...messages, m] })
 
   const uids = exam.questions.map((q) => q.id)

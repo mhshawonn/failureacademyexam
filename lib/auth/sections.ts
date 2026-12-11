@@ -40,7 +40,7 @@ export const SECTIONS: Record<SectionId, SectionMeta> = {
     label: 'SSC',
     fullName: 'Secondary School Certificate',
     cobranded: false,
-    blurb: 'Board-style MCQ practice for SSC candidates.',
+    blurb: 'Board-style MCQ exams and written question papers for SSC candidates.',
   },
   hsc: {
     id: 'hsc',
@@ -48,7 +48,7 @@ export const SECTIONS: Record<SectionId, SectionMeta> = {
     label: 'HSC',
     fullName: 'Higher Secondary Certificate',
     cobranded: false,
-    blurb: 'Board-style MCQ practice for HSC candidates.',
+    blurb: 'Board-style MCQ exams and written question papers for HSC candidates.',
   },
 }
 
